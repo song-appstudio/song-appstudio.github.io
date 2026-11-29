@@ -1,0 +1,231 @@
+<!doctype html>
+<!--
+  원본: website/docs/user/privacy.md. 방침을 고치면 이 파일도 같이 고친다.
+  song-appstudio.github.io 저장소의 s-m-a-r-t/privacy/index.html로 올린다.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.M.A.R.T 개인정보처리방침 · Privacy Policy</title>
+<meta name="description" content="S.M.A.R.T 음악 플레이어의 개인정보처리방침 / Privacy policy for the S.M.A.R.T music player">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --border: #dadce0;
+    --surface: #f5f6f8;
+    --accent: #3f51b5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316;
+      --text: #e6e6e9;
+      --muted: #a3a7ad;
+      --border: #3a3d43;
+      --surface: #1d1f23;
+      --accent: #9fa8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  nav.lang { display: flex; gap: 8px; justify-content: flex-end; font-size: 14px; }
+  nav.lang a {
+    padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px;
+    color: var(--text); text-decoration: none;
+  }
+  nav.lang a:hover { border-color: var(--accent); color: var(--accent); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 24px 0 4px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; scroll-margin-top: 16px; }
+  .effective { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  code {
+    font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--surface); padding: 1px 5px; border-radius: 4px;
+  }
+  .table { overflow-x: auto; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface); font-weight: 600; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 64px 0 0; }
+  section { scroll-margin-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang" aria-label="Language">
+    <a href="#ko" hreflang="ko">한국어</a>
+    <a href="#en" hreflang="en">English</a>
+  </nav>
+
+  <section id="ko" lang="ko">
+    <h1>S.M.A.R.T 개인정보처리방침</h1>
+    <p class="effective">시행일: 2026년 11월 29일</p>
+
+    <p>S.M.A.R.T(이하 "앱")는 기기에 저장된 음악 파일을 재생하는 로컬 음악 플레이어입니다. 이 방침은 앱이 어떤 정보를 다루고, 그 정보가 어디에 저장되는지 설명합니다.</p>
+
+    <h2 id="ko-1">1. 요약</h2>
+    <ul>
+      <li>앱은 개인정보를 <strong>수집하지 않고, 외부로 보내지 않습니다</strong>.</li>
+      <li>앱은 서버, 광고, 분석 도구, 오류 보고 도구를 쓰지 않습니다.</li>
+      <li>유료 기능을 살 때의 결제는 Google Play가 처리합니다. 이를 위해 앱에 들어 있는 Google Play 결제 라이브러리만 Google과 통신합니다(<a href="#ko-5">5. 앱 안 구매</a>).</li>
+      <li>앱이 만드는 모든 데이터는 <strong>사용자의 기기 안에만</strong> 저장됩니다.</li>
+    </ul>
+
+    <h2 id="ko-2">2. 앱이 기기에서 다루는 정보</h2>
+    <p>앱은 기능을 제공하려고 아래 정보를 기기 안에서만 읽거나 저장합니다. 이 정보는 개발자를 포함한 누구에게도 전송되지 않습니다.</p>
+    <div class="table"><table>
+      <thead><tr><th>정보</th><th>쓰는 곳</th></tr></thead>
+      <tbody>
+        <tr><td>음악 파일의 위치와 태그(제목, 아티스트, 앨범, 장르, 연도, 앨범 표지 등)</td><td>라이브러리와 검색, 플레이리스트</td></tr>
+        <tr><td>음원 형식(코덱, 샘플레이트, 비트 깊이, 비트레이트)</td><td>무손실·Hi-Res 표시</td></tr>
+        <tr><td>재생 기록(재생한 곡과 시각), 별점, 즐겨찾기, 제외한 곡</td><td>스마트 플레이리스트 규칙, 랜덤 재생</td></tr>
+        <tr><td>플레이리스트와 스마트 플레이리스트 규칙</td><td>플레이리스트 기능</td></tr>
+        <tr><td>설정(음악 폴더, 언어, 테마, 시작 탭, 재생 속도, 반복 모드, 이퀄라이저 등)</td><td>사용자가 고른 설정 유지</td></tr>
+        <tr><td>마지막으로 듣던 재생 목록과 곡, 재생 위치</td><td>앱을 다시 켰을 때 이어 듣기</td></tr>
+        <tr><td>지금 연결된 출력 장치의 종류(휴대폰 스피커, 유선, 블루투스)</td><td>출력 장치별 이퀄라이저 프리셋 적용</td></tr>
+        <tr><td>스마트 플레이리스트 무제한을 구매했는지</td><td>구매한 기능 열기</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="ko-3">3. 앱이 요청하는 권한</h2>
+    <div class="table"><table>
+      <thead><tr><th>권한</th><th>이유</th></tr></thead>
+      <tbody>
+        <tr><td>음악 및 오디오 파일 접근 (<code>READ_MEDIA_AUDIO</code>, Android 12 이하에서는 저장소 읽기)</td><td>기기의 음악 파일을 찾고 재생</td></tr>
+        <tr><td>저장소 쓰기 (Android 10 이하)</td><td>사용자가 요청한 태그 편집</td></tr>
+        <tr><td>포그라운드 서비스(미디어 재생), 절전 모드 방지</td><td>화면이 꺼지거나 다른 앱을 써도 음악을 계속 재생하고, 알림·잠금화면에서 조작</td></tr>
+        <tr><td>Google Play 결제 (<code>com.android.vending.BILLING</code>)</td><td>앱 안 구매</td></tr>
+        <tr><td>인터넷, 네트워크 상태 확인</td><td>Google Play 결제 라이브러리가 Google과 통신. 음악 재생 라이브러리도 네트워크 상태를 확인하지만, 앱은 이 권한으로 사용자의 정보를 보내지 않습니다.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Android 11 이상에서 태그를 편집하거나 곡을 삭제할 때는 시스템이 파일마다 허용 여부를 묻습니다. 사용자가 허용한 파일만 바뀌거나 지워집니다.</p>
+
+    <h2 id="ko-4">4. 저장과 삭제</h2>
+    <ul>
+      <li>앱의 데이터는 기기 안의 앱 전용 저장 공간에 저장됩니다.</li>
+      <li><strong>설정 → 애플리케이션 → S.M.A.R.T → 저장공간 → 데이터 삭제</strong>를 누르거나 앱을 삭제하면 앱의 데이터가 모두 지워집니다. 음악 파일 자체는 지워지지 않습니다.</li>
+      <li>구매 기록은 사용자의 Google 계정에 남으므로, 데이터를 지우거나 앱을 다시 설치해도 <strong>구매 복원</strong>으로 되찾을 수 있습니다.</li>
+      <li>사용자가 기기 설정에서 Google 백업을 켜 두었다면, Android 자동 백업 기능이 앱의 설정과 라이브러리 데이터를 사용자의 Google 계정에 백업할 수 있습니다. 이 백업은 Google이 관리하며 개발자는 볼 수 없습니다. 백업은 기기 설정에서 끌 수 있습니다.</li>
+    </ul>
+
+    <h2 id="ko-5">5. 앱 안 구매</h2>
+    <p>앱은 무료이며, 스마트 플레이리스트를 개수 제한 없이 만드는 기능을 한 번 구매로 열 수 있습니다.</p>
+    <ul>
+      <li>결제는 <strong>Google Play</strong>가 처리합니다. 결제 수단, 이름, 이메일 같은 결제 정보는 Google이 받으며 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다. 개발자는 결제 수단 정보를 받지 않습니다.</li>
+      <li>개발자는 Google Play 정책에 따라 Google이 제공하는 주문 정보(주문 번호, 상품, 금액, 구매 날짜 등)를 Play Console에서 볼 수 있습니다. 이 정보는 환불과 문의 처리에만 씁니다.</li>
+      <li>앱에 들어 있는 Google Play 결제 라이브러리는 결제를 처리하고 결제 기능이 제대로 동작하는지 확인하려고 Google과 통신할 수 있습니다.</li>
+      <li>앱은 구매했는지 여부만 기기에 저장해, 인터넷에 연결되지 않아도 구매한 기능을 쓸 수 있게 합니다.</li>
+    </ul>
+
+    <h2 id="ko-6">6. 제3자 제공</h2>
+    <p>앱 안 구매의 결제를 Google이 처리하는 것(<a href="#ko-5">5. 앱 안 구매</a>) 말고는, 앱은 정보를 제3자에게 제공하거나 판매하지 않습니다.</p>
+
+    <h2 id="ko-7">7. 아동의 개인정보</h2>
+    <p>앱은 어떤 사용자에게서도, 아동을 포함해, 개인정보를 수집하지 않습니다.</p>
+
+    <h2 id="ko-8">8. 방침의 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 올립니다. 앱이 정보를 다루는 방식이 크게 바뀌면 앱 업데이트 내용에도 알립니다.</p>
+
+    <h2 id="ko-9">9. 문의</h2>
+    <p>개인정보에 관한 문의는 아래 이메일로 보내 주세요.</p>
+    <ul>
+      <!-- TODO: 문의 이메일을 정하면 mailto 링크로 바꾼다. -->
+      <li>이메일: <code>TODO: 문의 이메일</code></li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>S.M.A.R.T Privacy Policy</h1>
+    <p class="effective">Effective date: November 29, 2026</p>
+
+    <p>S.M.A.R.T ("the app") is a local music player that plays music files stored on your device. This policy explains what information the app handles and where it is stored.</p>
+
+    <h2 id="en-1">1. Summary</h2>
+    <ul>
+      <li>The app <strong>does not collect or transmit</strong> any personal information.</li>
+      <li>The app uses no servers, ads, analytics, or crash reporting.</li>
+      <li>Google Play handles payment when you buy the paid feature. Only the Google Play Billing Library included in the app talks to Google for this (<a href="#en-5">5. In-app purchase</a>).</li>
+      <li>Everything the app creates is stored <strong>only on your device</strong>.</li>
+    </ul>
+
+    <h2 id="en-2">2. Information handled on your device</h2>
+    <p>The app reads or stores the following on your device only, to provide its features. None of it is sent to anyone, including the developer.</p>
+    <div class="table"><table>
+      <thead><tr><th>Information</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><td>Location and tags of music files (title, artist, album, genre, year, album art, etc.)</td><td>Library, search, playlists</td></tr>
+        <tr><td>Audio format (codec, sample rate, bit depth, bitrate)</td><td>Lossless and Hi-Res badges</td></tr>
+        <tr><td>Play history (songs played and when), ratings, favorites, excluded songs</td><td>Smart playlist rules, shuffle</td></tr>
+        <tr><td>Playlists and smart playlist rules</td><td>Playlists</td></tr>
+        <tr><td>Settings (music folders, language, theme, start tab, playback speed, repeat mode, equalizer, etc.)</td><td>Keeping your settings</td></tr>
+        <tr><td>The queue, song, and position you last listened to</td><td>Resuming where you left off when you reopen the app</td></tr>
+        <tr><td>Type of the connected output device (phone speaker, wired, Bluetooth)</td><td>Applying per-device equalizer presets</td></tr>
+        <tr><td>Whether you bought unlimited smart playlists</td><td>Unlocking the feature you bought</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="en-3">3. Permissions</h2>
+    <div class="table"><table>
+      <thead><tr><th>Permission</th><th>Reason</th></tr></thead>
+      <tbody>
+        <tr><td>Music and audio access (<code>READ_MEDIA_AUDIO</code>; storage read on Android 12 and below)</td><td>Finding and playing music files on your device</td></tr>
+        <tr><td>Storage write (Android 10 and below)</td><td>Editing tags when you ask</td></tr>
+        <tr><td>Foreground service (media playback), wake lock</td><td>Keeping music playing with the screen off or in other apps, and controls in notifications and on the lock screen</td></tr>
+        <tr><td>Google Play billing (<code>com.android.vending.BILLING</code>)</td><td>In-app purchase</td></tr>
+        <tr><td>Internet, network state</td><td>Lets the Google Play Billing Library talk to Google. The music playback library also checks network state, but the app does not use these permissions to send your information.</td></tr>
+      </tbody>
+    </table></div>
+    <p>On Android 11 and above, the system asks you to allow each file before the app edits its tags or deletes it. Only the files you allow are changed or deleted.</p>
+
+    <h2 id="en-4">4. Storage and deletion</h2>
+    <ul>
+      <li>App data is stored in the app's private storage on your device.</li>
+      <li>Clearing the app's data in <strong>Settings → Apps → S.M.A.R.T → Storage → Clear data</strong>, or uninstalling the app, deletes all app data. Your music files are not deleted.</li>
+      <li>Your purchase is kept with your Google account, so you can get it back with <strong>Restore purchase</strong> after clearing data or reinstalling.</li>
+      <li>If Google backup is turned on in your device settings, Android Auto Backup may back up the app's settings and library data to your Google account. Google manages this backup and the developer cannot see it. You can turn it off in your device settings.</li>
+    </ul>
+
+    <h2 id="en-5">5. In-app purchase</h2>
+    <p>The app is free. A one-time purchase unlocks making as many smart playlists as you like.</p>
+    <ul>
+      <li><strong>Google Play</strong> handles payment. Google receives payment information such as your payment method, name, and email, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer does not receive your payment method details.</li>
+      <li>Under Google Play policy, the developer can see order information that Google provides in Play Console (order number, product, amount, purchase date, etc.). It is used only to handle refunds and questions.</li>
+      <li>The Google Play Billing Library included in the app may talk to Google to process payments and to check that billing works properly.</li>
+      <li>The app stores only whether you bought the feature on your device, so it works without an internet connection.</li>
+    </ul>
+
+    <h2 id="en-6">6. Sharing with third parties</h2>
+    <p>Apart from Google handling in-app purchase payments (<a href="#en-5">5. In-app purchase</a>), the app does not share or sell any information to third parties.</p>
+
+    <h2 id="en-7">7. Children's privacy</h2>
+    <p>The app does not collect personal information from anyone, including children.</p>
+
+    <h2 id="en-8">8. Changes</h2>
+    <p>If this policy changes, the new version and its effective date will be posted on this page. Significant changes to how the app handles information will also be noted in the app's release notes.</p>
+
+    <h2 id="en-9">9. Contact</h2>
+    <p>For privacy questions, email:</p>
+    <ul>
+      <!-- TODO: replace with a mailto link once the contact email is chosen. -->
+      <li>Email: <code>TODO: contact email</code></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
