@@ -1,0 +1,59 @@
+<!doctype html>
+<!--
+  song-appstudio.github.io 저장소의 루트 index.html로 올린다.
+  이 파일이 없으면 https://song-appstudio.github.io/ 가 404가 된다.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Song App Studio</title>
+<meta name="description" content="Song App Studio 앱 안내 / Apps by Song App Studio">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --border: #dadce0;
+    --accent: #3f51b5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316;
+      --text: #e6e6e9;
+      --muted: #a3a7ad;
+      --border: #3a3d43;
+      --accent: #9fa8ff;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem; }
+  h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
+  .muted { color: var(--muted); margin: 0 0 2.5rem; }
+  section { border-top: 1px solid var(--border); padding-top: 1.5rem; }
+  h2 { font-size: 1.2rem; margin: 0 0 .25rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Song App Studio</h1>
+  <p class="muted">앱 안내 페이지 · Apps by Song App Studio</p>
+
+  <section>
+    <h2>S.M.A.R.T</h2>
+    <p>안드로이드 음악 플레이어 · Music player for Android</p>
+    <ul>
+      <li><a href="s-m-a-r-t/privacy/">개인정보처리방침 · Privacy Policy</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
