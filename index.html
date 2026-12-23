@@ -4,97 +4,150 @@
   이 파일이 없으면 https://song-appstudio.github.io/ 가 404가 된다.
 -->
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Song App Studio</title>
-<meta name="description" content="Song App Studio 앱 안내 / Apps by Song App Studio">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff;
-    --text: #1d1d1f;
-    --muted: #5f6368;
-    --border: #dadce0;
-    --accent: #3f51b5;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121316;
-      --text: #e6e6e9;
-      --muted: #a3a7ad;
-      --border: #3a3d43;
-      --accent: #9fa8ff;
-    }
-  }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
-  }
-  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem; }
-  h1 { font-size: 1.75rem; margin: 0 0 .25rem; }
-  .muted { color: var(--muted); margin: 0 0 2.5rem; }
-  section { border-top: 1px solid var(--border); padding-top: 1.5rem; }
-  h2 { font-size: 1.2rem; margin: 0 0 .25rem; }
-  a { color: var(--accent); }
-  ul { padding-left: 1.2rem; }
-  h3 { font-size: 1rem; margin: 1.5rem 0 .75rem; }
-  .shorts {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: .75rem;
-    max-width: 28rem;
-  }
-  .shorts figure { margin: 0; }
-  .shorts figcaption {
-    margin-top: .35rem;
-    font-size: .875rem;
-    color: var(--muted);
-    text-align: center;
-  }
-  .shorts iframe {
-    width: 100%;
-    aspect-ratio: 9 / 16;
-    border: 0;
-    border-radius: .5rem;
-    background: var(--border);
-  }
-</style>
-</head>
-<body>
-<main>
-  <h1>Song App Studio</h1>
-  <p class="muted">앱 안내 페이지 · Apps by Song App Studio</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Song App Studio</title>
+    <meta
+      name="description"
+      content="Song App Studio 앱 안내 / Apps by Song App Studio"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --text: #1d1d1f;
+        --muted: #5f6368;
+        --border: #dadce0;
+        --accent: #3f51b5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121316;
+          --text: #e6e6e9;
+          --muted: #a3a7ad;
+          --border: #3a3d43;
+          --accent: #9fa8ff;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.6 system-ui,
+          -apple-system,
+          "Segoe UI",
+          "Noto Sans KR",
+          sans-serif;
+      }
+      main {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 4rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+        margin: 0 0 0.25rem;
+      }
+      .muted {
+        color: var(--muted);
+        margin: 0 0 2.5rem;
+      }
+      section {
+        border-top: 1px solid var(--border);
+        padding-top: 1.5rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin: 0 0 0.25rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      h3 {
+        font-size: 1rem;
+        margin: 1.5rem 0 0.75rem;
+      }
+      .shorts {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+        max-width: 28rem;
+      }
+      .shorts figure {
+        margin: 0;
+      }
+      .shorts figcaption {
+        margin-top: 0.35rem;
+        font-size: 0.875rem;
+        color: var(--muted);
+        text-align: center;
+      }
+      .shorts iframe {
+        width: 100%;
+        aspect-ratio: 9 / 16;
+        border: 0;
+        border-radius: 0.5rem;
+        background: var(--border);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Song App Studio</h1>
+      <p class="muted">앱 안내 페이지 · Apps by Song App Studio</p>
 
-  <section>
-    <h2>S.M.A.R.T</h2>
-    <p>안드로이드 음악 플레이어 · Music player for Android</p>
-    <ul>
-      <li><a href="s-m-a-r-t/privacy/">개인정보처리방침 · Privacy Policy</a></li>
-    </ul>
+      <section>
+        <h2>S.M.A.R.T</h2>
+        <p>안드로이드 음악 플레이어 · Music player for Android</p>
+        <ul>
+          <li>
+            <a href="s-m-a-r-t/privacy/">개인정보처리방침 · Privacy Policy</a>
+          </li>
+        </ul>
 
-    <h3>Shorts</h3>
-    <div class="shorts">
-      <figure>
-        <iframe src="https://www.youtube-nocookie.com/embed/JTqJkcmgdew" title="smart user demo (EN)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>smart user demo (EN)</figcaption>
-      </figure>
-      <figure>
-        <iframe src="https://www.youtube-nocookie.com/embed/kOI1khC9_90" title="smart user demo (한국어)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>smart user demo (한국어)</figcaption>
-      </figure>
-      <figure>
-        <iframe src="https://www.youtube-nocookie.com/embed/QlwVzdcmgg0" title="smart fgs demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>smart fgs demo</figcaption>
-      </figure>
-      <figure>
-        <iframe src="https://www.youtube-nocookie.com/embed/uhQRDhOiqfE" title="smart playlist demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>smart playlist demo</figcaption>
-      </figure>
-    </div>
-  </section>
-</main>
-</body>
+        <h3>Shorts</h3>
+        <div class="shorts">
+          <figure>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/JTqJkcmgdew"
+              title="smart user demo (EN)"
+              loading="lazy"
+              allow="
+                accelerometer;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <figcaption>smart user demo (EN)</figcaption>
+          </figure>
+          <figure>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/kOI1khC9_90"
+              title="smart user demo (한국어)"
+              loading="lazy"
+              allow="
+                accelerometer;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <figcaption>smart user demo (한국어)</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
