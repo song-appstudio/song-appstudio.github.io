@@ -2,200 +2,111 @@
 <!--
   song-appstudio.github.io 저장소의 루트 index.html로 올린다.
   이 파일이 없으면 https://song-appstudio.github.io/ 가 404가 된다.
+  모양은 s-m-a-r-t/privacy/index.html과 맞춘다.
 -->
 <html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Song App Studio</title>
-    <meta
-      name="description"
-      content="Song App Studio 앱 안내 / Apps by Song App Studio"
-    />
-    <style>
-      :root {
-        color-scheme: light dark;
-        --bg: #ffffff;
-        --text: #1d1d1f;
-        --muted: #5f6368;
-        --border: #dadce0;
-        --accent: #3f51b5;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #121316;
-          --text: #e6e6e9;
-          --muted: #a3a7ad;
-          --border: #3a3d43;
-          --accent: #9fa8ff;
-        }
-      }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--text);
-        font:
-          16px/1.6 system-ui,
-          -apple-system,
-          "Segoe UI",
-          "Noto Sans KR",
-          sans-serif;
-      }
-      main {
-        max-width: 40rem;
-        margin: 0 auto;
-        padding: 4rem 1.25rem;
-      }
-      h1 {
-        font-size: 1.75rem;
-        margin: 0 0 0.25rem;
-      }
-      .muted {
-        color: var(--muted);
-        margin: 0 0 2.5rem;
-      }
-      section {
-        border-top: 1px solid var(--border);
-        padding-top: 1.5rem;
-      }
-      h2 {
-        font-size: 1.2rem;
-        margin: 0 0 0.25rem;
-      }
-      a {
-        color: var(--accent);
-      }
-      ul {
-        padding-left: 1.2rem;
-      }
-      h3 {
-        font-size: 1rem;
-        margin: 1.5rem 0 0.75rem;
-      }
-      .shorts {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.75rem;
-        max-width: 28rem;
-      }
-      /* 가로(16:9) 영상. 좁은 화면에서도 잘 보이도록 위아래로 쌓는다. */
-      .videos {
-        display: grid;
-        gap: 1.25rem;
-      }
-      :is(.shorts, .videos) figure {
-        margin: 0;
-      }
-      :is(.shorts, .videos) figcaption {
-        margin-top: 0.35rem;
-        font-size: 0.875rem;
-        color: var(--muted);
-        text-align: center;
-      }
-      :is(.shorts, .videos) iframe {
-        width: 100%;
-        aspect-ratio: 9 / 16;
-        border: 0;
-        border-radius: 0.5rem;
-        background: var(--border);
-      }
-      .videos iframe {
-        aspect-ratio: 16 / 9;
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>Song App Studio</h1>
-      <p class="muted">앱 안내 페이지 · Apps by Song App Studio</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Song App Studio</title>
+<meta name="description" content="Song App Studio 앱 안내 / Apps by Song App Studio">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --border: #dadce0;
+    --surface: #f5f6f8;
+    --accent: #3f51b5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316;
+      --text: #e6e6e9;
+      --muted: #a3a7ad;
+      --border: #3a3d43;
+      --surface: #1d1f23;
+      --accent: #9fa8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  nav.lang { display: flex; gap: 8px; justify-content: flex-end; font-size: 14px; }
+  nav.lang a {
+    padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px;
+    color: var(--text); text-decoration: none;
+  }
+  nav.lang a:hover { border-color: var(--accent); color: var(--accent); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 24px 0 4px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; scroll-margin-top: 16px; }
+  .lead { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 64px 0 0; }
+  section { scroll-margin-top: 16px; }
+  h3 { font-size: 16px; margin: 24px 0 12px; }
+  iframe {
+    display: block; width: 100%; border: 0; border-radius: 8px;
+    background: var(--surface);
+  }
+  /* 세로(9:16) 쇼츠와 가로(16:9) 영상. */
+  .short { max-width: 280px; aspect-ratio: 9 / 16; }
+  .wide { aspect-ratio: 16 / 9; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang" aria-label="Language">
+    <a href="#ko" hreflang="ko">한국어</a>
+    <a href="#en" hreflang="en">English</a>
+  </nav>
 
-      <section>
-        <h2>S.M.A.R.T Music Player</h2>
-        <p>
-          Offline music player with smart playlists and A–B repeat for practice.
-        </p>
-        <ul>
-          <li>
-            <a href="s-m-a-r-t/privacy/">Privacy Policy · 개인정보처리방침</a>
-          </li>
-        </ul>
+  <section id="ko" lang="ko">
+    <h1>Song App Studio</h1>
+    <p class="lead">앱 안내 페이지</p>
 
-        <h3>smart user demo</h3>
-        <div class="shorts">
-          <figure>
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/JTqJkcmgdew"
-              title="smart user demo (EN)"
-              loading="lazy"
-              allow="
-                accelerometer;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-            <figcaption>smart user demo (EN)</figcaption>
-          </figure>
-          <figure>
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/kOI1khC9_90"
-              title="smart user demo (한국어)"
-              loading="lazy"
-              allow="
-                accelerometer;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-            <figcaption>smart user demo (한국어)</figcaption>
-          </figure>
-        </div>
+    <h2>S.M.A.R.T 음악 플레이어</h2>
+    <p>스마트 재생목록과, 연습할 때 쓰는 구간(A–B) 반복을 갖춘 오프라인 음악 플레이어입니다.</p>
+    <ul>
+      <li><a href="s-m-a-r-t/privacy/#ko">개인정보처리방침</a></li>
+    </ul>
 
-        <h3>smart loop demo</h3>
-        <div class="videos">
-          <figure>
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/Fz9KQJWU5-0"
-              title="smart loop demo (EN)"
-              loading="lazy"
-              allow="
-                accelerometer;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-            <figcaption>smart loop demo (EN)</figcaption>
-          </figure>
-          <figure>
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/V1uvQ5Gcl7A"
-              title="smart loop demo (한국어)"
-              loading="lazy"
-              allow="
-                accelerometer;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-            <figcaption>smart loop demo (한국어)</figcaption>
-          </figure>
-        </div>
-      </section>
-    </main>
-  </body>
+    <h3>smart user demo</h3>
+    <iframe class="short" src="https://www.youtube-nocookie.com/embed/kOI1khC9_90" title="smart user demo (한국어)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h3>smart loop demo</h3>
+    <iframe class="wide" src="https://www.youtube-nocookie.com/embed/V1uvQ5Gcl7A" title="smart loop demo (한국어)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>Song App Studio</h1>
+    <p class="lead">Apps by Song App Studio</p>
+
+    <h2>S.M.A.R.T Music Player</h2>
+    <p>Offline music player with smart playlists and A–B repeat for practice.</p>
+    <ul>
+      <li><a href="s-m-a-r-t/privacy/#en">Privacy Policy</a></li>
+    </ul>
+
+    <h3>smart user demo</h3>
+    <iframe class="short" src="https://www.youtube-nocookie.com/embed/JTqJkcmgdew" title="smart user demo (EN)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h3>smart loop demo</h3>
+    <iframe class="wide" src="https://www.youtube-nocookie.com/embed/Fz9KQJWU5-0" title="smart loop demo (EN)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+</main>
+</body>
 </html>
