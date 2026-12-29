@@ -78,21 +78,29 @@
         gap: 0.75rem;
         max-width: 28rem;
       }
-      .shorts figure {
+      /* 가로(16:9) 영상. 좁은 화면에서도 잘 보이도록 위아래로 쌓는다. */
+      .videos {
+        display: grid;
+        gap: 1.25rem;
+      }
+      :is(.shorts, .videos) figure {
         margin: 0;
       }
-      .shorts figcaption {
+      :is(.shorts, .videos) figcaption {
         margin-top: 0.35rem;
         font-size: 0.875rem;
         color: var(--muted);
         text-align: center;
       }
-      .shorts iframe {
+      :is(.shorts, .videos) iframe {
         width: 100%;
         aspect-ratio: 9 / 16;
         border: 0;
         border-radius: 0.5rem;
         background: var(--border);
+      }
+      .videos iframe {
+        aspect-ratio: 16 / 9;
       }
     </style>
   </head>
@@ -102,15 +110,17 @@
       <p class="muted">앱 안내 페이지 · Apps by Song App Studio</p>
 
       <section>
-        <h2>S.M.A.R.T</h2>
-        <p>안드로이드 음악 플레이어 · Music player for Android</p>
+        <h2>S.M.A.R.T Music Player</h2>
+        <p>
+          Offline music player with smart playlists and A–B repeat for practice.
+        </p>
         <ul>
           <li>
-            <a href="s-m-a-r-t/privacy/">개인정보처리방침 · Privacy Policy</a>
+            <a href="s-m-a-r-t/privacy/">Privacy Policy · 개인정보처리방침</a>
           </li>
         </ul>
 
-        <h3>Shorts</h3>
+        <h3>smart user demo</h3>
         <div class="shorts">
           <figure>
             <iframe
@@ -145,6 +155,44 @@
               allowfullscreen
             ></iframe>
             <figcaption>smart user demo (한국어)</figcaption>
+          </figure>
+        </div>
+
+        <h3>smart loop demo</h3>
+        <div class="videos">
+          <figure>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/Fz9KQJWU5-0"
+              title="smart loop demo (EN)"
+              loading="lazy"
+              allow="
+                accelerometer;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <figcaption>smart loop demo (EN)</figcaption>
+          </figure>
+          <figure>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/V1uvQ5Gcl7A"
+              title="smart loop demo (한국어)"
+              loading="lazy"
+              allow="
+                accelerometer;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <figcaption>smart loop demo (한국어)</figcaption>
           </figure>
         </div>
       </section>
