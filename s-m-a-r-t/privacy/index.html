@@ -5,772 +5,2624 @@
   song-appstudio.github.io 저장소의 s-m-a-r-t/privacy/index.html로 올린다.
 -->
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>S.M.A.R.T 개인정보처리방침 · Privacy Policy</title>
-<meta name="description" content="S.M.A.R.T 음악 플레이어의 개인정보처리방침 / Privacy policy for the S.M.A.R.T music player">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff;
-    --text: #1d1d1f;
-    --muted: #5f6368;
-    --border: #dadce0;
-    --surface: #f5f6f8;
-    --accent: #3f51b5;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121316;
-      --text: #e6e6e9;
-      --muted: #a3a7ad;
-      --border: #3a3d43;
-      --surface: #1d1f23;
-      --accent: #9fa8ff;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-    word-break: keep-all;
-    overflow-wrap: anywhere;
-  }
-  :lang(ja), :lang(zh-Hant) { word-break: normal; }
-  :lang(ja) {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-  }
-  :lang(zh-Hant) {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-  }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-  nav.lang { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; font-size: 14px; }
-  nav.lang a {
-    padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px;
-    color: var(--text); text-decoration: none;
-  }
-  nav.lang a:hover { border-color: var(--accent); color: var(--accent); }
-  h1 { font-size: 28px; line-height: 1.3; margin: 24px 0 4px; }
-  h2 { font-size: 20px; margin: 40px 0 8px; scroll-margin-top: 16px; }
-  .effective { color: var(--muted); margin: 0 0 24px; }
-  a { color: var(--accent); }
-  code {
-    font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    background: var(--surface); padding: 1px 5px; border-radius: 4px;
-  }
-  .table { overflow-x: auto; margin: 12px 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
-  th { background: var(--surface); font-weight: 600; }
-  ul { padding-left: 1.3em; }
-  li { margin: 4px 0; }
-  section { scroll-margin-top: 16px; }
-  section + section { border-top: 1px solid var(--border); margin-top: 64px; }
-  /* 주소에 언어(#ja)나 그 언어의 절(#ja-5)이 있으면 그 언어만 보인다.
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>S.M.A.R.T 개인정보처리방침 · Privacy Policy</title>
+    <meta
+      name="description"
+      content="S.M.A.R.T 음악 플레이어의 개인정보처리방침 / Privacy policy for the S.M.A.R.T music player"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --text: #1d1d1f;
+        --muted: #5f6368;
+        --border: #dadce0;
+        --surface: #f5f6f8;
+        --accent: #3f51b5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121316;
+          --text: #e6e6e9;
+          --muted: #a3a7ad;
+          --border: #3a3d43;
+          --surface: #1d1f23;
+          --accent: #9fa8ff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.7 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          "Noto Sans KR",
+          "Apple SD Gothic Neo",
+          "Malgun Gothic",
+          sans-serif;
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+      }
+      :lang(ja),
+      :lang(zh-Hant) {
+        word-break: normal;
+      }
+      :lang(ja) {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans JP",
+          "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+      }
+      :lang(zh-Hant) {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC",
+          "PingFang TC", "Microsoft JhengHei", sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 16px 64px;
+      }
+      nav.lang {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: flex-end;
+        font-size: 14px;
+      }
+      nav.lang a {
+        padding: 4px 12px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        color: var(--text);
+        text-decoration: none;
+      }
+      nav.lang a:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      h1 {
+        font-size: 28px;
+        line-height: 1.3;
+        margin: 24px 0 4px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 40px 0 8px;
+        scroll-margin-top: 16px;
+      }
+      .effective {
+        color: var(--muted);
+        margin: 0 0 24px;
+      }
+      a {
+        color: var(--accent);
+      }
+      code {
+        font:
+          0.9em ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Consolas,
+          monospace;
+        background: var(--surface);
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+      .table {
+        overflow-x: auto;
+        margin: 12px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 15px;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px 10px;
+        border-bottom: 1px solid var(--border);
+      }
+      th {
+        background: var(--surface);
+        font-weight: 600;
+      }
+      ul {
+        padding-left: 1.3em;
+      }
+      li {
+        margin: 4px 0;
+      }
+      section {
+        scroll-margin-top: 16px;
+      }
+      section + section {
+        border-top: 1px solid var(--border);
+        margin-top: 64px;
+      }
+      /* 주소에 언어(#ja)나 그 언어의 절(#ja-5)이 있으면 그 언어만 보인다.
      없거나 :has()를 모르는 브라우저면 모든 언어가 이어서 보인다. */
-  main:has(:target) section:not(:target, :has(:target)) { display: none; }
-  /* 위의 언어 버튼까지 보이게 한다. */
-  main:has(:target) section { border-top: 0; margin-top: 0; scroll-margin-top: 240px; }
-</style>
-</head>
-<body>
-<main>
-  <nav class="lang" aria-label="Language">
-    <a href="#ko" hreflang="ko" lang="ko">한국어</a>
-    <a href="#en" hreflang="en" lang="en">English</a>
-    <a href="#de" hreflang="de" lang="de">Deutsch</a>
-    <a href="#es" hreflang="es" lang="es">Español</a>
-    <a href="#fr" hreflang="fr" lang="fr">Français</a>
-    <a href="#pt" hreflang="pt" lang="pt">Português</a>
-    <a href="#ja" hreflang="ja" lang="ja">日本語</a>
-    <a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
-  </nav>
-
-  <section id="ko" lang="ko">
-    <h1>S.M.A.R.T 개인정보처리방침</h1>
-    <p class="effective">시행일: 2027년 1월 1일</p>
-
-    <p>S.M.A.R.T(이하 "앱")는 기기에 저장된 음악 파일을 재생하는 로컬 음악 플레이어입니다. 이 방침은 앱이 어떤 정보를 다루고, 그 정보가 어디에 저장되는지 설명합니다.</p>
-
-    <h2 id="ko-1">1. 요약</h2>
-    <ul>
-      <li>앱은 개인정보를 <strong>수집하지 않고, 외부로 보내지 않습니다</strong>.</li>
-      <li>앱은 서버, 광고, 분석 도구, 오류 보고 도구를 쓰지 않습니다.</li>
-      <li>유료 기능을 살 때의 결제는 Google Play가 처리합니다. 이를 위해 앱에 들어 있는 Google Play 결제 라이브러리만 Google과 통신합니다(<a href="#ko-5">5. 앱 안 구매</a>).</li>
-      <li>앱이 만드는 모든 데이터는 <strong>사용자의 기기 안에만</strong> 저장됩니다.</li>
-    </ul>
-
-    <h2 id="ko-2">2. 앱이 기기에서 다루는 정보</h2>
-    <p>앱은 기능을 제공하려고 아래 정보를 기기 안에서만 읽거나 저장합니다. 이 정보는 개발자를 포함한 누구에게도 전송되지 않습니다.</p>
-    <div class="table"><table>
-      <thead><tr><th>정보</th><th>쓰는 곳</th></tr></thead>
-      <tbody>
-        <tr><td>음악 파일의 위치와 태그(제목, 아티스트, 앨범, 장르, 연도, 앨범 표지 등)</td><td>라이브러리와 검색, 재생목록</td></tr>
-        <tr><td>음원 형식(코덱, 샘플레이트, 비트 깊이, 비트레이트)</td><td>무손실·Hi-Res 표시</td></tr>
-        <tr><td>음악 파일에 든 가사와 같은 폴더의 가사 파일(<code>.lrc</code>)</td><td>가사 보기</td></tr>
-        <tr><td>직접 넣은 가사(음악 폴더의 <code>.lrc</code> 파일이나 앱에 저장)</td><td>가사 보기</td></tr>
-        <tr><td>앱이 잰 곡의 음량(Android)</td><td>음량 맞추기</td></tr>
-        <tr><td>재생 기록(재생하거나 건너뛴 곡과 시각), 별점, 즐겨찾기, 제외한 곡</td><td>스마트 재생목록 규칙, 랜덤 재생, 청취 통계</td></tr>
-        <tr><td>재생목록과 스마트 재생목록 규칙</td><td>재생목록 기능</td></tr>
-        <tr><td>저장한 반복 구간(이름, 시작과 끝 시간)</td><td>구간 반복</td></tr>
-        <tr><td>설정(음악 폴더, 언어, 테마, 시작 탭, 재생 속도, 한 번에 이동하는 시간, 반복 모드, 음량 맞추기, 이퀄라이저, 구간을 듣는 횟수와 쉬는 시간 등)</td><td>사용자가 고른 설정 유지</td></tr>
-        <tr><td>마지막으로 듣던 재생 대기열과 곡, 재생 위치, 반복하던 구간</td><td>앱을 다시 켰을 때 이어 듣기, 홈 화면 위젯</td></tr>
-        <tr><td>지금 연결된 출력 장치의 종류(기기 스피커, 유선, 블루투스)</td><td>출력 장치별 이퀄라이저 프리셋 적용, 기기 스피커로 재생하기 전에 묻기</td></tr>
-        <tr><td>프리미엄을 구매했는지</td><td>구매한 기능 열기</td></tr>
-      </tbody>
-    </table></div>
-    <p>가사를 넣는 화면에서 사용자가 붙여 넣기를 누를 때만 클립보드의 글을 읽습니다. 붙여 넣은 글은 가사로만 씁니다.</p>
-
-    <h2 id="ko-3">3. 앱이 요청하는 권한</h2>
-    <div class="table"><table>
-      <thead><tr><th>권한</th><th>이유</th></tr></thead>
-      <tbody>
-        <tr><td>음악 및 오디오 파일 접근 (<code>READ_MEDIA_AUDIO</code>, Android 12 이하에서는 저장소 읽기)</td><td>기기의 음악 파일을 찾고 재생</td></tr>
-        <tr><td>저장소 쓰기 (Android 10 이하)</td><td>사용자가 요청한 태그 편집, 곡 삭제, 가사 저장</td></tr>
-        <tr><td>포그라운드 서비스(미디어 재생), 절전 모드 방지</td><td>화면이 꺼지거나 다른 앱을 써도 음악을 계속 재생하고, 알림·잠금화면에서 조작</td></tr>
-        <tr><td>Google Play 결제 (<code>com.android.vending.BILLING</code>)</td><td>앱 안 구매</td></tr>
-        <tr><td>인터넷, 네트워크 상태 확인</td><td>Google Play 결제 라이브러리가 Google과 통신. 음악 재생 라이브러리도 네트워크 상태를 확인하지만, 앱은 이 권한으로 사용자의 정보를 보내지 않습니다.</td></tr>
-      </tbody>
-    </table></div>
-    <p>Android 11 이상에서 태그를 편집하거나 곡을 삭제할 때는 시스템이 파일마다 허용 여부를 묻습니다. 사용자가 허용한 파일만 바뀌거나 지워집니다.</p>
-
-    <h2 id="ko-4">4. 저장과 삭제</h2>
-    <ul>
-      <li>앱의 데이터는 기기 안의 앱 전용 저장 공간에 저장됩니다.</li>
-      <li><strong>설정 → 애플리케이션 → S.M.A.R.T → 저장공간 → 데이터 삭제</strong>를 누르거나 앱을 삭제하면 앱의 데이터가 모두 지워집니다. 기기에 있던 음악 파일은 지워지지 않지만, <strong>파일 직접 가져오기</strong>로 앱 안에 복사한 파일은 함께 지워집니다.</li>
-      <li>가사를 넣으면 음악 파일과 같은 폴더에 <code>.lrc</code> 파일로 저장하고, 그 폴더에 쓸 수 없으면 앱 안에 저장합니다. 음악 폴더에 저장한 <code>.lrc</code> 파일은 앱의 데이터를 지우거나 앱을 삭제해도 남습니다. 필요 없으면 앱을 지우기 전에 가사 편집 화면에서 지우거나 직접 지우면 됩니다.</li>
-      <li>사용자가 설정의 백업과 복원에서 <strong>백업 파일 만들기</strong>를 누르면 곡의 위치와 태그, 재생 기록(건너뛴 기록 포함), 별점, 즐겨찾기, 제외한 곡과 제외 규칙, 저장한 구간, 앱 안에 저장한 가사, 재생목록, 음악 폴더의 위치, 설정이 든 파일을 사용자가 고른 곳에 저장합니다. 클라우드 저장소를 고르면 그 서비스에 저장됩니다. 이 파일은 암호화하지 않으며, 앱의 데이터를 지워도 남으므로 필요 없으면 직접 지워야 합니다.</li>
-      <li>재생목록 메뉴에서 <strong>M3U로 내보내기</strong>를 누르면 재생목록 이름과 곡의 위치, 아티스트, 제목, 길이가 든 파일을 사용자가 고른 곳에 저장합니다. 이 파일도 암호화하지 않으며, 필요 없으면 직접 지워야 합니다.</li>
-      <li>구매 기록은 사용자의 Google 계정에 남으므로, 데이터를 지우거나 앱을 다시 설치해도 <strong>구매 복원</strong>으로 되찾을 수 있습니다.</li>
-      <li>사용자가 기기 설정에서 Google 백업을 켜 두었다면, Android 자동 백업 기능이 앱의 설정과 라이브러리 데이터를 사용자의 Google 계정에 백업할 수 있습니다. 이 백업은 Google이 관리하며 개발자는 볼 수 없습니다. 백업은 기기 설정에서 끌 수 있습니다.</li>
-    </ul>
-
-    <h2 id="ko-5">5. 앱 안 구매</h2>
-    <p>앱은 무료이며, 프리미엄을 한 번 구매하면 스마트 재생목록과 사용자 이퀄라이저 프리셋을 개수 제한 없이 만들고, 출력 장치별 프리셋과 장르마다 직접 정한 프리셋, 구간 반복의 학습 기능(자동 반복, 구간 저장, 저장한 구간 이어 듣기, 가사 한 줄 반복, 듣는 횟수, 쉬는 시간), 연간 청취 통계를 쓸 수 있습니다.</p>
-    <ul>
-      <li>결제는 <strong>Google Play</strong>가 처리합니다. 결제 수단, 이름, 이메일 같은 결제 정보는 Google이 받으며 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다. 개발자는 결제 수단 정보를 받지 않습니다.</li>
-      <li>개발자는 Google Play 정책에 따라 Google이 제공하는 주문 정보(주문 번호, 상품, 금액, 구매 날짜 등)를 Play Console에서 볼 수 있습니다. 이 정보는 환불과 문의 처리에만 씁니다.</li>
-      <li>앱에 들어 있는 Google Play 결제 라이브러리는 결제를 처리하고 결제 기능이 제대로 동작하는지 확인하려고 Google과 통신할 수 있습니다.</li>
-      <li>앱은 구매했는지 여부만 기기에 저장해, 인터넷에 연결되지 않아도 구매한 기능을 쓸 수 있게 합니다.</li>
-    </ul>
-
-    <h2 id="ko-6">6. 제3자 제공</h2>
-    <p>앱 안 구매의 결제를 Google이 처리하는 것(<a href="#ko-5">5. 앱 안 구매</a>) 말고는, 앱은 정보를 제3자에게 제공하거나 판매하지 않습니다.</p>
-    <p>메뉴에서 앱 공유를 누르면 앱 소개 글과 링크만 사용자가 고른 앱으로 전달합니다. 음악이나 재생 기록 같은 사용자의 정보는 넣지 않습니다.</p>
-
-    <h2 id="ko-7">7. 아동의 개인정보</h2>
-    <p>앱은 어떤 사용자에게서도, 아동을 포함해, 개인정보를 수집하지 않습니다.</p>
-
-    <h2 id="ko-8">8. 방침의 변경</h2>
-    <p>이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 올립니다. 앱이 정보를 다루는 방식이 크게 바뀌면 앱 업데이트 내용에도 알립니다.</p>
-
-    <h2 id="ko-9">9. 문의</h2>
-    <p>개인정보에 관한 문의는 아래 이메일로 보내 주세요.</p>
-    <ul>
-      <li>이메일: <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="en" lang="en">
-    <h1>S.M.A.R.T Privacy Policy</h1>
-    <p class="effective">Effective date: January 1, 2027</p>
-
-    <p>S.M.A.R.T ("the app") is a local music player that plays music files stored on your device. This policy explains what information the app handles and where it is stored.</p>
-
-    <h2 id="en-1">1. Summary</h2>
-    <ul>
-      <li>The app <strong>does not collect or transmit</strong> any personal information.</li>
-      <li>The app uses no servers, ads, analytics, or crash reporting.</li>
-      <li>Google Play handles payment when you buy the paid feature. Only the Google Play Billing Library included in the app talks to Google for this (<a href="#en-5">5. In-app purchase</a>).</li>
-      <li>Everything the app creates is stored <strong>only on your device</strong>.</li>
-    </ul>
-
-    <h2 id="en-2">2. Information handled on your device</h2>
-    <p>The app reads or stores the following on your device only, to provide its features. None of it is sent to anyone, including the developer.</p>
-    <div class="table"><table>
-      <thead><tr><th>Information</th><th>Used for</th></tr></thead>
-      <tbody>
-        <tr><td>Location and tags of music files (title, artist, album, genre, year, album art, etc.)</td><td>Library, search, playlists</td></tr>
-        <tr><td>Audio format (codec, sample rate, bit depth, bitrate)</td><td>Lossless and Hi-Res badges</td></tr>
-        <tr><td>Lyrics in music files and lyrics files (<code>.lrc</code>) in the same folder</td><td>Showing lyrics</td></tr>
-        <tr><td>Lyrics you add (saved as an <code>.lrc</code> file in the music folder, or in the app)</td><td>Showing lyrics</td></tr>
-        <tr><td>Song loudness measured by the app (Android)</td><td>Volume matching</td></tr>
-        <tr><td>Play history (songs played or skipped, and when), ratings, favorites, excluded songs</td><td>Smart playlist rules, shuffle, listening stats</td></tr>
-        <tr><td>Playlists and smart playlist rules</td><td>Playlists</td></tr>
-        <tr><td>Saved repeat sections (name, start and end time)</td><td>A–B repeat</td></tr>
-        <tr><td>Settings (music folders, language, theme, start tab, playback speed, skip length, repeat mode, volume matching, equalizer, repeat count and pauses for A–B repeat, etc.)</td><td>Keeping your settings</td></tr>
-        <tr><td>The queue, song, position, and repeat section you last listened to</td><td>Resuming where you left off when you reopen the app, home screen widget</td></tr>
-        <tr><td>Type of the connected output device (device speaker, wired, Bluetooth)</td><td>Applying per-device equalizer presets, asking before playing on the device speaker</td></tr>
-        <tr><td>Whether you bought Premium</td><td>Unlocking the features you bought</td></tr>
-      </tbody>
-    </table></div>
-    <p>The app reads text from the clipboard only when you tap paste while adding lyrics, and uses it only as lyrics.</p>
-
-    <h2 id="en-3">3. Permissions</h2>
-    <div class="table"><table>
-      <thead><tr><th>Permission</th><th>Reason</th></tr></thead>
-      <tbody>
-        <tr><td>Music and audio access (<code>READ_MEDIA_AUDIO</code>; storage read on Android 12 and below)</td><td>Finding and playing music files on your device</td></tr>
-        <tr><td>Storage write (Android 10 and below)</td><td>Editing tags, deleting songs, and saving lyrics when you ask</td></tr>
-        <tr><td>Foreground service (media playback), wake lock</td><td>Keeping music playing with the screen off or in other apps, and controls in notifications and on the lock screen</td></tr>
-        <tr><td>Google Play billing (<code>com.android.vending.BILLING</code>)</td><td>In-app purchase</td></tr>
-        <tr><td>Internet, network state</td><td>Lets the Google Play Billing Library talk to Google. The music playback library also checks network state, but the app does not use these permissions to send your information.</td></tr>
-      </tbody>
-    </table></div>
-    <p>On Android 11 and above, the system asks you to allow each file before the app edits its tags or deletes it. Only the files you allow are changed or deleted.</p>
-
-    <h2 id="en-4">4. Storage and deletion</h2>
-    <ul>
-      <li>App data is stored in the app's private storage on your device.</li>
-      <li>Clearing the app's data in <strong>Settings → Apps → S.M.A.R.T → Storage → Clear data</strong>, or uninstalling the app, deletes all app data. Music files already on your device are not deleted, but copies the app made when you used <strong>Import files</strong> are.</li>
-      <li>Lyrics you add are saved as an <code>.lrc</code> file in the same folder as the music file, or inside the app if that folder can't be written to. An <code>.lrc</code> file in your music folder stays after you clear the app's data or uninstall the app. If you no longer need it, delete it in the lyrics editor before uninstalling, or delete it yourself.</li>
-      <li>When you tap <strong>Create a backup file</strong> in settings, the app saves a file with song locations and tags, play history (including skips), ratings, favorites, excluded songs and exclusion rules, saved sections, lyrics saved in the app, playlists, music folder locations, and settings to the place you choose. If you choose a cloud storage service, the file is stored there. The file is not encrypted and stays after you clear the app's data, so delete it yourself when you no longer need it.</li>
-      <li>When you tap <strong>Export as M3U</strong> in a playlist menu, the app saves a file with the playlist name and each song's location, artist, title, and length to the place you choose. This file is not encrypted either, so delete it yourself when you no longer need it.</li>
-      <li>Your purchase is kept with your Google account, so you can get it back with <strong>Restore purchase</strong> after clearing data or reinstalling.</li>
-      <li>If Google backup is turned on in your device settings, Android Auto Backup may back up the app's settings and library data to your Google account. Google manages this backup and the developer cannot see it. You can turn it off in your device settings.</li>
-    </ul>
-
-    <h2 id="en-5">5. In-app purchase</h2>
-    <p>The app is free. A one-time purchase (Premium) unlocks unlimited smart playlists and saved equalizer presets, presets per output, choosing your own preset per genre, the practice features of A–B repeat (automatic repeat, saved sections, playing saved sections in a row, single lyric lines, repeat count, and pauses), and yearly listening stats.</p>
-    <ul>
-      <li><strong>Google Play</strong> handles payment. Google receives payment information such as your payment method, name, and email, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer does not receive your payment method details.</li>
-      <li>Under Google Play policy, the developer can see order information that Google provides in Play Console (order number, product, amount, purchase date, etc.). It is used only to handle refunds and questions.</li>
-      <li>The Google Play Billing Library included in the app may talk to Google to process payments and to check that billing works properly.</li>
-      <li>The app stores only whether you bought Premium on your device, so it works without an internet connection.</li>
-    </ul>
-
-    <h2 id="en-6">6. Sharing with third parties</h2>
-    <p>Apart from Google handling in-app purchase payments (<a href="#en-5">5. In-app purchase</a>), the app does not share or sell any information to third parties.</p>
-    <p>When you tap Share app in the menu, only a short introduction and a link to the app are passed to the app you choose. None of your information, such as your music or play history, is included.</p>
-
-    <h2 id="en-7">7. Children's privacy</h2>
-    <p>The app does not collect personal information from anyone, including children.</p>
-
-    <h2 id="en-8">8. Changes</h2>
-    <p>If this policy changes, the new version and its effective date will be posted on this page. Significant changes to how the app handles information will also be noted in the app's release notes.</p>
-
-    <h2 id="en-9">9. Contact</h2>
-    <p>For privacy questions, email:</p>
-    <ul>
-      <li>Email: <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="de" lang="de">
-    <h1>Datenschutzerklärung für S.M.A.R.T</h1>
-    <p class="effective">Gültig ab: 1. Januar 2027</p>
-
-    <p>S.M.A.R.T („die App“) ist ein lokaler Musikplayer, der auf deinem Gerät gespeicherte Musikdateien abspielt. Diese Erklärung beschreibt, welche Informationen die App verarbeitet und wo sie gespeichert werden.</p>
-
-    <h2 id="de-1">1. Zusammenfassung</h2>
-    <ul>
-      <li>Die App <strong>erhebt keine personenbezogenen Daten und überträgt auch keine</strong>.</li>
-      <li>Die App nutzt keine Server, keine Werbung, keine Analysedienste und keine Absturzberichte.</li>
-      <li>Wenn du die kostenpflichtige Funktion kaufst, wickelt Google Play die Zahlung ab. Nur die in der App enthaltene Google Play Billing Library kommuniziert dafür mit Google (<a href="#de-5">5. In-App-Kauf</a>).</li>
-      <li>Alles, was die App anlegt, wird <strong>nur auf deinem Gerät</strong> gespeichert.</li>
-    </ul>
-
-    <h2 id="de-2">2. Auf deinem Gerät verarbeitete Informationen</h2>
-    <p>Um ihre Funktionen bereitzustellen, liest oder speichert die App die folgenden Informationen ausschließlich auf deinem Gerät. Nichts davon wird an irgendjemanden gesendet, auch nicht an den Entwickler.</p>
-    <div class="table"><table>
-      <thead><tr><th>Informationen</th><th>Verwendet für</th></tr></thead>
-      <tbody>
-        <tr><td>Speicherort und Tags der Musikdateien (Titel, Künstler, Album, Genre, Jahr, Cover usw.)</td><td>Mediathek, Suche, Playlists</td></tr>
-        <tr><td>Audioformat (Codec, Abtastrate, Bittiefe, Bitrate)</td><td>Kennzeichnung als verlustfrei oder Hi-Res</td></tr>
-        <tr><td>Songtexte in Musikdateien und Songtextdateien (<code>.lrc</code>) im selben Ordner</td><td>Anzeige von Songtexten</td></tr>
-        <tr><td>Songtexte, die du hinzufügst (als <code>.lrc</code>-Datei im Musikordner oder in der App gespeichert)</td><td>Anzeige von Songtexten</td></tr>
-        <tr><td>Von der App gemessene Lautheit der Songs (Android)</td><td>Angleichen der Lautstärke</td></tr>
-        <tr><td>Wiedergabeverlauf (abgespielte oder übersprungene Songs mit Zeitpunkt), Bewertungen, Favoriten, ausgeschlossene Songs</td><td>Regeln für intelligente Playlists, Zufallswiedergabe, Hörstatistik</td></tr>
-        <tr><td>Playlists und Regeln für intelligente Playlists</td><td>Playlists</td></tr>
-        <tr><td>Gespeicherte Wiederholungsabschnitte (Name, Start- und Endzeit)</td><td>A–B-Wiederholung</td></tr>
-        <tr><td>Einstellungen (Musikordner, Sprache, Design, Start-Tab, Wiedergabegeschwindigkeit, Sprungweite, Wiederholungsmodus, Angleichen der Lautstärke, Equalizer, Anzahl der Wiederholungen und Pausen bei der A–B-Wiederholung usw.)</td><td>Beibehalten deiner Einstellungen</td></tr>
-        <tr><td>Zuletzt gehörte Warteschlange mit Song, Position und Wiederholungsabschnitt</td><td>Fortsetzen an derselben Stelle beim nächsten Öffnen der App, Widget auf dem Startbildschirm</td></tr>
-        <tr><td>Art des verbundenen Ausgabegeräts (Gerätelautsprecher, Kabel, Bluetooth)</td><td>Equalizer-Presets pro Ausgabe, Nachfrage vor der Wiedergabe über den Gerätelautsprecher</td></tr>
-        <tr><td>Ob du Premium gekauft hast</td><td>Freischalten der gekauften Funktionen</td></tr>
-      </tbody>
-    </table></div>
-    <p>Die App liest Text aus der Zwischenablage nur, wenn du beim Hinzufügen eines Songtexts auf „Einfügen“ tippst, und verwendet ihn nur als Songtext.</p>
-
-    <h2 id="de-3">3. Berechtigungen</h2>
-    <div class="table"><table>
-      <thead><tr><th>Berechtigung</th><th>Grund</th></tr></thead>
-      <tbody>
-        <tr><td>Zugriff auf Musik und Audio (<code>READ_MEDIA_AUDIO</code>; unter Android 12 und älter Lesezugriff auf den Speicher)</td><td>Musikdateien auf deinem Gerät finden und abspielen</td></tr>
-        <tr><td>Schreibzugriff auf den Speicher (Android 10 und älter)</td><td>Tags bearbeiten, Songs löschen und Songtexte speichern, wenn du es veranlasst</td></tr>
-        <tr><td>Dienst im Vordergrund (Medienwiedergabe), Ruhezustand verhindern</td><td>Musik bei ausgeschaltetem Bildschirm oder in anderen Apps weiter abspielen sowie Steuerung über Benachrichtigungen und Sperrbildschirm</td></tr>
-        <tr><td>Google Play-Abrechnung (<code>com.android.vending.BILLING</code>)</td><td>In-App-Kauf</td></tr>
-        <tr><td>Internet, Netzwerkstatus</td><td>Ermöglicht der Google Play Billing Library die Kommunikation mit Google. Auch die Bibliothek für die Musikwiedergabe prüft den Netzwerkstatus, die App sendet mit diesen Berechtigungen aber keine Informationen über dich.</td></tr>
-      </tbody>
-    </table></div>
-    <p>Unter Android 11 und neuer bittet dich das System für jede Datei um Erlaubnis, bevor die App ihre Tags bearbeitet oder sie löscht. Nur die Dateien, die du freigibst, werden geändert oder gelöscht.</p>
-
-    <h2 id="de-4">4. Speicherung und Löschung</h2>
-    <ul>
-      <li>Die Daten der App werden im privaten Speicherbereich der App auf deinem Gerät gespeichert.</li>
-      <li>Wenn du die Daten der App unter <strong>Einstellungen → Apps → S.M.A.R.T → Speicher → Daten löschen</strong> löschst oder die App deinstallierst, werden alle Daten der App gelöscht. Musikdateien, die bereits auf deinem Gerät waren, bleiben erhalten. Kopien, die die App über <strong>Dateien importieren</strong> angelegt hat, werden dagegen mitgelöscht.</li>
-      <li>Songtexte, die du hinzufügst, werden als <code>.lrc</code>-Datei im selben Ordner wie die Musikdatei gespeichert oder in der App, falls in diesen Ordner nicht geschrieben werden kann. Eine <code>.lrc</code>-Datei in deinem Musikordner bleibt erhalten, auch wenn du die Daten der App löschst oder die App deinstallierst. Wenn du sie nicht mehr brauchst, lösche sie vor der Deinstallation beim Bearbeiten des Songtexts oder lösche sie selbst.</li>
-      <li>Wenn du in den Einstellungen auf <strong>Sicherungsdatei erstellen</strong> tippst, speichert die App am von dir gewählten Ort eine Datei mit Speicherorten und Tags der Songs, Wiedergabeverlauf (auch übersprungene Songs), Bewertungen, Favoriten, ausgeschlossenen Songs und Ausschlussregeln, gespeicherten Abschnitten, in der App gespeicherten Songtexten, Playlists, Speicherorten der Musikordner und Einstellungen. Wählst du einen Cloud-Speicher, wird die Datei dort gespeichert. Die Datei ist nicht verschlüsselt und bleibt erhalten, wenn du die Daten der App löschst. Lösche sie daher selbst, wenn du sie nicht mehr brauchst.</li>
-      <li>Wenn du im Menü einer Playlist auf <strong>Als M3U exportieren</strong> tippst, speichert die App am von dir gewählten Ort eine Datei mit dem Namen der Playlist sowie Speicherort, Künstler, Titel und Länge jedes Songs. Auch diese Datei ist nicht verschlüsselt. Lösche sie daher selbst, wenn du sie nicht mehr brauchst.</li>
-      <li>Dein Kauf bleibt mit deinem Google-Konto verknüpft. Nach dem Löschen der Daten oder einer Neuinstallation erhältst du ihn mit <strong>Kauf wiederherstellen</strong> zurück.</li>
-      <li>Wenn die Google-Sicherung in den Einstellungen deines Geräts aktiviert ist, kann die automatische Sicherung von Android die Einstellungen und Mediathekdaten der App in deinem Google-Konto sichern. Google verwaltet diese Sicherung, der Entwickler kann sie nicht einsehen. Du kannst sie in den Einstellungen deines Geräts deaktivieren.</li>
-    </ul>
-
-    <h2 id="de-5">5. In-App-Kauf</h2>
-    <p>Die App ist kostenlos. Ein einmaliger Kauf (Premium) schaltet unbegrenzt viele intelligente Playlists und eigene Equalizer-Presets frei, außerdem Presets pro Ausgabe, selbst gewählte Presets pro Genre, die Übungsfunktionen der A–B-Wiederholung (automatisches Wiederholen, Speichern von Abschnitten, Abspielen gespeicherter Abschnitte nacheinander, einzelne Textzeilen, Anzahl der Wiederholungen und Pausen) und die jährliche Hörstatistik.</p>
-    <ul>
-      <li><strong>Google Play</strong> wickelt die Zahlung ab. Google erhält Zahlungsinformationen wie Zahlungsmethode, Name und E-Mail-Adresse gemäß der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>. Der Entwickler erhält keine Angaben zu deiner Zahlungsmethode.</li>
-      <li>Gemäß den Google Play-Richtlinien kann der Entwickler in der Play Console die von Google bereitgestellten Bestellinformationen einsehen (Bestellnummer, Produkt, Betrag, Kaufdatum usw.). Sie werden nur für Erstattungen und Anfragen verwendet.</li>
-      <li>Die in der App enthaltene Google Play Billing Library kann mit Google kommunizieren, um Zahlungen abzuwickeln und zu prüfen, ob die Abrechnung richtig funktioniert.</li>
-      <li>Die App speichert auf deinem Gerät nur, ob du Premium gekauft hast. So kannst du die gekauften Funktionen auch ohne Internetverbindung nutzen.</li>
-    </ul>
-
-    <h2 id="de-6">6. Weitergabe an Dritte</h2>
-    <p>Abgesehen davon, dass Google die Zahlung von In-App-Käufen abwickelt (<a href="#de-5">5. In-App-Kauf</a>), gibt die App keine Informationen an Dritte weiter und verkauft keine.</p>
-    <p>Wenn du im Menü auf „App teilen“ tippst, werden nur ein kurzer Vorstellungstext und ein Link zur App an die von dir gewählte App übergeben. Informationen über dich, etwa deine Musik oder dein Wiedergabeverlauf, sind nicht enthalten.</p>
-
-    <h2 id="de-7">7. Datenschutz bei Kindern</h2>
-    <p>Die App erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.</p>
-
-    <h2 id="de-8">8. Änderungen</h2>
-    <p>Wenn sich diese Erklärung ändert, werden die neue Fassung und das Datum ihres Inkrafttretens auf dieser Seite veröffentlicht. Wesentliche Änderungen daran, wie die App mit Informationen umgeht, werden auch in den Versionshinweisen der App genannt.</p>
-
-    <h2 id="de-9">9. Kontakt</h2>
-    <p>Bei Fragen zum Datenschutz schreib bitte an diese E-Mail-Adresse:</p>
-    <ul>
-      <li>E-Mail: <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="es" lang="es">
-    <h1>Política de privacidad de S.M.A.R.T</h1>
-    <p class="effective">Fecha de entrada en vigor: 1 de enero de 2027</p>
-
-    <p>S.M.A.R.T («la app») es un reproductor de música local que reproduce los archivos de música guardados en tu dispositivo. Esta política explica qué información maneja la app y dónde se guarda.</p>
-
-    <h2 id="es-1">1. Resumen</h2>
-    <ul>
-      <li>La app <strong>no recopila ni transmite</strong> ningún dato personal.</li>
-      <li>La app no usa servidores, anuncios, herramientas de análisis ni informes de fallos.</li>
-      <li>Google Play gestiona el pago cuando compras la función de pago. Para ello, solo la biblioteca de facturación de Google Play incluida en la app se comunica con Google (<a href="#es-5">5. Compra dentro de la app</a>).</li>
-      <li>Todo lo que crea la app se guarda <strong>solo en tu dispositivo</strong>.</li>
-    </ul>
-
-    <h2 id="es-2">2. Información que se maneja en tu dispositivo</h2>
-    <p>Para ofrecer sus funciones, la app lee o guarda la siguiente información únicamente en tu dispositivo. Nada de esto se envía a nadie, tampoco al desarrollador.</p>
-    <div class="table"><table>
-      <thead><tr><th>Información</th><th>Para qué se usa</th></tr></thead>
-      <tbody>
-        <tr><td>Ubicación y etiquetas de los archivos de música (título, artista, álbum, género, año, carátula, etc.)</td><td>Biblioteca, búsqueda y listas de reproducción</td></tr>
-        <tr><td>Formato de audio (códec, frecuencia de muestreo, profundidad de bits, tasa de bits)</td><td>Indicadores de audio sin pérdida y Hi-Res</td></tr>
-        <tr><td>Letras incluidas en los archivos de música y archivos de letras (<code>.lrc</code>) de la misma carpeta</td><td>Mostrar las letras</td></tr>
-        <tr><td>Letras que añades (guardadas como archivo <code>.lrc</code> en la carpeta de música o en la app)</td><td>Mostrar las letras</td></tr>
-        <tr><td>Volumen de las canciones medido por la app (Android)</td><td>Igualar el volumen</td></tr>
-        <tr><td>Historial de reproducción (canciones reproducidas u omitidas y cuándo), valoraciones, favoritos y canciones excluidas</td><td>Reglas de las listas inteligentes, reproducción aleatoria y estadísticas de escucha</td></tr>
-        <tr><td>Listas de reproducción y reglas de las listas inteligentes</td><td>Listas de reproducción</td></tr>
-        <tr><td>Fragmentos de repetición guardados (nombre, inicio y fin)</td><td>Repetición A–B</td></tr>
-        <tr><td>Ajustes (carpetas de música, idioma, tema, pestaña inicial, velocidad de reproducción, duración del salto, modo de repetición, igualar volumen, ecualizador, número de veces y pausas de la repetición A–B, etc.)</td><td>Conservar tus ajustes</td></tr>
-        <tr><td>Última cola, canción, posición y fragmento de repetición que escuchabas</td><td>Continuar donde lo dejaste al volver a abrir la app y widget de la pantalla de inicio</td></tr>
-        <tr><td>Tipo de dispositivo de salida conectado (altavoz del dispositivo, cable, Bluetooth)</td><td>Aplicar los preajustes del ecualizador por salida y preguntar antes de reproducir por el altavoz del dispositivo</td></tr>
-        <tr><td>Si has comprado Premium</td><td>Desbloquear las funciones que compraste</td></tr>
-      </tbody>
-    </table></div>
-    <p>La app lee el texto del portapapeles solo cuando tocas «Pegar» al añadir una letra, y lo usa únicamente como letra.</p>
-
-    <h2 id="es-3">3. Permisos</h2>
-    <div class="table"><table>
-      <thead><tr><th>Permiso</th><th>Motivo</th></tr></thead>
-      <tbody>
-        <tr><td>Acceso a música y audio (<code>READ_MEDIA_AUDIO</code>; lectura del almacenamiento en Android 12 y versiones anteriores)</td><td>Encontrar y reproducir los archivos de música de tu dispositivo</td></tr>
-        <tr><td>Escritura en el almacenamiento (Android 10 y versiones anteriores)</td><td>Editar etiquetas, eliminar canciones y guardar letras cuando lo pides</td></tr>
-        <tr><td>Servicio en primer plano (reproducción multimedia) y evitar la suspensión</td><td>Seguir reproduciendo música con la pantalla apagada o mientras usas otras apps, y mostrar los controles en las notificaciones y en la pantalla de bloqueo</td></tr>
-        <tr><td>Facturación de Google Play (<code>com.android.vending.BILLING</code>)</td><td>Compra dentro de la app</td></tr>
-        <tr><td>Internet y estado de la red</td><td>Permite que la biblioteca de facturación de Google Play se comunique con Google. La biblioteca de reproducción de música también comprueba el estado de la red, pero la app no usa estos permisos para enviar tu información.</td></tr>
-      </tbody>
-    </table></div>
-    <p>En Android 11 y versiones posteriores, el sistema te pide permiso para cada archivo antes de que la app edite sus etiquetas o lo elimine. Solo se modifican o eliminan los archivos que autorizas.</p>
-
-    <h2 id="es-4">4. Almacenamiento y eliminación</h2>
-    <ul>
-      <li>Los datos de la app se guardan en el almacenamiento privado de la app en tu dispositivo.</li>
-      <li>Si borras los datos de la app en <strong>Ajustes → Aplicaciones → S.M.A.R.T → Almacenamiento → Borrar datos</strong> o desinstalas la app, se eliminan todos sus datos. Los archivos de música que ya estaban en tu dispositivo no se eliminan, pero sí las copias que hizo la app cuando usaste <strong>Importar archivos</strong>.</li>
-      <li>Las letras que añades se guardan como archivo <code>.lrc</code> en la misma carpeta que el archivo de música, o dentro de la app si no se puede escribir en esa carpeta. Los archivos <code>.lrc</code> de tu carpeta de música se conservan aunque borres los datos de la app o la desinstales. Si ya no los necesitas, elimínalos en el editor de letras antes de desinstalar la app o bórralos tú mismo.</li>
-      <li>Cuando tocas <strong>Crear archivo de copia de seguridad</strong> en los ajustes, la app guarda en el lugar que elijas un archivo con la ubicación y las etiquetas de las canciones, el historial de reproducción (incluidas las omitidas), las valoraciones, los favoritos, las canciones excluidas y las reglas de exclusión, los fragmentos guardados, las letras guardadas en la app, las listas de reproducción, la ubicación de las carpetas de música y los ajustes. Si eliges un servicio de almacenamiento en la nube, el archivo se guarda allí. El archivo no está cifrado y se conserva aunque borres los datos de la app, así que elimínalo tú cuando ya no lo necesites.</li>
-      <li>Cuando tocas <strong>Exportar como M3U</strong> en el menú de una lista, la app guarda en el lugar que elijas un archivo con el nombre de la lista y la ubicación, el artista, el título y la duración de cada canción. Este archivo tampoco está cifrado, así que elimínalo tú cuando ya no lo necesites.</li>
-      <li>Tu compra queda asociada a tu cuenta de Google, así que puedes recuperarla con <strong>Restaurar compra</strong> después de borrar los datos o reinstalar la app.</li>
-      <li>Si tienes activada la copia de seguridad de Google en los ajustes de tu dispositivo, la copia de seguridad automática de Android puede guardar los ajustes y los datos de la biblioteca de la app en tu cuenta de Google. Google gestiona esta copia y el desarrollador no puede verla. Puedes desactivarla en los ajustes de tu dispositivo.</li>
-    </ul>
-
-    <h2 id="es-5">5. Compra dentro de la app</h2>
-    <p>La app es gratuita. Un pago único (Premium) desbloquea listas inteligentes y preajustes propios del ecualizador ilimitados, preajustes por salida, la elección de un preajuste para cada género, las funciones de práctica de la repetición A–B (repetición automática, fragmentos guardados, reproducción seguida de los fragmentos guardados, una sola línea de la letra, número de veces y pausas) y las estadísticas de escucha anuales.</p>
-    <ul>
-      <li><strong>Google Play</strong> gestiona el pago. Google recibe los datos de pago, como el método de pago, el nombre y el correo electrónico, conforme a la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. El desarrollador no recibe los datos de tu método de pago.</li>
-      <li>Según las políticas de Google Play, el desarrollador puede ver en Play Console la información del pedido que proporciona Google (número de pedido, producto, importe, fecha de compra, etc.). Solo se usa para gestionar reembolsos y consultas.</li>
-      <li>La biblioteca de facturación de Google Play incluida en la app puede comunicarse con Google para procesar los pagos y comprobar que la facturación funciona correctamente.</li>
-      <li>La app solo guarda en tu dispositivo si has comprado Premium, para que puedas usar las funciones compradas sin conexión a internet.</li>
-    </ul>
-
-    <h2 id="es-6">6. Cesión a terceros</h2>
-    <p>Aparte de que Google gestiona los pagos de las compras dentro de la app (<a href="#es-5">5. Compra dentro de la app</a>), la app no comparte ni vende información a terceros.</p>
-    <p>Cuando tocas «Compartir app» en el menú, solo se envían una breve presentación y un enlace a la app que elijas. No se incluye ninguna información tuya, como tu música o tu historial de reproducción.</p>
-
-    <h2 id="es-7">7. Privacidad de los menores</h2>
-    <p>La app no recopila datos personales de nadie, tampoco de los menores.</p>
-
-    <h2 id="es-8">8. Cambios</h2>
-    <p>Si esta política cambia, la nueva versión y su fecha de entrada en vigor se publicarán en esta página. Los cambios importantes en la forma en que la app maneja la información también se indicarán en las notas de la versión de la app.</p>
-
-    <h2 id="es-9">9. Contacto</h2>
-    <p>Para consultas sobre privacidad, escribe a este correo:</p>
-    <ul>
-      <li>Correo electrónico: <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="fr" lang="fr">
-    <h1>Politique de confidentialité de S.M.A.R.T</h1>
-    <p class="effective">Date d’entrée en vigueur : 1er janvier 2027</p>
-
-    <p>S.M.A.R.T (« l’application ») est un lecteur de musique local qui lit les fichiers musicaux enregistrés sur votre appareil. Cette politique explique quelles informations l’application traite et où elles sont enregistrées.</p>
-
-    <h2 id="fr-1">1. Résumé</h2>
-    <ul>
-      <li>L’application <strong>ne collecte et ne transmet aucune</strong> donnée personnelle.</li>
-      <li>L’application n’utilise ni serveur, ni publicité, ni outil d’analyse, ni rapport de plantage.</li>
-      <li>Google Play gère le paiement lorsque vous achetez la fonction payante. Pour cela, seule la bibliothèque de facturation Google Play intégrée à l’application communique avec Google (<a href="#fr-5">5. Achat intégré</a>).</li>
-      <li>Tout ce que crée l’application est enregistré <strong>uniquement sur votre appareil</strong>.</li>
-    </ul>
-
-    <h2 id="fr-2">2. Informations traitées sur votre appareil</h2>
-    <p>Pour fournir ses fonctions, l’application lit ou enregistre les informations suivantes uniquement sur votre appareil. Rien n’est envoyé à qui que ce soit, pas même au développeur.</p>
-    <div class="table"><table>
-      <thead><tr><th>Informations</th><th>Utilisation</th></tr></thead>
-      <tbody>
-        <tr><td>Emplacement et tags des fichiers musicaux (titre, artiste, album, genre, année, pochette, etc.)</td><td>Bibliothèque, recherche, playlists</td></tr>
-        <tr><td>Format audio (codec, fréquence d’échantillonnage, profondeur de bits, débit)</td><td>Indications « Sans perte » et « Hi-Res »</td></tr>
-        <tr><td>Paroles contenues dans les fichiers musicaux et fichiers de paroles (<code>.lrc</code>) du même dossier</td><td>Affichage des paroles</td></tr>
-        <tr><td>Paroles que vous ajoutez (enregistrées dans un fichier <code>.lrc</code> du dossier de musique ou dans l’application)</td><td>Affichage des paroles</td></tr>
-        <tr><td>Volume sonore des morceaux mesuré par l’application (Android)</td><td>Égalisation du volume</td></tr>
-        <tr><td>Historique d’écoute (morceaux lus ou passés, et quand), notes, favoris, morceaux exclus</td><td>Règles des playlists intelligentes, lecture aléatoire, statistiques d’écoute</td></tr>
-        <tr><td>Playlists et règles des playlists intelligentes</td><td>Playlists</td></tr>
-        <tr><td>Passages à répéter enregistrés (nom, début et fin)</td><td>Répétition A–B</td></tr>
-        <tr><td>Réglages (dossiers de musique, langue, thème, onglet de démarrage, vitesse de lecture, durée du saut, mode de répétition, égalisation du volume, égaliseur, nombre d’écoutes et pauses de la répétition A–B, etc.)</td><td>Conservation de vos réglages</td></tr>
-        <tr><td>Dernière file d’attente écoutée, avec le morceau, la position et le passage répété</td><td>Reprise de l’écoute à la réouverture de l’application, widget de l’écran d’accueil</td></tr>
-        <tr><td>Type de sortie audio connectée (haut-parleur de l’appareil, filaire, Bluetooth)</td><td>Application des préréglages d’égaliseur par sortie, demande de confirmation avant la lecture sur le haut-parleur de l’appareil</td></tr>
-        <tr><td>Achat ou non de Premium</td><td>Déblocage des fonctions achetées</td></tr>
-      </tbody>
-    </table></div>
-    <p>L’application lit le texte du presse-papiers uniquement lorsque vous touchez « Coller » en ajoutant des paroles, et ne l’utilise que comme paroles.</p>
-
-    <h2 id="fr-3">3. Autorisations</h2>
-    <div class="table"><table>
-      <thead><tr><th>Autorisation</th><th>Raison</th></tr></thead>
-      <tbody>
-        <tr><td>Accès à la musique et aux fichiers audio (<code>READ_MEDIA_AUDIO</code> ; lecture du stockage sous Android 12 et versions antérieures)</td><td>Trouver et lire les fichiers musicaux de votre appareil</td></tr>
-        <tr><td>Écriture sur le stockage (Android 10 et versions antérieures)</td><td>Modifier les tags, supprimer des morceaux et enregistrer des paroles à votre demande</td></tr>
-        <tr><td>Service de premier plan (lecture de contenu multimédia), maintien en activité</td><td>Poursuivre la lecture lorsque l’écran est éteint ou que vous utilisez d’autres applications, et afficher les commandes dans les notifications et sur l’écran de verrouillage</td></tr>
-        <tr><td>Facturation Google Play (<code>com.android.vending.BILLING</code>)</td><td>Achat intégré</td></tr>
-        <tr><td>Internet, état du réseau</td><td>Permet à la bibliothèque de facturation Google Play de communiquer avec Google. La bibliothèque de lecture musicale vérifie aussi l’état du réseau, mais l’application n’utilise pas ces autorisations pour envoyer vos informations.</td></tr>
-      </tbody>
-    </table></div>
-    <p>Sous Android 11 et versions ultérieures, le système vous demande votre accord pour chaque fichier avant que l’application modifie ses tags ou le supprime. Seuls les fichiers que vous autorisez sont modifiés ou supprimés.</p>
-
-    <h2 id="fr-4">4. Stockage et suppression</h2>
-    <ul>
-      <li>Les données de l’application sont enregistrées dans son espace de stockage privé, sur votre appareil.</li>
-      <li>Si vous effacez les données de l’application dans <strong>Paramètres → Applications → S.M.A.R.T → Stockage → Effacer les données</strong> ou si vous la désinstallez, toutes ses données sont supprimées. Les fichiers musicaux déjà présents sur votre appareil ne sont pas supprimés, mais les copies créées par l’application avec <strong>Importer des fichiers</strong> le sont.</li>
-      <li>Les paroles que vous ajoutez sont enregistrées dans un fichier <code>.lrc</code>, dans le même dossier que le fichier musical, ou dans l’application s’il est impossible d’écrire dans ce dossier. Un fichier <code>.lrc</code> placé dans votre dossier de musique est conservé même si vous effacez les données de l’application ou la désinstallez. Si vous n’en avez plus besoin, supprimez-le dans l’éditeur de paroles avant la désinstallation, ou supprimez-le vous-même.</li>
-      <li>Lorsque vous touchez <strong>Créer un fichier de sauvegarde</strong> dans les réglages, l’application enregistre à l’emplacement de votre choix un fichier contenant l’emplacement et les tags des morceaux, l’historique d’écoute (y compris les morceaux passés), les notes, les favoris, les morceaux exclus et les règles d’exclusion, les passages enregistrés, les paroles enregistrées dans l’application, les playlists, l’emplacement des dossiers de musique et les réglages. Si vous choisissez un service de stockage en ligne, le fichier y est enregistré. Ce fichier n’est pas chiffré et il est conservé même si vous effacez les données de l’application : supprimez-le vous-même lorsque vous n’en avez plus besoin.</li>
-      <li>Lorsque vous touchez <strong>Exporter en M3U</strong> dans le menu d’une playlist, l’application enregistre à l’emplacement de votre choix un fichier contenant le nom de la playlist ainsi que l’emplacement, l’artiste, le titre et la durée de chaque morceau. Ce fichier n’est pas chiffré non plus : supprimez-le vous-même lorsque vous n’en avez plus besoin.</li>
-      <li>Votre achat reste associé à votre compte Google. Vous pouvez donc le récupérer avec <strong>Restaurer l’achat</strong> après avoir effacé les données ou réinstallé l’application.</li>
-      <li>Si la sauvegarde Google est activée dans les paramètres de votre appareil, la sauvegarde automatique d’Android peut sauvegarder les réglages et les données de bibliothèque de l’application dans votre compte Google. Google gère cette sauvegarde et le développeur ne peut pas la consulter. Vous pouvez la désactiver dans les paramètres de votre appareil.</li>
-    </ul>
-
-    <h2 id="fr-5">5. Achat intégré</h2>
-    <p>L’application est gratuite. Un achat unique (Premium) débloque un nombre illimité de playlists intelligentes et de préréglages d’égaliseur personnels, les préréglages par sortie, le choix d’un préréglage pour chaque genre, les fonctions d’entraînement de la répétition A–B (répétition automatique, passages enregistrés, écoute à la suite des passages enregistrés, une seule ligne de paroles, nombre d’écoutes et pauses) et les statistiques d’écoute annuelles.</p>
-    <ul>
-      <li><strong>Google Play</strong> gère le paiement. Google reçoit les informations de paiement, comme le mode de paiement, le nom et l’adresse e-mail, conformément aux <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>. Le développeur ne reçoit pas les détails de votre mode de paiement.</li>
-      <li>Conformément au règlement de Google Play, le développeur peut consulter dans la Play Console les informations de commande fournies par Google (numéro de commande, produit, montant, date d’achat, etc.). Elles servent uniquement à traiter les remboursements et les questions.</li>
-      <li>La bibliothèque de facturation Google Play intégrée à l’application peut communiquer avec Google pour traiter les paiements et vérifier que la facturation fonctionne correctement.</li>
-      <li>L’application enregistre uniquement sur votre appareil si vous avez acheté Premium, afin que les fonctions achetées restent utilisables sans connexion Internet.</li>
-    </ul>
-
-    <h2 id="fr-6">6. Partage avec des tiers</h2>
-    <p>Hormis le traitement par Google du paiement des achats intégrés (<a href="#fr-5">5. Achat intégré</a>), l’application ne partage ni ne vend aucune information à des tiers.</p>
-    <p>Lorsque vous touchez « Partager l’appli » dans le menu, seuls un court texte de présentation et un lien sont transmis à l’application que vous choisissez. Aucune de vos informations, comme votre musique ou votre historique d’écoute, n’est incluse.</p>
-
-    <h2 id="fr-7">7. Protection des enfants</h2>
-    <p>L’application ne collecte les données personnelles de personne, y compris des enfants.</p>
-
-    <h2 id="fr-8">8. Modifications</h2>
-    <p>Si cette politique change, la nouvelle version et sa date d’entrée en vigueur seront publiées sur cette page. Les changements importants dans la façon dont l’application traite les informations seront aussi signalés dans les notes de version de l’application.</p>
-
-    <h2 id="fr-9">9. Contact</h2>
-    <p>Pour toute question sur la confidentialité, écrivez à l’adresse suivante :</p>
-    <ul>
-      <li>E-mail : <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="pt" lang="pt">
-    <h1>Política de Privacidade do S.M.A.R.T</h1>
-    <p class="effective">Data de vigência: 1º de janeiro de 2027</p>
-
-    <p>O S.M.A.R.T ("o app") é um player de música local que reproduz os arquivos de música salvos no seu aparelho. Esta política explica quais informações o app utiliza e onde elas ficam armazenadas.</p>
-
-    <h2 id="pt-1">1. Resumo</h2>
-    <ul>
-      <li>O app <strong>não coleta nem transmite</strong> nenhum dado pessoal.</li>
-      <li>O app não usa servidores, anúncios, ferramentas de análise nem relatórios de falhas.</li>
-      <li>O Google Play processa o pagamento quando você compra o recurso pago. Para isso, somente a biblioteca de faturamento do Google Play incluída no app se comunica com o Google (<a href="#pt-5">5. Compra no app</a>).</li>
-      <li>Tudo o que o app cria fica armazenado <strong>somente no seu aparelho</strong>.</li>
-    </ul>
-
-    <h2 id="pt-2">2. Informações utilizadas no seu aparelho</h2>
-    <p>Para oferecer seus recursos, o app lê ou salva as informações abaixo somente no seu aparelho. Nada disso é enviado a ninguém, nem mesmo ao desenvolvedor.</p>
-    <div class="table"><table>
-      <thead><tr><th>Informação</th><th>Para que é usada</th></tr></thead>
-      <tbody>
-        <tr><td>Local e tags dos arquivos de música (título, artista, álbum, gênero, ano, capa etc.)</td><td>Biblioteca, busca e playlists</td></tr>
-        <tr><td>Formato de áudio (codec, taxa de amostragem, profundidade de bits, taxa de bits)</td><td>Indicações de áudio sem perdas e Hi-Res</td></tr>
-        <tr><td>Letras contidas nos arquivos de música e arquivos de letras (<code>.lrc</code>) na mesma pasta</td><td>Exibição das letras</td></tr>
-        <tr><td>Letras que você adiciona (salvas como arquivo <code>.lrc</code> na pasta de músicas ou no app)</td><td>Exibição das letras</td></tr>
-        <tr><td>Volume das músicas medido pelo app (Android)</td><td>Igualar o volume</td></tr>
-        <tr><td>Histórico de reprodução (músicas tocadas ou puladas e quando), avaliações, favoritas e músicas ignoradas</td><td>Regras das playlists inteligentes, reprodução aleatória e estatísticas de audição</td></tr>
-        <tr><td>Playlists e regras das playlists inteligentes</td><td>Playlists</td></tr>
-        <tr><td>Trechos de repetição salvos (nome, início e fim)</td><td>Repetição A–B</td></tr>
-        <tr><td>Configurações (pastas de músicas, idioma, tema, aba inicial, velocidade de reprodução, duração do salto, modo de repetição, igualar volume, equalizador, número de vezes e pausas da repetição A–B etc.)</td><td>Manter suas configurações</td></tr>
-        <tr><td>Última fila, música, posição e trecho de repetição que você estava ouvindo</td><td>Continuar de onde parou ao abrir o app de novo e widget da tela inicial</td></tr>
-        <tr><td>Tipo de saída de áudio conectada (alto-falante do aparelho, com fio, Bluetooth)</td><td>Aplicar as predefinições do equalizador por saída e perguntar antes de tocar no alto-falante do aparelho</td></tr>
-        <tr><td>Se você comprou o Premium</td><td>Liberar os recursos comprados</td></tr>
-      </tbody>
-    </table></div>
-    <p>O app lê o texto da área de transferência somente quando você toca em "Colar" ao adicionar uma letra, e o usa apenas como letra.</p>
-
-    <h2 id="pt-3">3. Permissões</h2>
-    <div class="table"><table>
-      <thead><tr><th>Permissão</th><th>Motivo</th></tr></thead>
-      <tbody>
-        <tr><td>Acesso a músicas e áudio (<code>READ_MEDIA_AUDIO</code>; leitura do armazenamento no Android 12 e em versões anteriores)</td><td>Encontrar e tocar os arquivos de música do seu aparelho</td></tr>
-        <tr><td>Gravação no armazenamento (Android 10 e versões anteriores)</td><td>Editar tags, excluir músicas e salvar letras quando você pede</td></tr>
-        <tr><td>Serviço em primeiro plano (reprodução de mídia) e impedir a suspensão</td><td>Continuar tocando música com a tela desligada ou em outros apps e mostrar os controles nas notificações e na tela de bloqueio</td></tr>
-        <tr><td>Faturamento do Google Play (<code>com.android.vending.BILLING</code>)</td><td>Compra no app</td></tr>
-        <tr><td>Internet e estado da rede</td><td>Permite que a biblioteca de faturamento do Google Play se comunique com o Google. A biblioteca de reprodução de música também verifica o estado da rede, mas o app não usa essas permissões para enviar suas informações.</td></tr>
-      </tbody>
-    </table></div>
-    <p>No Android 11 e em versões posteriores, o sistema pede sua permissão para cada arquivo antes que o app edite as tags ou exclua o arquivo. Somente os arquivos que você permitir são alterados ou excluídos.</p>
-
-    <h2 id="pt-4">4. Armazenamento e exclusão</h2>
-    <ul>
-      <li>Os dados do app ficam no armazenamento privado do app no seu aparelho.</li>
-      <li>Se você limpar os dados do app em <strong>Configurações → Apps → S.M.A.R.T → Armazenamento → Limpar dados</strong> ou desinstalar o app, todos os dados dele serão excluídos. Os arquivos de música que já estavam no seu aparelho não são excluídos, mas as cópias que o app fez quando você usou <strong>Importar arquivos</strong> são.</li>
-      <li>As letras que você adiciona são salvas como arquivo <code>.lrc</code> na mesma pasta do arquivo de música, ou dentro do app se não for possível gravar nessa pasta. Um arquivo <code>.lrc</code> na sua pasta de músicas permanece mesmo que você limpe os dados do app ou o desinstale. Se não precisar mais dele, exclua-o no editor de letras antes de desinstalar o app ou exclua-o você mesmo.</li>
-      <li>Quando você toca em <strong>Criar arquivo de backup</strong> nas configurações, o app salva no local escolhido por você um arquivo com o local e as tags das músicas, o histórico de reprodução (incluindo as puladas), as avaliações, as favoritas, as músicas ignoradas e as regras para ignorar, os trechos salvos, as letras salvas no app, as playlists, o local das pastas de músicas e as configurações. Se você escolher um serviço de armazenamento em nuvem, o arquivo ficará salvo nele. O arquivo não é criptografado e permanece mesmo que você limpe os dados do app. Por isso, exclua-o quando não precisar mais dele.</li>
-      <li>Quando você toca em <strong>Exportar como M3U</strong> no menu de uma playlist, o app salva no local escolhido por você um arquivo com o nome da playlist e o local, o artista, o título e a duração de cada música. Esse arquivo também não é criptografado. Por isso, exclua-o quando não precisar mais dele.</li>
-      <li>Sua compra fica vinculada à sua Conta do Google. Assim, você pode recuperá-la com <strong>Restaurar compra</strong> depois de limpar os dados ou reinstalar o app.</li>
-      <li>Se o backup do Google estiver ativado nas configurações do seu aparelho, o backup automático do Android poderá salvar as configurações e os dados da biblioteca do app na sua Conta do Google. O Google gerencia esse backup, e o desenvolvedor não pode vê-lo. Você pode desativá-lo nas configurações do aparelho.</li>
-    </ul>
-
-    <h2 id="pt-5">5. Compra no app</h2>
-    <p>O app é gratuito. Uma compra única (Premium) libera playlists inteligentes e predefinições próprias do equalizador ilimitadas, predefinições por saída, a escolha de uma predefinição para cada gênero, os recursos de prática da repetição A–B (repetição automática, trechos salvos, reprodução em sequência dos trechos salvos, uma única linha da letra, número de vezes e pausas) e as estatísticas de audição anuais.</p>
-    <ul>
-      <li>O <strong>Google Play</strong> processa o pagamento. O Google recebe as informações de pagamento, como forma de pagamento, nome e e-mail, de acordo com a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. O desenvolvedor não recebe os dados da sua forma de pagamento.</li>
-      <li>De acordo com as políticas do Google Play, o desenvolvedor pode ver no Play Console as informações do pedido fornecidas pelo Google (número do pedido, produto, valor, data da compra etc.). Elas são usadas somente para tratar reembolsos e dúvidas.</li>
-      <li>A biblioteca de faturamento do Google Play incluída no app pode se comunicar com o Google para processar pagamentos e verificar se o faturamento funciona corretamente.</li>
-      <li>O app salva no seu aparelho somente se você comprou o Premium, para que os recursos comprados funcionem sem conexão com a internet.</li>
-    </ul>
-
-    <h2 id="pt-6">6. Compartilhamento com terceiros</h2>
-    <p>Exceto pelo processamento dos pagamentos de compras no app pelo Google (<a href="#pt-5">5. Compra no app</a>), o app não compartilha nem vende informações a terceiros.</p>
-    <p>Quando você toca em "Compartilhar app" no menu, somente uma breve apresentação e um link são enviados ao app que você escolher. Nenhuma informação sua, como suas músicas ou seu histórico de reprodução, é incluída.</p>
-
-    <h2 id="pt-7">7. Privacidade das crianças</h2>
-    <p>O app não coleta dados pessoais de ninguém, incluindo crianças.</p>
-
-    <h2 id="pt-8">8. Alterações</h2>
-    <p>Se esta política mudar, a nova versão e a data de vigência serão publicadas nesta página. Mudanças importantes na forma como o app utiliza as informações também serão informadas nas notas da versão do app.</p>
-
-    <h2 id="pt-9">9. Contato</h2>
-    <p>Em caso de dúvidas sobre privacidade, escreva para este e-mail:</p>
-    <ul>
-      <li>E-mail: <a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="ja" lang="ja">
-    <h1>S.M.A.R.T プライバシーポリシー</h1>
-    <p class="effective">施行日：2027年1月1日</p>
-
-    <p>S.M.A.R.T（以下「本アプリ」）は、端末に保存された音楽ファイルを再生するローカル音楽プレーヤーです。このポリシーでは、本アプリがどのような情報を扱い、その情報がどこに保存されるかを説明します。</p>
-
-    <h2 id="ja-1">1. 概要</h2>
-    <ul>
-      <li>本アプリは個人情報を<strong>収集せず、外部に送信しません</strong>。</li>
-      <li>本アプリはサーバー、広告、分析ツール、クラッシュレポートツールを使用しません。</li>
-      <li>有料機能を購入する際の決済はGoogle Playが処理します。そのために、本アプリに含まれるGoogle Play決済ライブラリだけがGoogleと通信します（<a href="#ja-5">5. アプリ内購入</a>）。</li>
-      <li>本アプリが作成するすべてのデータは、<strong>お使いの端末内にのみ</strong>保存されます。</li>
-    </ul>
-
-    <h2 id="ja-2">2. 本アプリが端末内で扱う情報</h2>
-    <p>本アプリは、機能を提供するために、以下の情報を端末内でのみ読み取り、または保存します。これらの情報は、開発者を含め、誰にも送信されません。</p>
-    <div class="table"><table>
-      <thead><tr><th>情報</th><th>用途</th></tr></thead>
-      <tbody>
-        <tr><td>音楽ファイルの場所とタグ（タイトル、アーティスト、アルバム、ジャンル、年、アートワークなど）</td><td>ライブラリ、検索、プレイリスト</td></tr>
-        <tr><td>音源の形式（コーデック、サンプルレート、ビット深度、ビットレート）</td><td>ロスレス・ハイレゾの表示</td></tr>
-        <tr><td>音楽ファイルに含まれる歌詞と、同じフォルダにある歌詞ファイル（<code>.lrc</code>）</td><td>歌詞の表示</td></tr>
-        <tr><td>ユーザーが追加した歌詞（音楽フォルダの<code>.lrc</code>ファイル、または本アプリ内に保存）</td><td>歌詞の表示</td></tr>
-        <tr><td>本アプリが測定した曲の音量（Android）</td><td>音量をそろえる機能</td></tr>
-        <tr><td>再生履歴（再生またはスキップした曲と日時）、評価、お気に入り、除外した曲</td><td>スマートプレイリストのルール、シャッフル再生、再生の統計</td></tr>
-        <tr><td>プレイリストとスマートプレイリストのルール</td><td>プレイリスト機能</td></tr>
-        <tr><td>保存したリピート区間（名前、開始時間と終了時間）</td><td>区間リピート</td></tr>
-        <tr><td>設定（音楽フォルダ、言語、テーマ、起動時のタブ、再生速度、一度に移動する時間、リピートモード、音量をそろえる、イコライザー、区間を聴く回数と休止時間など）</td><td>ユーザーが選んだ設定の維持</td></tr>
-        <tr><td>最後に聴いていた再生待ちリストと曲、再生位置、リピートしていた区間</td><td>アプリを開き直したときの続きからの再生、ホーム画面のウィジェット</td></tr>
-        <tr><td>接続中の出力先の種類（本体スピーカー、有線、Bluetooth）</td><td>出力先ごとのイコライザープリセットの適用、本体スピーカーで再生する前の確認</td></tr>
-        <tr><td>プレミアムを購入したかどうか</td><td>購入した機能の利用</td></tr>
-      </tbody>
-    </table></div>
-    <p>クリップボードのテキストは、歌詞を追加する画面でユーザーが「貼り付け」をタップしたときにのみ読み取ります。貼り付けたテキストは歌詞としてのみ使用します。</p>
-
-    <h2 id="ja-3">3. 本アプリが求める権限</h2>
-    <div class="table"><table>
-      <thead><tr><th>権限</th><th>理由</th></tr></thead>
-      <tbody>
-        <tr><td>音楽とオーディオへのアクセス（<code>READ_MEDIA_AUDIO</code>、Android 12以下ではストレージの読み取り）</td><td>端末内の音楽ファイルの検索と再生</td></tr>
-        <tr><td>ストレージへの書き込み（Android 10以下）</td><td>ユーザーが求めたタグの編集、曲の削除、歌詞の保存</td></tr>
-        <tr><td>フォアグラウンドサービス（メディアの再生）、スリープの防止</td><td>画面がオフのときや他のアプリの使用中も音楽の再生を続け、通知やロック画面で操作できるようにするため</td></tr>
-        <tr><td>Google Play決済（<code>com.android.vending.BILLING</code>）</td><td>アプリ内購入</td></tr>
-        <tr><td>インターネット、ネットワーク状態の確認</td><td>Google Play決済ライブラリがGoogleと通信するため。音楽再生ライブラリもネットワーク状態を確認しますが、本アプリがこれらの権限を使ってユーザーの情報を送信することはありません。</td></tr>
-      </tbody>
-    </table></div>
-    <p>Android 11以上でタグを編集したり曲を削除したりするときは、システムがファイルごとに許可を求めます。ユーザーが許可したファイルだけが変更または削除されます。</p>
-
-    <h2 id="ja-4">4. 保存と削除</h2>
-    <ul>
-      <li>本アプリのデータは、端末内のアプリ専用ストレージに保存されます。</li>
-      <li><strong>設定 → アプリ → S.M.A.R.T → ストレージ → データを消去</strong>を選ぶか、本アプリをアンインストールすると、本アプリのデータはすべて削除されます。もともと端末にあった音楽ファイルは削除されませんが、<strong>ファイルを直接取り込む</strong>で本アプリ内にコピーしたファイルは一緒に削除されます。</li>
-      <li>追加した歌詞は、音楽ファイルと同じフォルダに<code>.lrc</code>ファイルとして保存されます。そのフォルダに書き込めない場合は、本アプリ内に保存されます。音楽フォルダに保存した<code>.lrc</code>ファイルは、本アプリのデータを消去したり、本アプリをアンインストールしたりしても残ります。不要な場合は、アンインストールする前に歌詞の編集画面で削除するか、ご自身で削除してください。</li>
-      <li>設定で<strong>バックアップファイルを作成</strong>をタップすると、曲の場所とタグ、再生履歴（スキップの記録を含む）、評価、お気に入り、除外した曲と除外ルール、保存した区間、本アプリ内に保存した歌詞、プレイリスト、音楽フォルダの場所、設定を含むファイルが、ユーザーが選んだ場所に保存されます。クラウドストレージを選ぶと、そのサービスに保存されます。このファイルは暗号化されず、本アプリのデータを消去しても残るため、不要になったらご自身で削除してください。</li>
-      <li>プレイリストのメニューで<strong>M3Uで書き出す</strong>をタップすると、プレイリスト名と、各曲の場所、アーティスト、タイトル、長さを含むファイルが、ユーザーが選んだ場所に保存されます。このファイルも暗号化されないため、不要になったらご自身で削除してください。</li>
-      <li>購入の記録はユーザーのGoogleアカウントに残るため、データを消去したり本アプリを再インストールしたりしても、<strong>購入を復元</strong>で元に戻せます。</li>
-      <li>端末の設定でGoogleバックアップをオンにしている場合、Androidの自動バックアップ機能により、本アプリの設定とライブラリのデータがユーザーのGoogleアカウントにバックアップされることがあります。このバックアップはGoogleが管理し、開発者は閲覧できません。バックアップは端末の設定でオフにできます。</li>
-    </ul>
-
-    <h2 id="ja-5">5. アプリ内購入</h2>
-    <p>本アプリは無料です。プレミアムを一度購入すると、スマートプレイリストと自分で保存するイコライザープリセットを無制限に作成でき、出力先ごとのプリセット、ジャンルごとに自分で選ぶプリセット、区間リピートの練習機能（自動リピート、区間の保存、保存した区間の連続再生、歌詞1行の繰り返し、聴く回数、休止時間）、年間の再生の統計を利用できます。</p>
-    <ul>
-      <li>決済は<strong>Google Play</strong>が処理します。支払い方法、氏名、メールアドレスなどの決済情報はGoogleが受け取り、<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>に従って取り扱います。開発者が支払い方法の情報を受け取ることはありません。</li>
-      <li>開発者は、Google Playのポリシーに基づいてGoogleが提供する注文情報（注文番号、商品、金額、購入日など）をPlay Consoleで確認できます。この情報は、払い戻しとお問い合わせへの対応にのみ使用します。</li>
-      <li>本アプリに含まれるGoogle Play決済ライブラリは、決済を処理し、決済機能が正しく動作しているかを確認するために、Googleと通信することがあります。</li>
-      <li>本アプリは、購入したかどうかだけを端末に保存し、インターネットに接続していなくても購入した機能を使えるようにします。</li>
-    </ul>
-
-    <h2 id="ja-6">6. 第三者への提供</h2>
-    <p>アプリ内購入の決済をGoogleが処理すること（<a href="#ja-5">5. アプリ内購入</a>）を除き、本アプリは情報を第三者に提供または販売しません。</p>
-    <p>メニューで「アプリを共有」をタップすると、アプリの紹介文とリンクだけが、ユーザーが選んだアプリに渡されます。音楽や再生履歴など、ユーザーの情報は含まれません。</p>
-
-    <h2 id="ja-7">7. 子どものプライバシー</h2>
-    <p>本アプリは、子どもを含め、いかなるユーザーからも個人情報を収集しません。</p>
-
-    <h2 id="ja-8">8. ポリシーの変更</h2>
-    <p>このポリシーを変更する場合は、新しい内容と施行日をこのページに掲載します。本アプリの情報の扱い方が大きく変わる場合は、アプリの更新内容でもお知らせします。</p>
-
-    <h2 id="ja-9">9. お問い合わせ</h2>
-    <p>プライバシーに関するお問い合わせは、以下のメールアドレスまでお送りください。</p>
-    <ul>
-      <li>メール：<a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="zh-Hant" lang="zh-Hant">
-    <h1>S.M.A.R.T 隱私權政策</h1>
-    <p class="effective">生效日期：2027 年 1 月 1 日</p>
-
-    <p>S.M.A.R.T（以下稱「本應用程式」）是播放裝置中音樂檔案的本機音樂播放器。本政策說明本應用程式會處理哪些資訊，以及這些資訊儲存在哪裡。</p>
-
-    <h2 id="zh-Hant-1">1. 摘要</h2>
-    <ul>
-      <li>本應用程式<strong>不會收集個人資料，也不會將個人資料傳送到外部</strong>。</li>
-      <li>本應用程式不使用伺服器、廣告、分析工具或當機回報工具。</li>
-      <li>購買付費功能時，由 Google Play 處理付款。為此，只有本應用程式內含的 Google Play 帳款服務程式庫會與 Google 通訊（<a href="#zh-Hant-5">5. 應用程式內購買</a>）。</li>
-      <li>本應用程式建立的所有資料都<strong>只儲存在你的裝置上</strong>。</li>
-    </ul>
-
-    <h2 id="zh-Hant-2">2. 在你的裝置上處理的資訊</h2>
-    <p>為了提供各項功能，本應用程式只會在你的裝置上讀取或儲存以下資訊。這些資訊不會傳送給任何人，包括開發者。</p>
-    <div class="table"><table>
-      <thead><tr><th>資訊</th><th>用途</th></tr></thead>
-      <tbody>
-        <tr><td>音樂檔案的位置和標籤（標題、藝人、專輯、類型、年份、封面等）</td><td>音樂庫、搜尋、播放清單</td></tr>
-        <tr><td>音訊格式（編解碼器、取樣率、位元深度、位元率）</td><td>無損與 Hi-Res 標示</td></tr>
-        <tr><td>音樂檔案內含的歌詞，以及同一資料夾中的歌詞檔案（<code>.lrc</code>）</td><td>顯示歌詞</td></tr>
-        <tr><td>你加入的歌詞（以 <code>.lrc</code> 檔案儲存在音樂資料夾，或儲存在本應用程式內）</td><td>顯示歌詞</td></tr>
-        <tr><td>本應用程式測量的歌曲音量（Android）</td><td>音量平衡</td></tr>
-        <tr><td>播放記錄（播放或跳過的歌曲及時間）、評分、最愛、已排除的歌曲</td><td>智慧播放清單規則、隨機播放、聆聽統計</td></tr>
-        <tr><td>播放清單和智慧播放清單規則</td><td>播放清單功能</td></tr>
-        <tr><td>已儲存的重複區段（名稱、開始與結束時間）</td><td>A–B 重複播放</td></tr>
-        <tr><td>設定（音樂資料夾、語言、主題、起始分頁、播放速度、每次跳轉的時間、重複模式、音量平衡、等化器、A–B 重複播放的次數與停頓時間等）</td><td>保留你的設定</td></tr>
-        <tr><td>上次聆聽的待播清單、歌曲、播放位置和重複區段</td><td>重新開啟應用程式時繼續播放、主畫面小工具</td></tr>
-        <tr><td>目前連接的輸出裝置類型（本機喇叭、有線、藍牙）</td><td>依輸出裝置套用等化器預設組合、使用本機喇叭播放前先詢問</td></tr>
-        <tr><td>你是否已購買進階版</td><td>開啟已購買的功能</td></tr>
-      </tbody>
-    </table></div>
-    <p>只有當你在加入歌詞時點一下「貼上」，本應用程式才會讀取剪貼簿中的文字，而且只會當作歌詞使用。</p>
-
-    <h2 id="zh-Hant-3">3. 權限</h2>
-    <div class="table"><table>
-      <thead><tr><th>權限</th><th>原因</th></tr></thead>
-      <tbody>
-        <tr><td>存取音樂和音訊（<code>READ_MEDIA_AUDIO</code>；Android 12 以下版本為讀取儲存空間）</td><td>尋找並播放裝置中的音樂檔案</td></tr>
-        <tr><td>寫入儲存空間（Android 10 以下版本）</td><td>依你的要求編輯標籤、刪除歌曲和儲存歌詞</td></tr>
-        <tr><td>前景服務（媒體播放）、防止裝置休眠</td><td>在螢幕關閉或使用其他應用程式時繼續播放音樂，並可從通知和鎖定畫面操作</td></tr>
-        <tr><td>Google Play 帳款服務（<code>com.android.vending.BILLING</code>）</td><td>應用程式內購買</td></tr>
-        <tr><td>網際網路、網路狀態</td><td>讓 Google Play 帳款服務程式庫與 Google 通訊。音樂播放程式庫也會檢查網路狀態，但本應用程式不會使用這些權限傳送你的資訊。</td></tr>
-      </tbody>
-    </table></div>
-    <p>在 Android 11 以上版本中，本應用程式編輯標籤或刪除歌曲之前，系統會逐一詢問你是否允許變更該檔案。只有你允許的檔案才會變更或刪除。</p>
-
-    <h2 id="zh-Hant-4">4. 儲存與刪除</h2>
-    <ul>
-      <li>本應用程式的資料儲存在裝置上的應用程式專用儲存空間。</li>
-      <li>前往<strong>設定 → 應用程式 → S.M.A.R.T → 儲存空間 → 清除資料</strong>清除資料，或解除安裝本應用程式，都會刪除本應用程式的所有資料。裝置中原有的音樂檔案不會刪除，但使用<strong>直接匯入檔案</strong>複製到本應用程式內的檔案會一併刪除。</li>
-      <li>你加入的歌詞會以 <code>.lrc</code> 檔案儲存在音樂檔案所在的資料夾；如果無法寫入該資料夾，則會儲存在本應用程式內。即使清除本應用程式的資料或解除安裝，音樂資料夾中的 <code>.lrc</code> 檔案仍會保留。如果不再需要，請在解除安裝前於歌詞編輯畫面刪除，或自行刪除。</li>
-      <li>在設定中點一下<strong>建立備份檔案</strong>時，本應用程式會將一個檔案儲存到你選擇的位置，其中包含歌曲的位置和標籤、播放記錄（包括跳過的記錄）、評分、最愛、已排除的歌曲和排除規則、已儲存的區段、儲存在本應用程式內的歌詞、播放清單、音樂資料夾的位置和設定。如果選擇雲端儲存服務，檔案會儲存在該服務中。這個檔案未經加密，清除本應用程式的資料後仍會保留，因此不再需要時請自行刪除。</li>
-      <li>在播放清單選單中點一下<strong>匯出為 M3U</strong> 時，本應用程式會將一個檔案儲存到你選擇的位置，其中包含播放清單名稱，以及每首歌曲的位置、藝人、標題和長度。這個檔案同樣未經加密，不再需要時請自行刪除。</li>
-      <li>購買記錄會保留在你的 Google 帳戶中，因此清除資料或重新安裝後，可以使用<strong>恢復購買</strong>取回。</li>
-      <li>如果你在裝置設定中開啟了 Google 備份，Android 自動備份功能可能會將本應用程式的設定和音樂庫資料備份到你的 Google 帳戶。這項備份由 Google 管理，開發者無法查看。你可以在裝置設定中關閉備份。</li>
-    </ul>
-
-    <h2 id="zh-Hant-5">5. 應用程式內購買</h2>
-    <p>本應用程式可免費使用。只需購買一次進階版，即可無限建立智慧播放清單和自訂等化器預設組合，並使用依輸出裝置套用的預設組合、為各類型指定的預設組合、A–B 重複播放的練習功能（自動重複、儲存區段、依序播放已儲存的區段、單行歌詞重複、播放次數、停頓時間），以及年度聆聽統計。</p>
-    <ul>
-      <li>付款由 <strong>Google Play</strong> 處理。付款方式、姓名、電子郵件等付款資訊由 Google 接收，並依照 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>處理。開發者不會收到你的付款方式資訊。</li>
-      <li>依照 Google Play 政策，開發者可以在 Play Console 中查看 Google 提供的訂單資訊（訂單編號、商品、金額、購買日期等）。這些資訊只用於處理退款和諮詢。</li>
-      <li>本應用程式內含的 Google Play 帳款服務程式庫可能會與 Google 通訊，以處理付款並確認付款功能正常運作。</li>
-      <li>本應用程式只會在裝置上儲存你是否已購買進階版，讓你在沒有網路連線時也能使用已購買的功能。</li>
-    </ul>
-
-    <h2 id="zh-Hant-6">6. 提供給第三方</h2>
-    <p>除了由 Google 處理應用程式內購買的付款（<a href="#zh-Hant-5">5. 應用程式內購買</a>）之外，本應用程式不會將資訊提供或出售給第三方。</p>
-    <p>在選單中點一下「分享應用程式」時，只會將簡短的介紹文字和連結傳送到你選擇的應用程式，不會包含你的音樂或播放記錄等資訊。</p>
-
-    <h2 id="zh-Hant-7">7. 兒童隱私</h2>
-    <p>本應用程式不會向任何人收集個人資料，包括兒童。</p>
-
-    <h2 id="zh-Hant-8">8. 政策變更</h2>
-    <p>本政策如有變更，會在本頁公布新內容和生效日期。如果本應用程式處理資訊的方式有重大變更，也會在應用程式的更新說明中告知。</p>
-
-    <h2 id="zh-Hant-9">9. 聯絡方式</h2>
-    <p>如有隱私權相關問題，請寄信至以下電子郵件地址。</p>
-    <ul>
-      <li>電子郵件：<a href="mailto:song.appstudio@gmail.com">song.appstudio@gmail.com</a></li>
-    </ul>
-  </section>
-</main>
-</body>
+      main:has(:target) section:not(:target, :has(:target)) {
+        display: none;
+      }
+      /* 위의 언어 버튼까지 보이게 한다. */
+      main:has(:target) section {
+        border-top: 0;
+        margin-top: 0;
+        scroll-margin-top: 240px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="lang" aria-label="Language">
+        <a href="#de" hreflang="de" lang="de">Deutsch</a>
+        <a href="#en" hreflang="en" lang="en">English</a>
+        <a href="#es" hreflang="es" lang="es">Español</a>
+        <a href="#fr" hreflang="fr" lang="fr">Français</a>
+        <a href="#pt" hreflang="pt" lang="pt">Português</a>
+        <a href="#ko" hreflang="ko" lang="ko">한국어</a>
+        <a href="#ja" hreflang="ja" lang="ja">日本語</a>
+        <a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      </nav>
+
+      <section id="ko" lang="ko">
+        <h1>S.M.A.R.T 개인정보처리방침</h1>
+        <p class="effective">시행일: 2027년 1월 1일</p>
+
+        <p>
+          S.M.A.R.T(이하 "앱")는 기기에 저장된 음악 파일을 재생하는 로컬 음악
+          플레이어입니다. 이 방침은 앱이 어떤 정보를 다루고, 그 정보가 어디에
+          저장되는지 설명합니다.
+        </p>
+
+        <h2 id="ko-1">1. 요약</h2>
+        <ul>
+          <li>
+            앱은 개인정보를
+            <strong>수집하지 않고, 외부로 보내지 않습니다</strong>.
+          </li>
+          <li>앱은 서버, 광고, 분석 도구, 오류 보고 도구를 쓰지 않습니다.</li>
+          <li>
+            유료 기능을 살 때의 결제는 Google Play가 처리합니다. 이를 위해 앱에
+            들어 있는 Google Play 결제 라이브러리만 Google과 통신합니다(<a
+              href="#ko-5"
+              >5. 앱 안 구매</a
+            >).
+          </li>
+          <li>
+            앱이 만드는 모든 데이터는
+            <strong>사용자의 기기 안에만</strong> 저장됩니다.
+          </li>
+        </ul>
+
+        <h2 id="ko-2">2. 앱이 기기에서 다루는 정보</h2>
+        <p>
+          앱은 기능을 제공하려고 아래 정보를 기기 안에서만 읽거나 저장합니다. 이
+          정보는 개발자를 포함한 누구에게도 전송되지 않습니다.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>정보</th>
+                <th>쓰는 곳</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  음악 파일의 위치와 태그(제목, 아티스트, 앨범, 장르, 연도, 앨범
+                  표지 등)
+                </td>
+                <td>라이브러리와 검색, 재생목록</td>
+              </tr>
+              <tr>
+                <td>음원 형식(코덱, 샘플레이트, 비트 깊이, 비트레이트)</td>
+                <td>무손실·Hi-Res 표시</td>
+              </tr>
+              <tr>
+                <td>
+                  음악 파일에 든 가사와 같은 폴더의 가사 파일(<code>.lrc</code>)
+                </td>
+                <td>가사 보기</td>
+              </tr>
+              <tr>
+                <td>
+                  직접 넣은 가사(음악 폴더의 <code>.lrc</code> 파일이나 앱에
+                  저장)
+                </td>
+                <td>가사 보기</td>
+              </tr>
+              <tr>
+                <td>앱이 잰 곡의 음량(Android)</td>
+                <td>음량 맞추기</td>
+              </tr>
+              <tr>
+                <td>
+                  재생 기록(재생하거나 건너뛴 곡과 시각), 별점, 즐겨찾기, 제외한
+                  곡
+                </td>
+                <td>스마트 재생목록 규칙, 랜덤 재생, 청취 통계</td>
+              </tr>
+              <tr>
+                <td>재생목록과 스마트 재생목록 규칙</td>
+                <td>재생목록 기능</td>
+              </tr>
+              <tr>
+                <td>저장한 반복 구간(이름, 시작과 끝 시간)</td>
+                <td>구간 반복</td>
+              </tr>
+              <tr>
+                <td>
+                  설정(음악 폴더, 언어, 테마, 시작 탭, 재생 속도, 한 번에
+                  이동하는 시간, 반복 모드, 음량 맞추기, 이퀄라이저, 구간을 듣는
+                  횟수와 쉬는 시간 등)
+                </td>
+                <td>사용자가 고른 설정 유지</td>
+              </tr>
+              <tr>
+                <td>
+                  마지막으로 듣던 재생 대기열과 곡, 재생 위치, 반복하던 구간
+                </td>
+                <td>앱을 다시 켰을 때 이어 듣기, 홈 화면 위젯</td>
+              </tr>
+              <tr>
+                <td>
+                  지금 연결된 출력 장치의 종류(기기 스피커, 유선, 블루투스)
+                </td>
+                <td>
+                  출력 장치별 이퀄라이저 프리셋 적용, 기기 스피커로 재생하기
+                  전에 묻기
+                </td>
+              </tr>
+              <tr>
+                <td>프리미엄을 구매했는지</td>
+                <td>구매한 기능 열기</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          가사를 넣는 화면에서 사용자가 붙여 넣기를 누를 때만 클립보드의 글을
+          읽습니다. 붙여 넣은 글은 가사로만 씁니다.
+        </p>
+
+        <h2 id="ko-3">3. 앱이 요청하는 권한</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>권한</th>
+                <th>이유</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  음악 및 오디오 파일 접근 (<code>READ_MEDIA_AUDIO</code>,
+                  Android 12 이하에서는 저장소 읽기)
+                </td>
+                <td>기기의 음악 파일을 찾고 재생</td>
+              </tr>
+              <tr>
+                <td>저장소 쓰기 (Android 10 이하)</td>
+                <td>사용자가 요청한 태그 편집, 곡 삭제, 가사 저장</td>
+              </tr>
+              <tr>
+                <td>포그라운드 서비스(미디어 재생), 절전 모드 방지</td>
+                <td>
+                  화면이 꺼지거나 다른 앱을 써도 음악을 계속 재생하고,
+                  알림·잠금화면에서 조작
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Google Play 결제 (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>앱 안 구매</td>
+              </tr>
+              <tr>
+                <td>인터넷, 네트워크 상태 확인</td>
+                <td>
+                  Google Play 결제 라이브러리가 Google과 통신. 음악 재생
+                  라이브러리도 네트워크 상태를 확인하지만, 앱은 이 권한으로
+                  사용자의 정보를 보내지 않습니다.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Android 11 이상에서 태그를 편집하거나 곡을 삭제할 때는 시스템이
+          파일마다 허용 여부를 묻습니다. 사용자가 허용한 파일만 바뀌거나
+          지워집니다.
+        </p>
+
+        <h2 id="ko-4">4. 저장과 삭제</h2>
+        <ul>
+          <li>앱의 데이터는 기기 안의 앱 전용 저장 공간에 저장됩니다.</li>
+          <li>
+            <strong
+              >설정 → 애플리케이션 → S.M.A.R.T → 저장공간 → 데이터 삭제</strong
+            >를 누르거나 앱을 삭제하면 앱의 데이터가 모두 지워집니다. 기기에
+            있던 음악 파일은 지워지지 않지만,
+            <strong>파일 직접 가져오기</strong>로 앱 안에 복사한 파일은 함께
+            지워집니다.
+          </li>
+          <li>
+            가사를 넣으면 음악 파일과 같은 폴더에 <code>.lrc</code> 파일로
+            저장하고, 그 폴더에 쓸 수 없으면 앱 안에 저장합니다. 음악 폴더에
+            저장한 <code>.lrc</code> 파일은 앱의 데이터를 지우거나 앱을 삭제해도
+            남습니다. 필요 없으면 앱을 지우기 전에 가사 편집 화면에서 지우거나
+            직접 지우면 됩니다.
+          </li>
+          <li>
+            사용자가 설정의 백업과 복원에서 <strong>백업 파일 만들기</strong>를
+            누르면 곡의 위치와 태그, 재생 기록(건너뛴 기록 포함), 별점,
+            즐겨찾기, 제외한 곡과 제외 규칙, 저장한 구간, 앱 안에 저장한 가사,
+            재생목록, 음악 폴더의 위치, 설정이 든 파일을 사용자가 고른 곳에
+            저장합니다. 클라우드 저장소를 고르면 그 서비스에 저장됩니다. 이
+            파일은 암호화하지 않으며, 앱의 데이터를 지워도 남으므로 필요 없으면
+            직접 지워야 합니다.
+          </li>
+          <li>
+            재생목록 메뉴에서 <strong>M3U로 내보내기</strong>를 누르면 재생목록
+            이름과 곡의 위치, 아티스트, 제목, 길이가 든 파일을 사용자가 고른
+            곳에 저장합니다. 이 파일도 암호화하지 않으며, 필요 없으면 직접
+            지워야 합니다.
+          </li>
+          <li>
+            구매 기록은 사용자의 Google 계정에 남으므로, 데이터를 지우거나 앱을
+            다시 설치해도 <strong>구매 복원</strong>으로 되찾을 수 있습니다.
+          </li>
+          <li>
+            사용자가 기기 설정에서 Google 백업을 켜 두었다면, Android 자동 백업
+            기능이 앱의 설정과 라이브러리 데이터를 사용자의 Google 계정에 백업할
+            수 있습니다. 이 백업은 Google이 관리하며 개발자는 볼 수 없습니다.
+            백업은 기기 설정에서 끌 수 있습니다.
+          </li>
+        </ul>
+
+        <h2 id="ko-5">5. 앱 안 구매</h2>
+        <p>
+          앱은 무료이며, 프리미엄을 한 번 구매하면 스마트 재생목록과 사용자
+          이퀄라이저 프리셋을 개수 제한 없이 만들고, 출력 장치별 프리셋과
+          장르마다 직접 정한 프리셋, 구간 반복의 학습 기능(자동 반복, 구간 저장,
+          저장한 구간 이어 듣기, 가사 한 줄 반복, 듣는 횟수, 쉬는 시간), 연간
+          청취 통계를 쓸 수 있습니다.
+        </p>
+        <ul>
+          <li>
+            결제는 <strong>Google Play</strong>가 처리합니다. 결제 수단, 이름,
+            이메일 같은 결제 정보는 Google이 받으며
+            <a href="https://policies.google.com/privacy"
+              >Google 개인정보처리방침</a
+            >을 따릅니다. 개발자는 결제 수단 정보를 받지 않습니다.
+          </li>
+          <li>
+            개발자는 Google Play 정책에 따라 Google이 제공하는 주문 정보(주문
+            번호, 상품, 금액, 구매 날짜 등)를 Play Console에서 볼 수 있습니다.
+            이 정보는 환불과 문의 처리에만 씁니다.
+          </li>
+          <li>
+            앱에 들어 있는 Google Play 결제 라이브러리는 결제를 처리하고 결제
+            기능이 제대로 동작하는지 확인하려고 Google과 통신할 수 있습니다.
+          </li>
+          <li>
+            앱은 구매했는지 여부만 기기에 저장해, 인터넷에 연결되지 않아도
+            구매한 기능을 쓸 수 있게 합니다.
+          </li>
+        </ul>
+
+        <h2 id="ko-6">6. 제3자 제공</h2>
+        <p>
+          앱 안 구매의 결제를 Google이 처리하는 것(<a href="#ko-5"
+            >5. 앱 안 구매</a
+          >) 말고는, 앱은 정보를 제3자에게 제공하거나 판매하지 않습니다.
+        </p>
+        <p>
+          메뉴에서 앱 공유를 누르면 앱 소개 글과 링크만 사용자가 고른 앱으로
+          전달합니다. 음악이나 재생 기록 같은 사용자의 정보는 넣지 않습니다.
+        </p>
+
+        <h2 id="ko-7">7. 아동의 개인정보</h2>
+        <p>
+          앱은 어떤 사용자에게서도, 아동을 포함해, 개인정보를 수집하지 않습니다.
+        </p>
+
+        <h2 id="ko-8">8. 방침의 변경</h2>
+        <p>
+          이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 올립니다. 앱이 정보를
+          다루는 방식이 크게 바뀌면 앱 업데이트 내용에도 알립니다.
+        </p>
+
+        <h2 id="ko-9">9. 문의</h2>
+        <p>개인정보에 관한 문의는 아래 이메일로 보내 주세요.</p>
+        <ul>
+          <li>
+            이메일:
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="en" lang="en">
+        <h1>S.M.A.R.T Privacy Policy</h1>
+        <p class="effective">Effective date: January 1, 2027</p>
+
+        <p>
+          S.M.A.R.T ("the app") is a local music player that plays music files
+          stored on your device. This policy explains what information the app
+          handles and where it is stored.
+        </p>
+
+        <h2 id="en-1">1. Summary</h2>
+        <ul>
+          <li>
+            The app <strong>does not collect or transmit</strong> any personal
+            information.
+          </li>
+          <li>The app uses no servers, ads, analytics, or crash reporting.</li>
+          <li>
+            Google Play handles payment when you buy the paid feature. Only the
+            Google Play Billing Library included in the app talks to Google for
+            this (<a href="#en-5">5. In-app purchase</a>).
+          </li>
+          <li>
+            Everything the app creates is stored
+            <strong>only on your device</strong>.
+          </li>
+        </ul>
+
+        <h2 id="en-2">2. Information handled on your device</h2>
+        <p>
+          The app reads or stores the following on your device only, to provide
+          its features. None of it is sent to anyone, including the developer.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Information</th>
+                <th>Used for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Location and tags of music files (title, artist, album, genre,
+                  year, album art, etc.)
+                </td>
+                <td>Library, search, playlists</td>
+              </tr>
+              <tr>
+                <td>Audio format (codec, sample rate, bit depth, bitrate)</td>
+                <td>Lossless and Hi-Res badges</td>
+              </tr>
+              <tr>
+                <td>
+                  Lyrics in music files and lyrics files (<code>.lrc</code>) in
+                  the same folder
+                </td>
+                <td>Showing lyrics</td>
+              </tr>
+              <tr>
+                <td>
+                  Lyrics you add (saved as an <code>.lrc</code> file in the
+                  music folder, or in the app)
+                </td>
+                <td>Showing lyrics</td>
+              </tr>
+              <tr>
+                <td>Song loudness measured by the app (Android)</td>
+                <td>Volume matching</td>
+              </tr>
+              <tr>
+                <td>
+                  Play history (songs played or skipped, and when), ratings,
+                  favorites, excluded songs
+                </td>
+                <td>Smart playlist rules, shuffle, listening stats</td>
+              </tr>
+              <tr>
+                <td>Playlists and smart playlist rules</td>
+                <td>Playlists</td>
+              </tr>
+              <tr>
+                <td>Saved repeat sections (name, start and end time)</td>
+                <td>A–B repeat</td>
+              </tr>
+              <tr>
+                <td>
+                  Settings (music folders, language, theme, start tab, playback
+                  speed, skip length, repeat mode, volume matching, equalizer,
+                  repeat count and pauses for A–B repeat, etc.)
+                </td>
+                <td>Keeping your settings</td>
+              </tr>
+              <tr>
+                <td>
+                  The queue, song, position, and repeat section you last
+                  listened to
+                </td>
+                <td>
+                  Resuming where you left off when you reopen the app, home
+                  screen widget
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Type of the connected output device (device speaker, wired,
+                  Bluetooth)
+                </td>
+                <td>
+                  Applying per-device equalizer presets, asking before playing
+                  on the device speaker
+                </td>
+              </tr>
+              <tr>
+                <td>Whether you bought Premium</td>
+                <td>Unlocking the features you bought</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The app reads text from the clipboard only when you tap paste while
+          adding lyrics, and uses it only as lyrics.
+        </p>
+
+        <h2 id="en-3">3. Permissions</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Music and audio access (<code>READ_MEDIA_AUDIO</code>; storage
+                  read on Android 12 and below)
+                </td>
+                <td>Finding and playing music files on your device</td>
+              </tr>
+              <tr>
+                <td>Storage write (Android 10 and below)</td>
+                <td>
+                  Editing tags, deleting songs, and saving lyrics when you ask
+                </td>
+              </tr>
+              <tr>
+                <td>Foreground service (media playback), wake lock</td>
+                <td>
+                  Keeping music playing with the screen off or in other apps,
+                  and controls in notifications and on the lock screen
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Google Play billing (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>In-app purchase</td>
+              </tr>
+              <tr>
+                <td>Internet, network state</td>
+                <td>
+                  Lets the Google Play Billing Library talk to Google. The music
+                  playback library also checks network state, but the app does
+                  not use these permissions to send your information.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          On Android 11 and above, the system asks you to allow each file before
+          the app edits its tags or deletes it. Only the files you allow are
+          changed or deleted.
+        </p>
+
+        <h2 id="en-4">4. Storage and deletion</h2>
+        <ul>
+          <li>
+            App data is stored in the app's private storage on your device.
+          </li>
+          <li>
+            Clearing the app's data in
+            <strong>Settings → Apps → S.M.A.R.T → Storage → Clear data</strong>,
+            or uninstalling the app, deletes all app data. Music files already
+            on your device are not deleted, but copies the app made when you
+            used <strong>Import files</strong> are.
+          </li>
+          <li>
+            Lyrics you add are saved as an <code>.lrc</code> file in the same
+            folder as the music file, or inside the app if that folder can't be
+            written to. An <code>.lrc</code> file in your music folder stays
+            after you clear the app's data or uninstall the app. If you no
+            longer need it, delete it in the lyrics editor before uninstalling,
+            or delete it yourself.
+          </li>
+          <li>
+            When you tap <strong>Create a backup file</strong> in settings, the
+            app saves a file with song locations and tags, play history
+            (including skips), ratings, favorites, excluded songs and exclusion
+            rules, saved sections, lyrics saved in the app, playlists, music
+            folder locations, and settings to the place you choose. If you
+            choose a cloud storage service, the file is stored there. The file
+            is not encrypted and stays after you clear the app's data, so delete
+            it yourself when you no longer need it.
+          </li>
+          <li>
+            When you tap <strong>Export as M3U</strong> in a playlist menu, the
+            app saves a file with the playlist name and each song's location,
+            artist, title, and length to the place you choose. This file is not
+            encrypted either, so delete it yourself when you no longer need it.
+          </li>
+          <li>
+            Your purchase is kept with your Google account, so you can get it
+            back with <strong>Restore purchase</strong> after clearing data or
+            reinstalling.
+          </li>
+          <li>
+            If Google backup is turned on in your device settings, Android Auto
+            Backup may back up the app's settings and library data to your
+            Google account. Google manages this backup and the developer cannot
+            see it. You can turn it off in your device settings.
+          </li>
+        </ul>
+
+        <h2 id="en-5">5. In-app purchase</h2>
+        <p>
+          The app is free. A one-time purchase (Premium) unlocks unlimited smart
+          playlists and saved equalizer presets, presets per output, choosing
+          your own preset per genre, the practice features of A–B repeat
+          (automatic repeat, saved sections, playing saved sections in a row,
+          single lyric lines, repeat count, and pauses), and yearly listening
+          stats.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play</strong> handles payment. Google receives
+            payment information such as your payment method, name, and email,
+            under the
+            <a href="https://policies.google.com/privacy"
+              >Google Privacy Policy</a
+            >. The developer does not receive your payment method details.
+          </li>
+          <li>
+            Under Google Play policy, the developer can see order information
+            that Google provides in Play Console (order number, product, amount,
+            purchase date, etc.). It is used only to handle refunds and
+            questions.
+          </li>
+          <li>
+            The Google Play Billing Library included in the app may talk to
+            Google to process payments and to check that billing works properly.
+          </li>
+          <li>
+            The app stores only whether you bought Premium on your device, so it
+            works without an internet connection.
+          </li>
+        </ul>
+
+        <h2 id="en-6">6. Sharing with third parties</h2>
+        <p>
+          Apart from Google handling in-app purchase payments (<a href="#en-5"
+            >5. In-app purchase</a
+          >), the app does not share or sell any information to third parties.
+        </p>
+        <p>
+          When you tap Share app in the menu, only a short introduction and a
+          link to the app are passed to the app you choose. None of your
+          information, such as your music or play history, is included.
+        </p>
+
+        <h2 id="en-7">7. Children's privacy</h2>
+        <p>
+          The app does not collect personal information from anyone, including
+          children.
+        </p>
+
+        <h2 id="en-8">8. Changes</h2>
+        <p>
+          If this policy changes, the new version and its effective date will be
+          posted on this page. Significant changes to how the app handles
+          information will also be noted in the app's release notes.
+        </p>
+
+        <h2 id="en-9">9. Contact</h2>
+        <p>For privacy questions, email:</p>
+        <ul>
+          <li>
+            Email:
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="de" lang="de">
+        <h1>Datenschutzerklärung für S.M.A.R.T</h1>
+        <p class="effective">Gültig ab: 1. Januar 2027</p>
+
+        <p>
+          S.M.A.R.T („die App“) ist ein lokaler Musikplayer, der auf deinem
+          Gerät gespeicherte Musikdateien abspielt. Diese Erklärung beschreibt,
+          welche Informationen die App verarbeitet und wo sie gespeichert
+          werden.
+        </p>
+
+        <h2 id="de-1">1. Zusammenfassung</h2>
+        <ul>
+          <li>
+            Die App
+            <strong
+              >erhebt keine personenbezogenen Daten und überträgt auch
+              keine</strong
+            >.
+          </li>
+          <li>
+            Die App nutzt keine Server, keine Werbung, keine Analysedienste und
+            keine Absturzberichte.
+          </li>
+          <li>
+            Wenn du die kostenpflichtige Funktion kaufst, wickelt Google Play
+            die Zahlung ab. Nur die in der App enthaltene Google Play Billing
+            Library kommuniziert dafür mit Google (<a href="#de-5"
+              >5. In-App-Kauf</a
+            >).
+          </li>
+          <li>
+            Alles, was die App anlegt, wird
+            <strong>nur auf deinem Gerät</strong> gespeichert.
+          </li>
+        </ul>
+
+        <h2 id="de-2">2. Auf deinem Gerät verarbeitete Informationen</h2>
+        <p>
+          Um ihre Funktionen bereitzustellen, liest oder speichert die App die
+          folgenden Informationen ausschließlich auf deinem Gerät. Nichts davon
+          wird an irgendjemanden gesendet, auch nicht an den Entwickler.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Informationen</th>
+                <th>Verwendet für</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Speicherort und Tags der Musikdateien (Titel, Künstler, Album,
+                  Genre, Jahr, Cover usw.)
+                </td>
+                <td>Mediathek, Suche, Playlists</td>
+              </tr>
+              <tr>
+                <td>Audioformat (Codec, Abtastrate, Bittiefe, Bitrate)</td>
+                <td>Kennzeichnung als verlustfrei oder Hi-Res</td>
+              </tr>
+              <tr>
+                <td>
+                  Songtexte in Musikdateien und Songtextdateien
+                  (<code>.lrc</code>) im selben Ordner
+                </td>
+                <td>Anzeige von Songtexten</td>
+              </tr>
+              <tr>
+                <td>
+                  Songtexte, die du hinzufügst (als <code>.lrc</code>-Datei im
+                  Musikordner oder in der App gespeichert)
+                </td>
+                <td>Anzeige von Songtexten</td>
+              </tr>
+              <tr>
+                <td>Von der App gemessene Lautheit der Songs (Android)</td>
+                <td>Angleichen der Lautstärke</td>
+              </tr>
+              <tr>
+                <td>
+                  Wiedergabeverlauf (abgespielte oder übersprungene Songs mit
+                  Zeitpunkt), Bewertungen, Favoriten, ausgeschlossene Songs
+                </td>
+                <td>
+                  Regeln für intelligente Playlists, Zufallswiedergabe,
+                  Hörstatistik
+                </td>
+              </tr>
+              <tr>
+                <td>Playlists und Regeln für intelligente Playlists</td>
+                <td>Playlists</td>
+              </tr>
+              <tr>
+                <td>
+                  Gespeicherte Wiederholungsabschnitte (Name, Start- und
+                  Endzeit)
+                </td>
+                <td>A–B-Wiederholung</td>
+              </tr>
+              <tr>
+                <td>
+                  Einstellungen (Musikordner, Sprache, Design, Start-Tab,
+                  Wiedergabegeschwindigkeit, Sprungweite, Wiederholungsmodus,
+                  Angleichen der Lautstärke, Equalizer, Anzahl der
+                  Wiederholungen und Pausen bei der A–B-Wiederholung usw.)
+                </td>
+                <td>Beibehalten deiner Einstellungen</td>
+              </tr>
+              <tr>
+                <td>
+                  Zuletzt gehörte Warteschlange mit Song, Position und
+                  Wiederholungsabschnitt
+                </td>
+                <td>
+                  Fortsetzen an derselben Stelle beim nächsten Öffnen der App,
+                  Widget auf dem Startbildschirm
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Art des verbundenen Ausgabegeräts (Gerätelautsprecher, Kabel,
+                  Bluetooth)
+                </td>
+                <td>
+                  Equalizer-Presets pro Ausgabe, Nachfrage vor der Wiedergabe
+                  über den Gerätelautsprecher
+                </td>
+              </tr>
+              <tr>
+                <td>Ob du Premium gekauft hast</td>
+                <td>Freischalten der gekauften Funktionen</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Die App liest Text aus der Zwischenablage nur, wenn du beim Hinzufügen
+          eines Songtexts auf „Einfügen“ tippst, und verwendet ihn nur als
+          Songtext.
+        </p>
+
+        <h2 id="de-3">3. Berechtigungen</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Berechtigung</th>
+                <th>Grund</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Zugriff auf Musik und Audio (<code>READ_MEDIA_AUDIO</code>;
+                  unter Android 12 und älter Lesezugriff auf den Speicher)
+                </td>
+                <td>Musikdateien auf deinem Gerät finden und abspielen</td>
+              </tr>
+              <tr>
+                <td>Schreibzugriff auf den Speicher (Android 10 und älter)</td>
+                <td>
+                  Tags bearbeiten, Songs löschen und Songtexte speichern, wenn
+                  du es veranlasst
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Dienst im Vordergrund (Medienwiedergabe), Ruhezustand
+                  verhindern
+                </td>
+                <td>
+                  Musik bei ausgeschaltetem Bildschirm oder in anderen Apps
+                  weiter abspielen sowie Steuerung über Benachrichtigungen und
+                  Sperrbildschirm
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Google Play-Abrechnung
+                  (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>In-App-Kauf</td>
+              </tr>
+              <tr>
+                <td>Internet, Netzwerkstatus</td>
+                <td>
+                  Ermöglicht der Google Play Billing Library die Kommunikation
+                  mit Google. Auch die Bibliothek für die Musikwiedergabe prüft
+                  den Netzwerkstatus, die App sendet mit diesen Berechtigungen
+                  aber keine Informationen über dich.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Unter Android 11 und neuer bittet dich das System für jede Datei um
+          Erlaubnis, bevor die App ihre Tags bearbeitet oder sie löscht. Nur die
+          Dateien, die du freigibst, werden geändert oder gelöscht.
+        </p>
+
+        <h2 id="de-4">4. Speicherung und Löschung</h2>
+        <ul>
+          <li>
+            Die Daten der App werden im privaten Speicherbereich der App auf
+            deinem Gerät gespeichert.
+          </li>
+          <li>
+            Wenn du die Daten der App unter
+            <strong
+              >Einstellungen → Apps → S.M.A.R.T → Speicher → Daten
+              löschen</strong
+            >
+            löschst oder die App deinstallierst, werden alle Daten der App
+            gelöscht. Musikdateien, die bereits auf deinem Gerät waren, bleiben
+            erhalten. Kopien, die die App über
+            <strong>Dateien importieren</strong> angelegt hat, werden dagegen
+            mitgelöscht.
+          </li>
+          <li>
+            Songtexte, die du hinzufügst, werden als <code>.lrc</code>-Datei im
+            selben Ordner wie die Musikdatei gespeichert oder in der App, falls
+            in diesen Ordner nicht geschrieben werden kann. Eine
+            <code>.lrc</code>-Datei in deinem Musikordner bleibt erhalten, auch
+            wenn du die Daten der App löschst oder die App deinstallierst. Wenn
+            du sie nicht mehr brauchst, lösche sie vor der Deinstallation beim
+            Bearbeiten des Songtexts oder lösche sie selbst.
+          </li>
+          <li>
+            Wenn du in den Einstellungen auf
+            <strong>Sicherungsdatei erstellen</strong> tippst, speichert die App
+            am von dir gewählten Ort eine Datei mit Speicherorten und Tags der
+            Songs, Wiedergabeverlauf (auch übersprungene Songs), Bewertungen,
+            Favoriten, ausgeschlossenen Songs und Ausschlussregeln,
+            gespeicherten Abschnitten, in der App gespeicherten Songtexten,
+            Playlists, Speicherorten der Musikordner und Einstellungen. Wählst
+            du einen Cloud-Speicher, wird die Datei dort gespeichert. Die Datei
+            ist nicht verschlüsselt und bleibt erhalten, wenn du die Daten der
+            App löschst. Lösche sie daher selbst, wenn du sie nicht mehr
+            brauchst.
+          </li>
+          <li>
+            Wenn du im Menü einer Playlist auf
+            <strong>Als M3U exportieren</strong> tippst, speichert die App am
+            von dir gewählten Ort eine Datei mit dem Namen der Playlist sowie
+            Speicherort, Künstler, Titel und Länge jedes Songs. Auch diese Datei
+            ist nicht verschlüsselt. Lösche sie daher selbst, wenn du sie nicht
+            mehr brauchst.
+          </li>
+          <li>
+            Dein Kauf bleibt mit deinem Google-Konto verknüpft. Nach dem Löschen
+            der Daten oder einer Neuinstallation erhältst du ihn mit
+            <strong>Kauf wiederherstellen</strong> zurück.
+          </li>
+          <li>
+            Wenn die Google-Sicherung in den Einstellungen deines Geräts
+            aktiviert ist, kann die automatische Sicherung von Android die
+            Einstellungen und Mediathekdaten der App in deinem Google-Konto
+            sichern. Google verwaltet diese Sicherung, der Entwickler kann sie
+            nicht einsehen. Du kannst sie in den Einstellungen deines Geräts
+            deaktivieren.
+          </li>
+        </ul>
+
+        <h2 id="de-5">5. In-App-Kauf</h2>
+        <p>
+          Die App ist kostenlos. Ein einmaliger Kauf (Premium) schaltet
+          unbegrenzt viele intelligente Playlists und eigene Equalizer-Presets
+          frei, außerdem Presets pro Ausgabe, selbst gewählte Presets pro Genre,
+          die Übungsfunktionen der A–B-Wiederholung (automatisches Wiederholen,
+          Speichern von Abschnitten, Abspielen gespeicherter Abschnitte
+          nacheinander, einzelne Textzeilen, Anzahl der Wiederholungen und
+          Pausen) und die jährliche Hörstatistik.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play</strong> wickelt die Zahlung ab. Google erhält
+            Zahlungsinformationen wie Zahlungsmethode, Name und E-Mail-Adresse
+            gemäß der
+            <a href="https://policies.google.com/privacy"
+              >Datenschutzerklärung von Google</a
+            >. Der Entwickler erhält keine Angaben zu deiner Zahlungsmethode.
+          </li>
+          <li>
+            Gemäß den Google Play-Richtlinien kann der Entwickler in der Play
+            Console die von Google bereitgestellten Bestellinformationen
+            einsehen (Bestellnummer, Produkt, Betrag, Kaufdatum usw.). Sie
+            werden nur für Erstattungen und Anfragen verwendet.
+          </li>
+          <li>
+            Die in der App enthaltene Google Play Billing Library kann mit
+            Google kommunizieren, um Zahlungen abzuwickeln und zu prüfen, ob die
+            Abrechnung richtig funktioniert.
+          </li>
+          <li>
+            Die App speichert auf deinem Gerät nur, ob du Premium gekauft hast.
+            So kannst du die gekauften Funktionen auch ohne Internetverbindung
+            nutzen.
+          </li>
+        </ul>
+
+        <h2 id="de-6">6. Weitergabe an Dritte</h2>
+        <p>
+          Abgesehen davon, dass Google die Zahlung von In-App-Käufen abwickelt
+          (<a href="#de-5">5. In-App-Kauf</a>), gibt die App keine Informationen
+          an Dritte weiter und verkauft keine.
+        </p>
+        <p>
+          Wenn du im Menü auf „App teilen“ tippst, werden nur ein kurzer
+          Vorstellungstext und ein Link zur App an die von dir gewählte App
+          übergeben. Informationen über dich, etwa deine Musik oder dein
+          Wiedergabeverlauf, sind nicht enthalten.
+        </p>
+
+        <h2 id="de-7">7. Datenschutz bei Kindern</h2>
+        <p>
+          Die App erhebt von niemandem personenbezogene Daten, auch nicht von
+          Kindern.
+        </p>
+
+        <h2 id="de-8">8. Änderungen</h2>
+        <p>
+          Wenn sich diese Erklärung ändert, werden die neue Fassung und das
+          Datum ihres Inkrafttretens auf dieser Seite veröffentlicht.
+          Wesentliche Änderungen daran, wie die App mit Informationen umgeht,
+          werden auch in den Versionshinweisen der App genannt.
+        </p>
+
+        <h2 id="de-9">9. Kontakt</h2>
+        <p>Bei Fragen zum Datenschutz schreib bitte an diese E-Mail-Adresse:</p>
+        <ul>
+          <li>
+            E-Mail:
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="es" lang="es">
+        <h1>Política de privacidad de S.M.A.R.T</h1>
+        <p class="effective">Fecha de entrada en vigor: 1 de enero de 2027</p>
+
+        <p>
+          S.M.A.R.T («la app») es un reproductor de música local que reproduce
+          los archivos de música guardados en tu dispositivo. Esta política
+          explica qué información maneja la app y dónde se guarda.
+        </p>
+
+        <h2 id="es-1">1. Resumen</h2>
+        <ul>
+          <li>
+            La app <strong>no recopila ni transmite</strong> ningún dato
+            personal.
+          </li>
+          <li>
+            La app no usa servidores, anuncios, herramientas de análisis ni
+            informes de fallos.
+          </li>
+          <li>
+            Google Play gestiona el pago cuando compras la función de pago. Para
+            ello, solo la biblioteca de facturación de Google Play incluida en
+            la app se comunica con Google (<a href="#es-5"
+              >5. Compra dentro de la app</a
+            >).
+          </li>
+          <li>
+            Todo lo que crea la app se guarda
+            <strong>solo en tu dispositivo</strong>.
+          </li>
+        </ul>
+
+        <h2 id="es-2">2. Información que se maneja en tu dispositivo</h2>
+        <p>
+          Para ofrecer sus funciones, la app lee o guarda la siguiente
+          información únicamente en tu dispositivo. Nada de esto se envía a
+          nadie, tampoco al desarrollador.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Información</th>
+                <th>Para qué se usa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Ubicación y etiquetas de los archivos de música (título,
+                  artista, álbum, género, año, carátula, etc.)
+                </td>
+                <td>Biblioteca, búsqueda y listas de reproducción</td>
+              </tr>
+              <tr>
+                <td>
+                  Formato de audio (códec, frecuencia de muestreo, profundidad
+                  de bits, tasa de bits)
+                </td>
+                <td>Indicadores de audio sin pérdida y Hi-Res</td>
+              </tr>
+              <tr>
+                <td>
+                  Letras incluidas en los archivos de música y archivos de
+                  letras (<code>.lrc</code>) de la misma carpeta
+                </td>
+                <td>Mostrar las letras</td>
+              </tr>
+              <tr>
+                <td>
+                  Letras que añades (guardadas como archivo <code>.lrc</code> en
+                  la carpeta de música o en la app)
+                </td>
+                <td>Mostrar las letras</td>
+              </tr>
+              <tr>
+                <td>Volumen de las canciones medido por la app (Android)</td>
+                <td>Igualar el volumen</td>
+              </tr>
+              <tr>
+                <td>
+                  Historial de reproducción (canciones reproducidas u omitidas y
+                  cuándo), valoraciones, favoritos y canciones excluidas
+                </td>
+                <td>
+                  Reglas de las listas inteligentes, reproducción aleatoria y
+                  estadísticas de escucha
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Listas de reproducción y reglas de las listas inteligentes
+                </td>
+                <td>Listas de reproducción</td>
+              </tr>
+              <tr>
+                <td>
+                  Fragmentos de repetición guardados (nombre, inicio y fin)
+                </td>
+                <td>Repetición A–B</td>
+              </tr>
+              <tr>
+                <td>
+                  Ajustes (carpetas de música, idioma, tema, pestaña inicial,
+                  velocidad de reproducción, duración del salto, modo de
+                  repetición, igualar volumen, ecualizador, número de veces y
+                  pausas de la repetición A–B, etc.)
+                </td>
+                <td>Conservar tus ajustes</td>
+              </tr>
+              <tr>
+                <td>
+                  Última cola, canción, posición y fragmento de repetición que
+                  escuchabas
+                </td>
+                <td>
+                  Continuar donde lo dejaste al volver a abrir la app y widget
+                  de la pantalla de inicio
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Tipo de dispositivo de salida conectado (altavoz del
+                  dispositivo, cable, Bluetooth)
+                </td>
+                <td>
+                  Aplicar los preajustes del ecualizador por salida y preguntar
+                  antes de reproducir por el altavoz del dispositivo
+                </td>
+              </tr>
+              <tr>
+                <td>Si has comprado Premium</td>
+                <td>Desbloquear las funciones que compraste</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          La app lee el texto del portapapeles solo cuando tocas «Pegar» al
+          añadir una letra, y lo usa únicamente como letra.
+        </p>
+
+        <h2 id="es-3">3. Permisos</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Permiso</th>
+                <th>Motivo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Acceso a música y audio (<code>READ_MEDIA_AUDIO</code>;
+                  lectura del almacenamiento en Android 12 y versiones
+                  anteriores)
+                </td>
+                <td>
+                  Encontrar y reproducir los archivos de música de tu
+                  dispositivo
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Escritura en el almacenamiento (Android 10 y versiones
+                  anteriores)
+                </td>
+                <td>
+                  Editar etiquetas, eliminar canciones y guardar letras cuando
+                  lo pides
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Servicio en primer plano (reproducción multimedia) y evitar la
+                  suspensión
+                </td>
+                <td>
+                  Seguir reproduciendo música con la pantalla apagada o mientras
+                  usas otras apps, y mostrar los controles en las notificaciones
+                  y en la pantalla de bloqueo
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Facturación de Google Play
+                  (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>Compra dentro de la app</td>
+              </tr>
+              <tr>
+                <td>Internet y estado de la red</td>
+                <td>
+                  Permite que la biblioteca de facturación de Google Play se
+                  comunique con Google. La biblioteca de reproducción de música
+                  también comprueba el estado de la red, pero la app no usa
+                  estos permisos para enviar tu información.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          En Android 11 y versiones posteriores, el sistema te pide permiso para
+          cada archivo antes de que la app edite sus etiquetas o lo elimine.
+          Solo se modifican o eliminan los archivos que autorizas.
+        </p>
+
+        <h2 id="es-4">4. Almacenamiento y eliminación</h2>
+        <ul>
+          <li>
+            Los datos de la app se guardan en el almacenamiento privado de la
+            app en tu dispositivo.
+          </li>
+          <li>
+            Si borras los datos de la app en
+            <strong
+              >Ajustes → Aplicaciones → S.M.A.R.T → Almacenamiento → Borrar
+              datos</strong
+            >
+            o desinstalas la app, se eliminan todos sus datos. Los archivos de
+            música que ya estaban en tu dispositivo no se eliminan, pero sí las
+            copias que hizo la app cuando usaste
+            <strong>Importar archivos</strong>.
+          </li>
+          <li>
+            Las letras que añades se guardan como archivo <code>.lrc</code> en
+            la misma carpeta que el archivo de música, o dentro de la app si no
+            se puede escribir en esa carpeta. Los archivos <code>.lrc</code> de
+            tu carpeta de música se conservan aunque borres los datos de la app
+            o la desinstales. Si ya no los necesitas, elimínalos en el editor de
+            letras antes de desinstalar la app o bórralos tú mismo.
+          </li>
+          <li>
+            Cuando tocas <strong>Crear archivo de copia de seguridad</strong> en
+            los ajustes, la app guarda en el lugar que elijas un archivo con la
+            ubicación y las etiquetas de las canciones, el historial de
+            reproducción (incluidas las omitidas), las valoraciones, los
+            favoritos, las canciones excluidas y las reglas de exclusión, los
+            fragmentos guardados, las letras guardadas en la app, las listas de
+            reproducción, la ubicación de las carpetas de música y los ajustes.
+            Si eliges un servicio de almacenamiento en la nube, el archivo se
+            guarda allí. El archivo no está cifrado y se conserva aunque borres
+            los datos de la app, así que elimínalo tú cuando ya no lo necesites.
+          </li>
+          <li>
+            Cuando tocas <strong>Exportar como M3U</strong> en el menú de una
+            lista, la app guarda en el lugar que elijas un archivo con el nombre
+            de la lista y la ubicación, el artista, el título y la duración de
+            cada canción. Este archivo tampoco está cifrado, así que elimínalo
+            tú cuando ya no lo necesites.
+          </li>
+          <li>
+            Tu compra queda asociada a tu cuenta de Google, así que puedes
+            recuperarla con <strong>Restaurar compra</strong> después de borrar
+            los datos o reinstalar la app.
+          </li>
+          <li>
+            Si tienes activada la copia de seguridad de Google en los ajustes de
+            tu dispositivo, la copia de seguridad automática de Android puede
+            guardar los ajustes y los datos de la biblioteca de la app en tu
+            cuenta de Google. Google gestiona esta copia y el desarrollador no
+            puede verla. Puedes desactivarla en los ajustes de tu dispositivo.
+          </li>
+        </ul>
+
+        <h2 id="es-5">5. Compra dentro de la app</h2>
+        <p>
+          La app es gratuita. Un pago único (Premium) desbloquea listas
+          inteligentes y preajustes propios del ecualizador ilimitados,
+          preajustes por salida, la elección de un preajuste para cada género,
+          las funciones de práctica de la repetición A–B (repetición automática,
+          fragmentos guardados, reproducción seguida de los fragmentos
+          guardados, una sola línea de la letra, número de veces y pausas) y las
+          estadísticas de escucha anuales.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play</strong> gestiona el pago. Google recibe los
+            datos de pago, como el método de pago, el nombre y el correo
+            electrónico, conforme a la
+            <a href="https://policies.google.com/privacy"
+              >Política de Privacidad de Google</a
+            >. El desarrollador no recibe los datos de tu método de pago.
+          </li>
+          <li>
+            Según las políticas de Google Play, el desarrollador puede ver en
+            Play Console la información del pedido que proporciona Google
+            (número de pedido, producto, importe, fecha de compra, etc.). Solo
+            se usa para gestionar reembolsos y consultas.
+          </li>
+          <li>
+            La biblioteca de facturación de Google Play incluida en la app puede
+            comunicarse con Google para procesar los pagos y comprobar que la
+            facturación funciona correctamente.
+          </li>
+          <li>
+            La app solo guarda en tu dispositivo si has comprado Premium, para
+            que puedas usar las funciones compradas sin conexión a internet.
+          </li>
+        </ul>
+
+        <h2 id="es-6">6. Cesión a terceros</h2>
+        <p>
+          Aparte de que Google gestiona los pagos de las compras dentro de la
+          app (<a href="#es-5">5. Compra dentro de la app</a>), la app no
+          comparte ni vende información a terceros.
+        </p>
+        <p>
+          Cuando tocas «Compartir app» en el menú, solo se envían una breve
+          presentación y un enlace a la app que elijas. No se incluye ninguna
+          información tuya, como tu música o tu historial de reproducción.
+        </p>
+
+        <h2 id="es-7">7. Privacidad de los menores</h2>
+        <p>
+          La app no recopila datos personales de nadie, tampoco de los menores.
+        </p>
+
+        <h2 id="es-8">8. Cambios</h2>
+        <p>
+          Si esta política cambia, la nueva versión y su fecha de entrada en
+          vigor se publicarán en esta página. Los cambios importantes en la
+          forma en que la app maneja la información también se indicarán en las
+          notas de la versión de la app.
+        </p>
+
+        <h2 id="es-9">9. Contacto</h2>
+        <p>Para consultas sobre privacidad, escribe a este correo:</p>
+        <ul>
+          <li>
+            Correo electrónico:
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="fr" lang="fr">
+        <h1>Politique de confidentialité de S.M.A.R.T</h1>
+        <p class="effective">Date d’entrée en vigueur : 1er janvier 2027</p>
+
+        <p>
+          S.M.A.R.T (« l’application ») est un lecteur de musique local qui lit
+          les fichiers musicaux enregistrés sur votre appareil. Cette politique
+          explique quelles informations l’application traite et où elles sont
+          enregistrées.
+        </p>
+
+        <h2 id="fr-1">1. Résumé</h2>
+        <ul>
+          <li>
+            L’application
+            <strong>ne collecte et ne transmet aucune</strong> donnée
+            personnelle.
+          </li>
+          <li>
+            L’application n’utilise ni serveur, ni publicité, ni outil
+            d’analyse, ni rapport de plantage.
+          </li>
+          <li>
+            Google Play gère le paiement lorsque vous achetez la fonction
+            payante. Pour cela, seule la bibliothèque de facturation Google Play
+            intégrée à l’application communique avec Google (<a href="#fr-5"
+              >5. Achat intégré</a
+            >).
+          </li>
+          <li>
+            Tout ce que crée l’application est enregistré
+            <strong>uniquement sur votre appareil</strong>.
+          </li>
+        </ul>
+
+        <h2 id="fr-2">2. Informations traitées sur votre appareil</h2>
+        <p>
+          Pour fournir ses fonctions, l’application lit ou enregistre les
+          informations suivantes uniquement sur votre appareil. Rien n’est
+          envoyé à qui que ce soit, pas même au développeur.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Informations</th>
+                <th>Utilisation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Emplacement et tags des fichiers musicaux (titre, artiste,
+                  album, genre, année, pochette, etc.)
+                </td>
+                <td>Bibliothèque, recherche, playlists</td>
+              </tr>
+              <tr>
+                <td>
+                  Format audio (codec, fréquence d’échantillonnage, profondeur
+                  de bits, débit)
+                </td>
+                <td>Indications « Sans perte » et « Hi-Res »</td>
+              </tr>
+              <tr>
+                <td>
+                  Paroles contenues dans les fichiers musicaux et fichiers de
+                  paroles (<code>.lrc</code>) du même dossier
+                </td>
+                <td>Affichage des paroles</td>
+              </tr>
+              <tr>
+                <td>
+                  Paroles que vous ajoutez (enregistrées dans un fichier
+                  <code>.lrc</code> du dossier de musique ou dans l’application)
+                </td>
+                <td>Affichage des paroles</td>
+              </tr>
+              <tr>
+                <td>
+                  Volume sonore des morceaux mesuré par l’application (Android)
+                </td>
+                <td>Égalisation du volume</td>
+              </tr>
+              <tr>
+                <td>
+                  Historique d’écoute (morceaux lus ou passés, et quand), notes,
+                  favoris, morceaux exclus
+                </td>
+                <td>
+                  Règles des playlists intelligentes, lecture aléatoire,
+                  statistiques d’écoute
+                </td>
+              </tr>
+              <tr>
+                <td>Playlists et règles des playlists intelligentes</td>
+                <td>Playlists</td>
+              </tr>
+              <tr>
+                <td>Passages à répéter enregistrés (nom, début et fin)</td>
+                <td>Répétition A–B</td>
+              </tr>
+              <tr>
+                <td>
+                  Réglages (dossiers de musique, langue, thème, onglet de
+                  démarrage, vitesse de lecture, durée du saut, mode de
+                  répétition, égalisation du volume, égaliseur, nombre d’écoutes
+                  et pauses de la répétition A–B, etc.)
+                </td>
+                <td>Conservation de vos réglages</td>
+              </tr>
+              <tr>
+                <td>
+                  Dernière file d’attente écoutée, avec le morceau, la position
+                  et le passage répété
+                </td>
+                <td>
+                  Reprise de l’écoute à la réouverture de l’application, widget
+                  de l’écran d’accueil
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Type de sortie audio connectée (haut-parleur de l’appareil,
+                  filaire, Bluetooth)
+                </td>
+                <td>
+                  Application des préréglages d’égaliseur par sortie, demande de
+                  confirmation avant la lecture sur le haut-parleur de
+                  l’appareil
+                </td>
+              </tr>
+              <tr>
+                <td>Achat ou non de Premium</td>
+                <td>Déblocage des fonctions achetées</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          L’application lit le texte du presse-papiers uniquement lorsque vous
+          touchez « Coller » en ajoutant des paroles, et ne l’utilise que comme
+          paroles.
+        </p>
+
+        <h2 id="fr-3">3. Autorisations</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Autorisation</th>
+                <th>Raison</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Accès à la musique et aux fichiers audio
+                  (<code>READ_MEDIA_AUDIO</code> ; lecture du stockage sous
+                  Android 12 et versions antérieures)
+                </td>
+                <td>Trouver et lire les fichiers musicaux de votre appareil</td>
+              </tr>
+              <tr>
+                <td>
+                  Écriture sur le stockage (Android 10 et versions antérieures)
+                </td>
+                <td>
+                  Modifier les tags, supprimer des morceaux et enregistrer des
+                  paroles à votre demande
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Service de premier plan (lecture de contenu multimédia),
+                  maintien en activité
+                </td>
+                <td>
+                  Poursuivre la lecture lorsque l’écran est éteint ou que vous
+                  utilisez d’autres applications, et afficher les commandes dans
+                  les notifications et sur l’écran de verrouillage
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Facturation Google Play
+                  (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>Achat intégré</td>
+              </tr>
+              <tr>
+                <td>Internet, état du réseau</td>
+                <td>
+                  Permet à la bibliothèque de facturation Google Play de
+                  communiquer avec Google. La bibliothèque de lecture musicale
+                  vérifie aussi l’état du réseau, mais l’application n’utilise
+                  pas ces autorisations pour envoyer vos informations.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Sous Android 11 et versions ultérieures, le système vous demande votre
+          accord pour chaque fichier avant que l’application modifie ses tags ou
+          le supprime. Seuls les fichiers que vous autorisez sont modifiés ou
+          supprimés.
+        </p>
+
+        <h2 id="fr-4">4. Stockage et suppression</h2>
+        <ul>
+          <li>
+            Les données de l’application sont enregistrées dans son espace de
+            stockage privé, sur votre appareil.
+          </li>
+          <li>
+            Si vous effacez les données de l’application dans
+            <strong
+              >Paramètres → Applications → S.M.A.R.T → Stockage → Effacer les
+              données</strong
+            >
+            ou si vous la désinstallez, toutes ses données sont supprimées. Les
+            fichiers musicaux déjà présents sur votre appareil ne sont pas
+            supprimés, mais les copies créées par l’application avec
+            <strong>Importer des fichiers</strong> le sont.
+          </li>
+          <li>
+            Les paroles que vous ajoutez sont enregistrées dans un fichier
+            <code>.lrc</code>, dans le même dossier que le fichier musical, ou
+            dans l’application s’il est impossible d’écrire dans ce dossier. Un
+            fichier <code>.lrc</code> placé dans votre dossier de musique est
+            conservé même si vous effacez les données de l’application ou la
+            désinstallez. Si vous n’en avez plus besoin, supprimez-le dans
+            l’éditeur de paroles avant la désinstallation, ou supprimez-le
+            vous-même.
+          </li>
+          <li>
+            Lorsque vous touchez
+            <strong>Créer un fichier de sauvegarde</strong> dans les réglages,
+            l’application enregistre à l’emplacement de votre choix un fichier
+            contenant l’emplacement et les tags des morceaux, l’historique
+            d’écoute (y compris les morceaux passés), les notes, les favoris,
+            les morceaux exclus et les règles d’exclusion, les passages
+            enregistrés, les paroles enregistrées dans l’application, les
+            playlists, l’emplacement des dossiers de musique et les réglages. Si
+            vous choisissez un service de stockage en ligne, le fichier y est
+            enregistré. Ce fichier n’est pas chiffré et il est conservé même si
+            vous effacez les données de l’application : supprimez-le vous-même
+            lorsque vous n’en avez plus besoin.
+          </li>
+          <li>
+            Lorsque vous touchez <strong>Exporter en M3U</strong> dans le menu
+            d’une playlist, l’application enregistre à l’emplacement de votre
+            choix un fichier contenant le nom de la playlist ainsi que
+            l’emplacement, l’artiste, le titre et la durée de chaque morceau. Ce
+            fichier n’est pas chiffré non plus : supprimez-le vous-même lorsque
+            vous n’en avez plus besoin.
+          </li>
+          <li>
+            Votre achat reste associé à votre compte Google. Vous pouvez donc le
+            récupérer avec <strong>Restaurer l’achat</strong> après avoir effacé
+            les données ou réinstallé l’application.
+          </li>
+          <li>
+            Si la sauvegarde Google est activée dans les paramètres de votre
+            appareil, la sauvegarde automatique d’Android peut sauvegarder les
+            réglages et les données de bibliothèque de l’application dans votre
+            compte Google. Google gère cette sauvegarde et le développeur ne
+            peut pas la consulter. Vous pouvez la désactiver dans les paramètres
+            de votre appareil.
+          </li>
+        </ul>
+
+        <h2 id="fr-5">5. Achat intégré</h2>
+        <p>
+          L’application est gratuite. Un achat unique (Premium) débloque un
+          nombre illimité de playlists intelligentes et de préréglages
+          d’égaliseur personnels, les préréglages par sortie, le choix d’un
+          préréglage pour chaque genre, les fonctions d’entraînement de la
+          répétition A–B (répétition automatique, passages enregistrés, écoute à
+          la suite des passages enregistrés, une seule ligne de paroles, nombre
+          d’écoutes et pauses) et les statistiques d’écoute annuelles.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play</strong> gère le paiement. Google reçoit les
+            informations de paiement, comme le mode de paiement, le nom et
+            l’adresse e-mail, conformément aux
+            <a href="https://policies.google.com/privacy"
+              >Règles de confidentialité de Google</a
+            >. Le développeur ne reçoit pas les détails de votre mode de
+            paiement.
+          </li>
+          <li>
+            Conformément au règlement de Google Play, le développeur peut
+            consulter dans la Play Console les informations de commande fournies
+            par Google (numéro de commande, produit, montant, date d’achat,
+            etc.). Elles servent uniquement à traiter les remboursements et les
+            questions.
+          </li>
+          <li>
+            La bibliothèque de facturation Google Play intégrée à l’application
+            peut communiquer avec Google pour traiter les paiements et vérifier
+            que la facturation fonctionne correctement.
+          </li>
+          <li>
+            L’application enregistre uniquement sur votre appareil si vous avez
+            acheté Premium, afin que les fonctions achetées restent utilisables
+            sans connexion Internet.
+          </li>
+        </ul>
+
+        <h2 id="fr-6">6. Partage avec des tiers</h2>
+        <p>
+          Hormis le traitement par Google du paiement des achats intégrés (<a
+            href="#fr-5"
+            >5. Achat intégré</a
+          >), l’application ne partage ni ne vend aucune information à des
+          tiers.
+        </p>
+        <p>
+          Lorsque vous touchez « Partager l’appli » dans le menu, seuls un court
+          texte de présentation et un lien sont transmis à l’application que
+          vous choisissez. Aucune de vos informations, comme votre musique ou
+          votre historique d’écoute, n’est incluse.
+        </p>
+
+        <h2 id="fr-7">7. Protection des enfants</h2>
+        <p>
+          L’application ne collecte les données personnelles de personne, y
+          compris des enfants.
+        </p>
+
+        <h2 id="fr-8">8. Modifications</h2>
+        <p>
+          Si cette politique change, la nouvelle version et sa date d’entrée en
+          vigueur seront publiées sur cette page. Les changements importants
+          dans la façon dont l’application traite les informations seront aussi
+          signalés dans les notes de version de l’application.
+        </p>
+
+        <h2 id="fr-9">9. Contact</h2>
+        <p>
+          Pour toute question sur la confidentialité, écrivez à l’adresse
+          suivante :
+        </p>
+        <ul>
+          <li>
+            E-mail :
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="pt" lang="pt">
+        <h1>Política de Privacidade do S.M.A.R.T</h1>
+        <p class="effective">Data de vigência: 1º de janeiro de 2027</p>
+
+        <p>
+          O S.M.A.R.T ("o app") é um player de música local que reproduz os
+          arquivos de música salvos no seu aparelho. Esta política explica quais
+          informações o app utiliza e onde elas ficam armazenadas.
+        </p>
+
+        <h2 id="pt-1">1. Resumo</h2>
+        <ul>
+          <li>
+            O app <strong>não coleta nem transmite</strong> nenhum dado pessoal.
+          </li>
+          <li>
+            O app não usa servidores, anúncios, ferramentas de análise nem
+            relatórios de falhas.
+          </li>
+          <li>
+            O Google Play processa o pagamento quando você compra o recurso
+            pago. Para isso, somente a biblioteca de faturamento do Google Play
+            incluída no app se comunica com o Google (<a href="#pt-5"
+              >5. Compra no app</a
+            >).
+          </li>
+          <li>
+            Tudo o que o app cria fica armazenado
+            <strong>somente no seu aparelho</strong>.
+          </li>
+        </ul>
+
+        <h2 id="pt-2">2. Informações utilizadas no seu aparelho</h2>
+        <p>
+          Para oferecer seus recursos, o app lê ou salva as informações abaixo
+          somente no seu aparelho. Nada disso é enviado a ninguém, nem mesmo ao
+          desenvolvedor.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Informação</th>
+                <th>Para que é usada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Local e tags dos arquivos de música (título, artista, álbum,
+                  gênero, ano, capa etc.)
+                </td>
+                <td>Biblioteca, busca e playlists</td>
+              </tr>
+              <tr>
+                <td>
+                  Formato de áudio (codec, taxa de amostragem, profundidade de
+                  bits, taxa de bits)
+                </td>
+                <td>Indicações de áudio sem perdas e Hi-Res</td>
+              </tr>
+              <tr>
+                <td>
+                  Letras contidas nos arquivos de música e arquivos de letras
+                  (<code>.lrc</code>) na mesma pasta
+                </td>
+                <td>Exibição das letras</td>
+              </tr>
+              <tr>
+                <td>
+                  Letras que você adiciona (salvas como arquivo
+                  <code>.lrc</code> na pasta de músicas ou no app)
+                </td>
+                <td>Exibição das letras</td>
+              </tr>
+              <tr>
+                <td>Volume das músicas medido pelo app (Android)</td>
+                <td>Igualar o volume</td>
+              </tr>
+              <tr>
+                <td>
+                  Histórico de reprodução (músicas tocadas ou puladas e quando),
+                  avaliações, favoritas e músicas ignoradas
+                </td>
+                <td>
+                  Regras das playlists inteligentes, reprodução aleatória e
+                  estatísticas de audição
+                </td>
+              </tr>
+              <tr>
+                <td>Playlists e regras das playlists inteligentes</td>
+                <td>Playlists</td>
+              </tr>
+              <tr>
+                <td>Trechos de repetição salvos (nome, início e fim)</td>
+                <td>Repetição A–B</td>
+              </tr>
+              <tr>
+                <td>
+                  Configurações (pastas de músicas, idioma, tema, aba inicial,
+                  velocidade de reprodução, duração do salto, modo de repetição,
+                  igualar volume, equalizador, número de vezes e pausas da
+                  repetição A–B etc.)
+                </td>
+                <td>Manter suas configurações</td>
+              </tr>
+              <tr>
+                <td>
+                  Última fila, música, posição e trecho de repetição que você
+                  estava ouvindo
+                </td>
+                <td>
+                  Continuar de onde parou ao abrir o app de novo e widget da
+                  tela inicial
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Tipo de saída de áudio conectada (alto-falante do aparelho,
+                  com fio, Bluetooth)
+                </td>
+                <td>
+                  Aplicar as predefinições do equalizador por saída e perguntar
+                  antes de tocar no alto-falante do aparelho
+                </td>
+              </tr>
+              <tr>
+                <td>Se você comprou o Premium</td>
+                <td>Liberar os recursos comprados</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          O app lê o texto da área de transferência somente quando você toca em
+          "Colar" ao adicionar uma letra, e o usa apenas como letra.
+        </p>
+
+        <h2 id="pt-3">3. Permissões</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Permissão</th>
+                <th>Motivo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Acesso a músicas e áudio (<code>READ_MEDIA_AUDIO</code>;
+                  leitura do armazenamento no Android 12 e em versões
+                  anteriores)
+                </td>
+                <td>Encontrar e tocar os arquivos de música do seu aparelho</td>
+              </tr>
+              <tr>
+                <td>
+                  Gravação no armazenamento (Android 10 e versões anteriores)
+                </td>
+                <td>
+                  Editar tags, excluir músicas e salvar letras quando você pede
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Serviço em primeiro plano (reprodução de mídia) e impedir a
+                  suspensão
+                </td>
+                <td>
+                  Continuar tocando música com a tela desligada ou em outros
+                  apps e mostrar os controles nas notificações e na tela de
+                  bloqueio
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Faturamento do Google Play
+                  (<code>com.android.vending.BILLING</code>)
+                </td>
+                <td>Compra no app</td>
+              </tr>
+              <tr>
+                <td>Internet e estado da rede</td>
+                <td>
+                  Permite que a biblioteca de faturamento do Google Play se
+                  comunique com o Google. A biblioteca de reprodução de música
+                  também verifica o estado da rede, mas o app não usa essas
+                  permissões para enviar suas informações.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          No Android 11 e em versões posteriores, o sistema pede sua permissão
+          para cada arquivo antes que o app edite as tags ou exclua o arquivo.
+          Somente os arquivos que você permitir são alterados ou excluídos.
+        </p>
+
+        <h2 id="pt-4">4. Armazenamento e exclusão</h2>
+        <ul>
+          <li>
+            Os dados do app ficam no armazenamento privado do app no seu
+            aparelho.
+          </li>
+          <li>
+            Se você limpar os dados do app em
+            <strong
+              >Configurações → Apps → S.M.A.R.T → Armazenamento → Limpar
+              dados</strong
+            >
+            ou desinstalar o app, todos os dados dele serão excluídos. Os
+            arquivos de música que já estavam no seu aparelho não são excluídos,
+            mas as cópias que o app fez quando você usou
+            <strong>Importar arquivos</strong> são.
+          </li>
+          <li>
+            As letras que você adiciona são salvas como arquivo
+            <code>.lrc</code> na mesma pasta do arquivo de música, ou dentro do
+            app se não for possível gravar nessa pasta. Um arquivo
+            <code>.lrc</code> na sua pasta de músicas permanece mesmo que você
+            limpe os dados do app ou o desinstale. Se não precisar mais dele,
+            exclua-o no editor de letras antes de desinstalar o app ou exclua-o
+            você mesmo.
+          </li>
+          <li>
+            Quando você toca em <strong>Criar arquivo de backup</strong> nas
+            configurações, o app salva no local escolhido por você um arquivo
+            com o local e as tags das músicas, o histórico de reprodução
+            (incluindo as puladas), as avaliações, as favoritas, as músicas
+            ignoradas e as regras para ignorar, os trechos salvos, as letras
+            salvas no app, as playlists, o local das pastas de músicas e as
+            configurações. Se você escolher um serviço de armazenamento em
+            nuvem, o arquivo ficará salvo nele. O arquivo não é criptografado e
+            permanece mesmo que você limpe os dados do app. Por isso, exclua-o
+            quando não precisar mais dele.
+          </li>
+          <li>
+            Quando você toca em <strong>Exportar como M3U</strong> no menu de
+            uma playlist, o app salva no local escolhido por você um arquivo com
+            o nome da playlist e o local, o artista, o título e a duração de
+            cada música. Esse arquivo também não é criptografado. Por isso,
+            exclua-o quando não precisar mais dele.
+          </li>
+          <li>
+            Sua compra fica vinculada à sua Conta do Google. Assim, você pode
+            recuperá-la com <strong>Restaurar compra</strong> depois de limpar
+            os dados ou reinstalar o app.
+          </li>
+          <li>
+            Se o backup do Google estiver ativado nas configurações do seu
+            aparelho, o backup automático do Android poderá salvar as
+            configurações e os dados da biblioteca do app na sua Conta do
+            Google. O Google gerencia esse backup, e o desenvolvedor não pode
+            vê-lo. Você pode desativá-lo nas configurações do aparelho.
+          </li>
+        </ul>
+
+        <h2 id="pt-5">5. Compra no app</h2>
+        <p>
+          O app é gratuito. Uma compra única (Premium) libera playlists
+          inteligentes e predefinições próprias do equalizador ilimitadas,
+          predefinições por saída, a escolha de uma predefinição para cada
+          gênero, os recursos de prática da repetição A–B (repetição automática,
+          trechos salvos, reprodução em sequência dos trechos salvos, uma única
+          linha da letra, número de vezes e pausas) e as estatísticas de audição
+          anuais.
+        </p>
+        <ul>
+          <li>
+            O <strong>Google Play</strong> processa o pagamento. O Google recebe
+            as informações de pagamento, como forma de pagamento, nome e e-mail,
+            de acordo com a
+            <a href="https://policies.google.com/privacy"
+              >Política de Privacidade do Google</a
+            >. O desenvolvedor não recebe os dados da sua forma de pagamento.
+          </li>
+          <li>
+            De acordo com as políticas do Google Play, o desenvolvedor pode ver
+            no Play Console as informações do pedido fornecidas pelo Google
+            (número do pedido, produto, valor, data da compra etc.). Elas são
+            usadas somente para tratar reembolsos e dúvidas.
+          </li>
+          <li>
+            A biblioteca de faturamento do Google Play incluída no app pode se
+            comunicar com o Google para processar pagamentos e verificar se o
+            faturamento funciona corretamente.
+          </li>
+          <li>
+            O app salva no seu aparelho somente se você comprou o Premium, para
+            que os recursos comprados funcionem sem conexão com a internet.
+          </li>
+        </ul>
+
+        <h2 id="pt-6">6. Compartilhamento com terceiros</h2>
+        <p>
+          Exceto pelo processamento dos pagamentos de compras no app pelo Google
+          (<a href="#pt-5">5. Compra no app</a>), o app não compartilha nem
+          vende informações a terceiros.
+        </p>
+        <p>
+          Quando você toca em "Compartilhar app" no menu, somente uma breve
+          apresentação e um link são enviados ao app que você escolher. Nenhuma
+          informação sua, como suas músicas ou seu histórico de reprodução, é
+          incluída.
+        </p>
+
+        <h2 id="pt-7">7. Privacidade das crianças</h2>
+        <p>O app não coleta dados pessoais de ninguém, incluindo crianças.</p>
+
+        <h2 id="pt-8">8. Alterações</h2>
+        <p>
+          Se esta política mudar, a nova versão e a data de vigência serão
+          publicadas nesta página. Mudanças importantes na forma como o app
+          utiliza as informações também serão informadas nas notas da versão do
+          app.
+        </p>
+
+        <h2 id="pt-9">9. Contato</h2>
+        <p>Em caso de dúvidas sobre privacidade, escreva para este e-mail:</p>
+        <ul>
+          <li>
+            E-mail:
+            <a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="ja" lang="ja">
+        <h1>S.M.A.R.T プライバシーポリシー</h1>
+        <p class="effective">施行日：2027年1月1日</p>
+
+        <p>
+          S.M.A.R.T（以下「本アプリ」）は、端末に保存された音楽ファイルを再生するローカル音楽プレーヤーです。このポリシーでは、本アプリがどのような情報を扱い、その情報がどこに保存されるかを説明します。
+        </p>
+
+        <h2 id="ja-1">1. 概要</h2>
+        <ul>
+          <li>
+            本アプリは個人情報を<strong>収集せず、外部に送信しません</strong>。
+          </li>
+          <li>
+            本アプリはサーバー、広告、分析ツール、クラッシュレポートツールを使用しません。
+          </li>
+          <li>
+            有料機能を購入する際の決済はGoogle
+            Playが処理します。そのために、本アプリに含まれるGoogle
+            Play決済ライブラリだけがGoogleと通信します（<a href="#ja-5"
+              >5. アプリ内購入</a
+            >）。
+          </li>
+          <li>
+            本アプリが作成するすべてのデータは、<strong>お使いの端末内にのみ</strong>保存されます。
+          </li>
+        </ul>
+
+        <h2 id="ja-2">2. 本アプリが端末内で扱う情報</h2>
+        <p>
+          本アプリは、機能を提供するために、以下の情報を端末内でのみ読み取り、または保存します。これらの情報は、開発者を含め、誰にも送信されません。
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>情報</th>
+                <th>用途</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  音楽ファイルの場所とタグ（タイトル、アーティスト、アルバム、ジャンル、年、アートワークなど）
+                </td>
+                <td>ライブラリ、検索、プレイリスト</td>
+              </tr>
+              <tr>
+                <td>
+                  音源の形式（コーデック、サンプルレート、ビット深度、ビットレート）
+                </td>
+                <td>ロスレス・ハイレゾの表示</td>
+              </tr>
+              <tr>
+                <td>
+                  音楽ファイルに含まれる歌詞と、同じフォルダにある歌詞ファイル（<code>.lrc</code>）
+                </td>
+                <td>歌詞の表示</td>
+              </tr>
+              <tr>
+                <td>
+                  ユーザーが追加した歌詞（音楽フォルダの<code>.lrc</code>ファイル、または本アプリ内に保存）
+                </td>
+                <td>歌詞の表示</td>
+              </tr>
+              <tr>
+                <td>本アプリが測定した曲の音量（Android）</td>
+                <td>音量をそろえる機能</td>
+              </tr>
+              <tr>
+                <td>
+                  再生履歴（再生またはスキップした曲と日時）、評価、お気に入り、除外した曲
+                </td>
+                <td>
+                  スマートプレイリストのルール、シャッフル再生、再生の統計
+                </td>
+              </tr>
+              <tr>
+                <td>プレイリストとスマートプレイリストのルール</td>
+                <td>プレイリスト機能</td>
+              </tr>
+              <tr>
+                <td>保存したリピート区間（名前、開始時間と終了時間）</td>
+                <td>区間リピート</td>
+              </tr>
+              <tr>
+                <td>
+                  設定（音楽フォルダ、言語、テーマ、起動時のタブ、再生速度、一度に移動する時間、リピートモード、音量をそろえる、イコライザー、区間を聴く回数と休止時間など）
+                </td>
+                <td>ユーザーが選んだ設定の維持</td>
+              </tr>
+              <tr>
+                <td>
+                  最後に聴いていた再生待ちリストと曲、再生位置、リピートしていた区間
+                </td>
+                <td>
+                  アプリを開き直したときの続きからの再生、ホーム画面のウィジェット
+                </td>
+              </tr>
+              <tr>
+                <td>接続中の出力先の種類（本体スピーカー、有線、Bluetooth）</td>
+                <td>
+                  出力先ごとのイコライザープリセットの適用、本体スピーカーで再生する前の確認
+                </td>
+              </tr>
+              <tr>
+                <td>プレミアムを購入したかどうか</td>
+                <td>購入した機能の利用</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          クリップボードのテキストは、歌詞を追加する画面でユーザーが「貼り付け」をタップしたときにのみ読み取ります。貼り付けたテキストは歌詞としてのみ使用します。
+        </p>
+
+        <h2 id="ja-3">3. 本アプリが求める権限</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>権限</th>
+                <th>理由</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  音楽とオーディオへのアクセス（<code>READ_MEDIA_AUDIO</code>、Android
+                  12以下ではストレージの読み取り）
+                </td>
+                <td>端末内の音楽ファイルの検索と再生</td>
+              </tr>
+              <tr>
+                <td>ストレージへの書き込み（Android 10以下）</td>
+                <td>ユーザーが求めたタグの編集、曲の削除、歌詞の保存</td>
+              </tr>
+              <tr>
+                <td>
+                  フォアグラウンドサービス（メディアの再生）、スリープの防止
+                </td>
+                <td>
+                  画面がオフのときや他のアプリの使用中も音楽の再生を続け、通知やロック画面で操作できるようにするため
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Google Play決済（<code>com.android.vending.BILLING</code>）
+                </td>
+                <td>アプリ内購入</td>
+              </tr>
+              <tr>
+                <td>インターネット、ネットワーク状態の確認</td>
+                <td>
+                  Google
+                  Play決済ライブラリがGoogleと通信するため。音楽再生ライブラリもネットワーク状態を確認しますが、本アプリがこれらの権限を使ってユーザーの情報を送信することはありません。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Android
+          11以上でタグを編集したり曲を削除したりするときは、システムがファイルごとに許可を求めます。ユーザーが許可したファイルだけが変更または削除されます。
+        </p>
+
+        <h2 id="ja-4">4. 保存と削除</h2>
+        <ul>
+          <li>
+            本アプリのデータは、端末内のアプリ専用ストレージに保存されます。
+          </li>
+          <li>
+            <strong
+              >設定 → アプリ → S.M.A.R.T → ストレージ → データを消去</strong
+            >を選ぶか、本アプリをアンインストールすると、本アプリのデータはすべて削除されます。もともと端末にあった音楽ファイルは削除されませんが、<strong>ファイルを直接取り込む</strong>で本アプリ内にコピーしたファイルは一緒に削除されます。
+          </li>
+          <li>
+            追加した歌詞は、音楽ファイルと同じフォルダに<code>.lrc</code>ファイルとして保存されます。そのフォルダに書き込めない場合は、本アプリ内に保存されます。音楽フォルダに保存した<code>.lrc</code>ファイルは、本アプリのデータを消去したり、本アプリをアンインストールしたりしても残ります。不要な場合は、アンインストールする前に歌詞の編集画面で削除するか、ご自身で削除してください。
+          </li>
+          <li>
+            設定で<strong>バックアップファイルを作成</strong>をタップすると、曲の場所とタグ、再生履歴（スキップの記録を含む）、評価、お気に入り、除外した曲と除外ルール、保存した区間、本アプリ内に保存した歌詞、プレイリスト、音楽フォルダの場所、設定を含むファイルが、ユーザーが選んだ場所に保存されます。クラウドストレージを選ぶと、そのサービスに保存されます。このファイルは暗号化されず、本アプリのデータを消去しても残るため、不要になったらご自身で削除してください。
+          </li>
+          <li>
+            プレイリストのメニューで<strong>M3Uで書き出す</strong>をタップすると、プレイリスト名と、各曲の場所、アーティスト、タイトル、長さを含むファイルが、ユーザーが選んだ場所に保存されます。このファイルも暗号化されないため、不要になったらご自身で削除してください。
+          </li>
+          <li>
+            購入の記録はユーザーのGoogleアカウントに残るため、データを消去したり本アプリを再インストールしたりしても、<strong>購入を復元</strong>で元に戻せます。
+          </li>
+          <li>
+            端末の設定でGoogleバックアップをオンにしている場合、Androidの自動バックアップ機能により、本アプリの設定とライブラリのデータがユーザーのGoogleアカウントにバックアップされることがあります。このバックアップはGoogleが管理し、開発者は閲覧できません。バックアップは端末の設定でオフにできます。
+          </li>
+        </ul>
+
+        <h2 id="ja-5">5. アプリ内購入</h2>
+        <p>
+          本アプリは無料です。プレミアムを一度購入すると、スマートプレイリストと自分で保存するイコライザープリセットを無制限に作成でき、出力先ごとのプリセット、ジャンルごとに自分で選ぶプリセット、区間リピートの練習機能（自動リピート、区間の保存、保存した区間の連続再生、歌詞1行の繰り返し、聴く回数、休止時間）、年間の再生の統計を利用できます。
+        </p>
+        <ul>
+          <li>
+            決済は<strong>Google Play</strong
+            >が処理します。支払い方法、氏名、メールアドレスなどの決済情報はGoogleが受け取り、<a
+              href="https://policies.google.com/privacy"
+              >Googleプライバシーポリシー</a
+            >に従って取り扱います。開発者が支払い方法の情報を受け取ることはありません。
+          </li>
+          <li>
+            開発者は、Google
+            Playのポリシーに基づいてGoogleが提供する注文情報（注文番号、商品、金額、購入日など）をPlay
+            Consoleで確認できます。この情報は、払い戻しとお問い合わせへの対応にのみ使用します。
+          </li>
+          <li>
+            本アプリに含まれるGoogle
+            Play決済ライブラリは、決済を処理し、決済機能が正しく動作しているかを確認するために、Googleと通信することがあります。
+          </li>
+          <li>
+            本アプリは、購入したかどうかだけを端末に保存し、インターネットに接続していなくても購入した機能を使えるようにします。
+          </li>
+        </ul>
+
+        <h2 id="ja-6">6. 第三者への提供</h2>
+        <p>
+          アプリ内購入の決済をGoogleが処理すること（<a href="#ja-5"
+            >5. アプリ内購入</a
+          >）を除き、本アプリは情報を第三者に提供または販売しません。
+        </p>
+        <p>
+          メニューで「アプリを共有」をタップすると、アプリの紹介文とリンクだけが、ユーザーが選んだアプリに渡されます。音楽や再生履歴など、ユーザーの情報は含まれません。
+        </p>
+
+        <h2 id="ja-7">7. 子どものプライバシー</h2>
+        <p>
+          本アプリは、子どもを含め、いかなるユーザーからも個人情報を収集しません。
+        </p>
+
+        <h2 id="ja-8">8. ポリシーの変更</h2>
+        <p>
+          このポリシーを変更する場合は、新しい内容と施行日をこのページに掲載します。本アプリの情報の扱い方が大きく変わる場合は、アプリの更新内容でもお知らせします。
+        </p>
+
+        <h2 id="ja-9">9. お問い合わせ</h2>
+        <p>
+          プライバシーに関するお問い合わせは、以下のメールアドレスまでお送りください。
+        </p>
+        <ul>
+          <li>
+            メール：<a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="zh-Hant" lang="zh-Hant">
+        <h1>S.M.A.R.T 隱私權政策</h1>
+        <p class="effective">生效日期：2027 年 1 月 1 日</p>
+
+        <p>
+          S.M.A.R.T（以下稱「本應用程式」）是播放裝置中音樂檔案的本機音樂播放器。本政策說明本應用程式會處理哪些資訊，以及這些資訊儲存在哪裡。
+        </p>
+
+        <h2 id="zh-Hant-1">1. 摘要</h2>
+        <ul>
+          <li>
+            本應用程式<strong>不會收集個人資料，也不會將個人資料傳送到外部</strong>。
+          </li>
+          <li>本應用程式不使用伺服器、廣告、分析工具或當機回報工具。</li>
+          <li>
+            購買付費功能時，由 Google Play 處理付款。為此，只有本應用程式內含的
+            Google Play 帳款服務程式庫會與 Google 通訊（<a href="#zh-Hant-5"
+              >5. 應用程式內購買</a
+            >）。
+          </li>
+          <li>
+            本應用程式建立的所有資料都<strong>只儲存在你的裝置上</strong>。
+          </li>
+        </ul>
+
+        <h2 id="zh-Hant-2">2. 在你的裝置上處理的資訊</h2>
+        <p>
+          為了提供各項功能，本應用程式只會在你的裝置上讀取或儲存以下資訊。這些資訊不會傳送給任何人，包括開發者。
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>資訊</th>
+                <th>用途</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  音樂檔案的位置和標籤（標題、藝人、專輯、類型、年份、封面等）
+                </td>
+                <td>音樂庫、搜尋、播放清單</td>
+              </tr>
+              <tr>
+                <td>音訊格式（編解碼器、取樣率、位元深度、位元率）</td>
+                <td>無損與 Hi-Res 標示</td>
+              </tr>
+              <tr>
+                <td>
+                  音樂檔案內含的歌詞，以及同一資料夾中的歌詞檔案（<code>.lrc</code>）
+                </td>
+                <td>顯示歌詞</td>
+              </tr>
+              <tr>
+                <td>
+                  你加入的歌詞（以
+                  <code>.lrc</code> 檔案儲存在音樂資料夾，或儲存在本應用程式內）
+                </td>
+                <td>顯示歌詞</td>
+              </tr>
+              <tr>
+                <td>本應用程式測量的歌曲音量（Android）</td>
+                <td>音量平衡</td>
+              </tr>
+              <tr>
+                <td>
+                  播放記錄（播放或跳過的歌曲及時間）、評分、最愛、已排除的歌曲
+                </td>
+                <td>智慧播放清單規則、隨機播放、聆聽統計</td>
+              </tr>
+              <tr>
+                <td>播放清單和智慧播放清單規則</td>
+                <td>播放清單功能</td>
+              </tr>
+              <tr>
+                <td>已儲存的重複區段（名稱、開始與結束時間）</td>
+                <td>A–B 重複播放</td>
+              </tr>
+              <tr>
+                <td>
+                  設定（音樂資料夾、語言、主題、起始分頁、播放速度、每次跳轉的時間、重複模式、音量平衡、等化器、A–B
+                  重複播放的次數與停頓時間等）
+                </td>
+                <td>保留你的設定</td>
+              </tr>
+              <tr>
+                <td>上次聆聽的待播清單、歌曲、播放位置和重複區段</td>
+                <td>重新開啟應用程式時繼續播放、主畫面小工具</td>
+              </tr>
+              <tr>
+                <td>目前連接的輸出裝置類型（本機喇叭、有線、藍牙）</td>
+                <td>依輸出裝置套用等化器預設組合、使用本機喇叭播放前先詢問</td>
+              </tr>
+              <tr>
+                <td>你是否已購買進階版</td>
+                <td>開啟已購買的功能</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          只有當你在加入歌詞時點一下「貼上」，本應用程式才會讀取剪貼簿中的文字，而且只會當作歌詞使用。
+        </p>
+
+        <h2 id="zh-Hant-3">3. 權限</h2>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>權限</th>
+                <th>原因</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  存取音樂和音訊（<code>READ_MEDIA_AUDIO</code>；Android 12
+                  以下版本為讀取儲存空間）
+                </td>
+                <td>尋找並播放裝置中的音樂檔案</td>
+              </tr>
+              <tr>
+                <td>寫入儲存空間（Android 10 以下版本）</td>
+                <td>依你的要求編輯標籤、刪除歌曲和儲存歌詞</td>
+              </tr>
+              <tr>
+                <td>前景服務（媒體播放）、防止裝置休眠</td>
+                <td>
+                  在螢幕關閉或使用其他應用程式時繼續播放音樂，並可從通知和鎖定畫面操作
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Google Play
+                  帳款服務（<code>com.android.vending.BILLING</code>）
+                </td>
+                <td>應用程式內購買</td>
+              </tr>
+              <tr>
+                <td>網際網路、網路狀態</td>
+                <td>
+                  讓 Google Play 帳款服務程式庫與 Google
+                  通訊。音樂播放程式庫也會檢查網路狀態，但本應用程式不會使用這些權限傳送你的資訊。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          在 Android 11
+          以上版本中，本應用程式編輯標籤或刪除歌曲之前，系統會逐一詢問你是否允許變更該檔案。只有你允許的檔案才會變更或刪除。
+        </p>
+
+        <h2 id="zh-Hant-4">4. 儲存與刪除</h2>
+        <ul>
+          <li>本應用程式的資料儲存在裝置上的應用程式專用儲存空間。</li>
+          <li>
+            前往<strong
+              >設定 → 應用程式 → S.M.A.R.T → 儲存空間 → 清除資料</strong
+            >清除資料，或解除安裝本應用程式，都會刪除本應用程式的所有資料。裝置中原有的音樂檔案不會刪除，但使用<strong>直接匯入檔案</strong>複製到本應用程式內的檔案會一併刪除。
+          </li>
+          <li>
+            你加入的歌詞會以
+            <code>.lrc</code>
+            檔案儲存在音樂檔案所在的資料夾；如果無法寫入該資料夾，則會儲存在本應用程式內。即使清除本應用程式的資料或解除安裝，音樂資料夾中的
+            <code>.lrc</code>
+            檔案仍會保留。如果不再需要，請在解除安裝前於歌詞編輯畫面刪除，或自行刪除。
+          </li>
+          <li>
+            在設定中點一下<strong>建立備份檔案</strong>時，本應用程式會將一個檔案儲存到你選擇的位置，其中包含歌曲的位置和標籤、播放記錄（包括跳過的記錄）、評分、最愛、已排除的歌曲和排除規則、已儲存的區段、儲存在本應用程式內的歌詞、播放清單、音樂資料夾的位置和設定。如果選擇雲端儲存服務，檔案會儲存在該服務中。這個檔案未經加密，清除本應用程式的資料後仍會保留，因此不再需要時請自行刪除。
+          </li>
+          <li>
+            在播放清單選單中點一下<strong>匯出為 M3U</strong>
+            時，本應用程式會將一個檔案儲存到你選擇的位置，其中包含播放清單名稱，以及每首歌曲的位置、藝人、標題和長度。這個檔案同樣未經加密，不再需要時請自行刪除。
+          </li>
+          <li>
+            購買記錄會保留在你的 Google
+            帳戶中，因此清除資料或重新安裝後，可以使用<strong>恢復購買</strong>取回。
+          </li>
+          <li>
+            如果你在裝置設定中開啟了 Google 備份，Android
+            自動備份功能可能會將本應用程式的設定和音樂庫資料備份到你的 Google
+            帳戶。這項備份由 Google
+            管理，開發者無法查看。你可以在裝置設定中關閉備份。
+          </li>
+        </ul>
+
+        <h2 id="zh-Hant-5">5. 應用程式內購買</h2>
+        <p>
+          本應用程式可免費使用。只需購買一次進階版，即可無限建立智慧播放清單和自訂等化器預設組合，並使用依輸出裝置套用的預設組合、為各類型指定的預設組合、A–B
+          重複播放的練習功能（自動重複、儲存區段、依序播放已儲存的區段、單行歌詞重複、播放次數、停頓時間），以及年度聆聽統計。
+        </p>
+        <ul>
+          <li>
+            付款由
+            <strong>Google Play</strong>
+            處理。付款方式、姓名、電子郵件等付款資訊由 Google 接收，並依照
+            <a href="https://policies.google.com/privacy">Google 隱私權政策</a
+            >處理。開發者不會收到你的付款方式資訊。
+          </li>
+          <li>
+            依照 Google Play 政策，開發者可以在 Play Console 中查看 Google
+            提供的訂單資訊（訂單編號、商品、金額、購買日期等）。這些資訊只用於處理退款和諮詢。
+          </li>
+          <li>
+            本應用程式內含的 Google Play 帳款服務程式庫可能會與 Google
+            通訊，以處理付款並確認付款功能正常運作。
+          </li>
+          <li>
+            本應用程式只會在裝置上儲存你是否已購買進階版，讓你在沒有網路連線時也能使用已購買的功能。
+          </li>
+        </ul>
+
+        <h2 id="zh-Hant-6">6. 提供給第三方</h2>
+        <p>
+          除了由 Google 處理應用程式內購買的付款（<a href="#zh-Hant-5"
+            >5. 應用程式內購買</a
+          >）之外，本應用程式不會將資訊提供或出售給第三方。
+        </p>
+        <p>
+          在選單中點一下「分享應用程式」時，只會將簡短的介紹文字和連結傳送到你選擇的應用程式，不會包含你的音樂或播放記錄等資訊。
+        </p>
+
+        <h2 id="zh-Hant-7">7. 兒童隱私</h2>
+        <p>本應用程式不會向任何人收集個人資料，包括兒童。</p>
+
+        <h2 id="zh-Hant-8">8. 政策變更</h2>
+        <p>
+          本政策如有變更，會在本頁公布新內容和生效日期。如果本應用程式處理資訊的方式有重大變更，也會在應用程式的更新說明中告知。
+        </p>
+
+        <h2 id="zh-Hant-9">9. 聯絡方式</h2>
+        <p>如有隱私權相關問題，請寄信至以下電子郵件地址。</p>
+        <ul>
+          <li>
+            電子郵件：<a href="mailto:song.appstudio@gmail.com"
+              >song.appstudio@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
 </html>
