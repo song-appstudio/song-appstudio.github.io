@@ -1,15 +1,16 @@
 <!doctype html>
 <!--
-  song-appstudio.github.io 저장소의 루트 index.html로 올린다.
-  이 파일이 없으면 https://song-appstudio.github.io/ 가 404가 된다.
-  모양은 s-m-a-r-t/privacy/index.html과 맞춘다.
+  Published as the root index.html of the song-appstudio.github.io repository.
+  Without it, https://song-appstudio.github.io/ returns a 404.
+  Keep the styling in line with s-m-a-r-t/privacy/index.html.
+  The help links match the locales in website/docusaurus.config.ts.
 -->
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Song App Studio</title>
-<meta name="description" content="Song App Studio 앱 안내 / Apps by Song App Studio">
+<meta name="description" content="Apps by Song App Studio">
 <style>
   :root {
     color-scheme: light dark;
@@ -36,50 +37,61 @@
     background: var(--bg);
     color: var(--text);
     font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-    word-break: keep-all;
+      sans-serif;
     overflow-wrap: anywhere;
   }
   main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-  nav.lang { display: flex; gap: 8px; justify-content: flex-end; font-size: 14px; }
-  nav.lang a {
-    padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px;
+  .app { text-align: center; margin-top: 48px; }
+  .logo { display: block; width: min(240px, 60vw); height: auto; margin: 0 auto 24px; border-radius: 22%; }
+  .help { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; list-style: none; margin: 0; padding: 0; }
+  .help a {
+    display: block; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px;
     color: var(--text); text-decoration: none;
   }
-  nav.lang a:hover { border-color: var(--accent); color: var(--accent); }
+  .help a:hover { border-color: var(--accent); color: var(--accent); }
   h1 { font-size: 28px; line-height: 1.3; margin: 24px 0 4px; }
-  h2 { font-size: 20px; margin: 40px 0 8px; scroll-margin-top: 16px; }
+  h2 { font-size: 28px; line-height: 1.3; margin: 0 0 8px; }
+  h3 { font-size: 16px; margin: 32px 0 12px; }
   .lead { color: var(--muted); margin: 0 0 24px; }
-  a { color: var(--accent); }
-  hr { border: 0; border-top: 1px solid var(--border); margin: 64px 0 0; }
-  section { scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
 <main>
-  <nav class="lang" aria-label="Language">
-    <a href="#ko" hreflang="ko">한국어</a>
-    <a href="#en" hreflang="en">English</a>
-  </nav>
+  <h1>Song App Studio</h1>
+  <p class="lead">Apps by Song App Studio</p>
 
-  <section id="ko" lang="ko">
-    <h1>Song App Studio</h1>
-    <p class="lead">앱 안내 페이지</p>
-
-    <h2>S.M.A.R.T 음악 플레이어</h2>
-    <p>스마트 재생목록과, 연습할 때 쓰는 구간(A–B) 반복을 갖춘 오프라인 음악 플레이어입니다.</p>
-    <p><a href="s-m-a-r-t/ko/">도움말</a></p>
-  </section>
-
-  <hr>
-
-  <section id="en" lang="en">
-    <h1>Song App Studio</h1>
-    <p class="lead">Apps by Song App Studio</p>
-
+  <section class="app">
+    <svg class="logo" viewBox="0 0 1024 1024" role="img" aria-label="S.M.A.R.T logo">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#5B2EE6"/>
+          <stop offset="1" stop-color="#FF5C8D"/>
+        </linearGradient>
+      </defs>
+      <rect width="1024" height="1024" fill="url(#bg)"/>
+      <g fill="#fff">
+        <path d="M412 368 L683 318" stroke="#fff" stroke-width="64" stroke-linecap="round"/>
+        <rect x="402" y="368" width="32" height="300"/>
+        <rect x="665" y="325" width="32" height="290"/>
+        <ellipse cx="360" cy="696" rx="80" ry="58" transform="rotate(-24 360 696)"/>
+        <ellipse cx="622" cy="647" rx="80" ry="58" transform="rotate(-24 622 647)"/>
+        <path d="M770 138 Q784 202 853 221 Q784 240 770 304 Q756 240 687 221 Q756 202 770 138 Z"/>
+      </g>
+    </svg>
     <h2>S.M.A.R.T Music Player</h2>
     <p>Offline music player with smart playlists and A–B repeat for practice.</p>
-    <p><a href="s-m-a-r-t/">Help</a></p>
+
+    <h3 id="help">Help</h3>
+    <ul class="help" aria-labelledby="help">
+      <li><a href="s-m-a-r-t/de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="s-m-a-r-t/" hreflang="en" lang="en">English</a></li>
+      <li><a href="s-m-a-r-t/es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="s-m-a-r-t/fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="s-m-a-r-t/ko/" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="s-m-a-r-t/ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="s-m-a-r-t/zh-HK/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+      <li><a href="s-m-a-r-t/zh-TW/" hreflang="zh-TW" lang="zh-TW">繁體中文（台灣）</a></li>
+    </ul>
   </section>
 </main>
 </body>
